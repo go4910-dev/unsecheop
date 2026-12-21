@@ -717,6 +717,8 @@ select option{ color:#1c1a16; background:#faf5e8; }
 .tab{ letter-spacing:.08em; }
 .pos-ko{ letter-spacing:.08em; margin-left:0; }
 .r-pos{ letter-spacing:.04em; }
+.advice-item .kv{ flex-direction:column; align-items:flex-start; gap:4px; }
+.advice-item .kv span{ border-radius:6px; }
 .advice-item .kv b{ white-space:normal; }
 @media (max-width: 520px){
   .brand-name{ font-size:24px; }
@@ -2787,14 +2789,14 @@ select option{ color:#1c1a16; background:#faf5e8; }
       ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 44px ' + serif;
       ctx.fillText(S.GAN[it.stem], cx, by + 86);
       ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 102);
+      ctx.fillText(S.GAN_ROM[it.stem], cx, by + 102);
       line(ctx, bx + 12, by + 112, bx + bw - 12, by + 112, '#d6c8a5', 1);
       ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
       ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 8), cx, by + 126);
       ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 44px ' + serif;
       ctx.fillText(S.ZHI[it.branch], cx, by + 170);
       ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 184);
+      ctx.fillText(S.ZHI_ROM[it.branch], cx, by + 184);
     }
 
     // balance of the five elements
