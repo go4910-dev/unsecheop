@@ -12,6 +12,8 @@
 <link rel="canonical" href="https://go4910-dev.github.io/unsecheop/en/">
 <link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/">
 <link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/en/">
+<link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/ja/">
+<link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Unsecheop">
@@ -20,6 +22,8 @@
 <meta property="og:url" content="https://go4910-dev.github.io/unsecheop/en/">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="ko_KR">
+<meta property="og:locale:alternate" content="ja_JP">
+<meta property="og:locale:alternate" content="zh_TW">
 <title>Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune</title>
 <style>
 /* ============================================================
@@ -696,15 +700,16 @@ select option{ color:#1c1a16; background:#faf5e8; }
 .year-name{ line-height:1.35; }
 .brand-name{ letter-spacing:.05em; }
 .brand-sub{ letter-spacing:.18em; }
-.masthead-tools{ display:flex; justify-content:flex-end; margin-top:6px; }
+.masthead-tools{ display:flex; justify-content:flex-end; flex-wrap:wrap; gap:6px; margin-top:6px; }
 .lang-switch{
-  display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:4px 13px;
+  display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:4px 11px;
   border:1px solid var(--line-strong); border-radius:3px; background:var(--paper); color:var(--ink);
-  font-size:13px; font-weight:700; letter-spacing:.06em; text-decoration:none; cursor:pointer;
+  font-size:12.5px; font-weight:700; letter-spacing:.04em; text-decoration:none; cursor:pointer;
   transition:background .18s, transform .12s;
 }
 .lang-switch:hover{ background:var(--paper-2); }
 .lang-switch:active{ transform:translateY(1px); }
+.lang-switch.is-current{ background:var(--ink); color:var(--paper-3); border-color:var(--ink); }
 .tab{ letter-spacing:.06em; }
 .pos-ko{ letter-spacing:.06em; margin-left:0; }
 .sec-head h2{ letter-spacing:.02em; }
@@ -737,7 +742,12 @@ select option{ color:#1c1a16; background:#faf5e8; }
       </div>
       <div class="today-stamp" id="today-stamp" aria-live="polite"></div>
     </div>
-    <div class="masthead-tools"><a class="lang-switch" href="../" hreflang="ko" lang="ko" aria-label="Switch to the Korean version">한국어</a></div>
+    <nav class="masthead-tools" aria-label="Language switcher">
+      <a class="lang-switch" href="../" hreflang="ko" lang="ko">KO</a>
+      <a class="lang-switch is-current" href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+      <a class="lang-switch" href="../ja/" hreflang="ja" lang="ja">日本語</a>
+      <a class="lang-switch" href="../zh-tw/" hreflang="zh-TW" lang="zh-Hant">繁體中文</a>
+    </nav>
     <p class="lede">Read the eight characters of your birth — your Day Master, Five Elements, today's flow, 10-year luck cycles and the 2026–2027 outlook — unfolded on one page.</p>
   </header>
 
