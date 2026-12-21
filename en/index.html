@@ -1,0 +1,2978 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2ead8">
+<meta name="google-site-verification" content="RcR70e_PpkFnzyLnb-7BFhhNzWBHXSZPsYjaaTpaWak" />
+<meta name="google-adsense-account" content="ca-pub-9706636371252464">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9706636371252464" crossorigin="anonymous"></script>
+<meta name="description" content="Free Korean Saju (Four Pillars of Destiny / BaZi) and daily 3-card tarot. Enter your birth date and time for your Day Master, Five Elements balance, daily fortune score, 10-year luck cycles, 2026–2027 outlook, lucky color, number and direction.">
+<meta name="keywords" content="four pillars of destiny, baZi, saju, korean astrology, free bazi reading, day master, five elements, daily fortune, 2027 forecast, tarot reading, major arcana">
+<link rel="canonical" href="https://go4910-dev.github.io/unsecheop/en/">
+<link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/">
+<link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/en/">
+<link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Unsecheop">
+<meta property="og:title" content="Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
+<meta property="og:description" content="Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles, 2026–2027 outlook — plus a daily 3-card tarot reading.">
+<meta property="og:url" content="https://go4910-dev.github.io/unsecheop/en/">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ko_KR">
+<title>Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune</title>
+<style>
+/* ============================================================
+   own-look 메모
+   이 페이지가 종이 밖에서 될 수 있는 것 셋:
+   1) 한지 두루마리에 먹으로 쓰고 주홍 인장을 찍은 사주첩 「운세첩」
+   2) 검은 옻칠에 자개를 박은 나전칠기 함
+   3) 타로 덱 한 벌
+   고른 것: 1) 사주첩. 바탕은 한지 아이보리(#f2ead8), 글은 먹(#1c1a16),
+   포인트는 금박(#b28a3c)과 주홍 인장(#b3372a).
+   다크 모드는 밤 먹지(#15130f) 위에 한지 글씨와 금박, 같은 주홍 인장.
+   명식표는 전통 원국표의 네 기둥 격자, 타로는 금테 두른 카드 한 벌로 선다.
+   ============================================================ */
+
+:root{
+  --paper:#f2ead8;
+  --paper-2:#e9dec6;
+  --paper-3:#faf5e8;
+  --ink:#1c1a16;
+  --ink-2:#4b4436;
+  --muted:#766b58;
+  --line:#cdbc95;
+  --line-strong:#9c8a63;
+  --gold:#b28a3c;
+  --gold-2:#d4b062;
+  --gold-soft:#e4d2a2;
+  --gold-text:#7a5a1c;
+  --red:#b3372a;
+  --red-2:#8c281d;
+  --red-soft:#f0d9cf;
+  --el-mok:#2c7652;
+  --el-hwa:#bf3627;
+  --el-to:#946313;
+  --el-geum:#6b655c;
+  --el-su:#1f3245;
+  --shadow:0 1px 0 rgba(255,255,255,.65) inset, 0 16px 34px -22px rgba(48,34,10,.55);
+  --font-serif:"Noto Serif", Georgia, "Times New Roman", "Nanum Myeongjo", serif;
+  --font-sans:Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, "Malgun Gothic", sans-serif;
+}
+
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#15130f;
+    --paper-2:#1c1914;
+    --paper-3:#221e17;
+    --ink:#efe6d2;
+    --ink-2:#cfc4ac;
+    --muted:#a89b84;
+    --line:#473e2e;
+    --line-strong:#6f6047;
+    --gold:#cfa75a;
+    --gold-2:#e3c17a;
+    --gold-soft:#3d3423;
+    --gold-text:#dcb870;
+    --red:#df6a51;
+    --red-2:#f08a73;
+    --red-soft:#3a221c;
+    --el-mok:#6bb994;
+    --el-hwa:#ea7b66;
+    --el-to:#d6a850;
+    --el-geum:#c7c0b0;
+    --el-su:#82a8cd;
+    --shadow:0 1px 0 rgba(255,255,255,.04) inset, 0 18px 40px -24px rgba(0,0,0,.95);
+  }
+}
+
+*, *::before, *::after{ box-sizing:border-box; }
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; }
+[hidden]{ display:none !important; }
+body{
+  margin:0;
+  min-height:100vh;
+  color:var(--ink);
+  font-family:var(--font-sans);
+  font-size:16px;
+  line-height:1.65;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  background-color:var(--paper);
+  background-image:
+    radial-gradient(1200px 520px at 50% -8%, rgba(206,172,98,.18), transparent 62%),
+    radial-gradient(900px 480px at 108% 40%, rgba(179,55,42,.06), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(120,95,50,.032) 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(90deg, rgba(120,95,50,.022) 0 1px, transparent 1px 7px);
+  background-attachment:fixed;
+  -webkit-tap-highlight-color:transparent;
+}
+@media (prefers-color-scheme: dark){
+  body{
+    background-image:
+      radial-gradient(1100px 520px at 50% -8%, rgba(207,167,90,.12), transparent 62%),
+      radial-gradient(900px 480px at 108% 40%, rgba(223,106,81,.06), transparent 60%),
+      repeating-linear-gradient(0deg, rgba(255,230,170,.022) 0 1px, transparent 1px 4px);
+  }
+}
+h1,h2,h3,p,ul,ol,figure{ margin:0; }
+ul,ol{ padding:0; list-style:none; }
+button, select, input{ font:inherit; color:inherit; }
+button{ cursor:pointer; }
+a{ color:inherit; }
+:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+
+.app{
+  max-width:1120px;
+  margin:0 auto;
+  padding:18px 16px calc(52px + env(safe-area-inset-bottom));
+  padding-left:max(16px, env(safe-area-inset-left));
+  padding-right:max(16px, env(safe-area-inset-right));
+}
+
+/* ---------- 머리말 ---------- */
+.masthead{ padding:6px 2px 14px; }
+.masthead-row{ display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.brand{ display:flex; align-items:center; gap:12px; min-width:0; }
+.seal{
+  flex:0 0 auto; width:48px; height:48px; display:grid; place-items:center;
+  background:var(--red); color:#fdf3df; border-radius:6px;
+  font-family:var(--font-serif); font-size:26px; font-weight:800; line-height:1;
+  box-shadow:inset 0 0 0 2px rgba(255,236,196,.5), inset 0 0 0 3px var(--red), 0 6px 14px -8px rgba(120,30,15,.7);
+  transform:rotate(-2deg);
+}
+.brand-name{ font-family:var(--font-serif); font-size:30px; font-weight:800; letter-spacing:.14em; line-height:1.15; }
+.brand-sub{ font-size:11.5px; letter-spacing:.28em; color:var(--muted); margin-top:2px; }
+.today-stamp{
+  flex:0 0 auto; text-align:right; font-size:12.5px; line-height:1.5; color:var(--ink-2);
+  padding-left:12px; border-left:1px solid var(--line);
+}
+.today-stamp b{ display:block; font-family:var(--font-serif); font-size:15px; letter-spacing:.04em; color:var(--ink); }
+.today-stamp span{ display:block; font-size:11.5px; color:var(--muted); letter-spacing:.02em; }
+.lede{
+  margin-top:14px; padding:10px 0 0; border-top:1px solid var(--line);
+  font-size:14.5px; line-height:1.7; color:var(--ink-2);
+}
+
+/* ---------- 탭 ---------- */
+.tabs{ display:grid; grid-template-columns:1fr 1fr; gap:8px; margin:8px 0 16px; }
+.tab{
+  min-height:48px; padding:6px 10px; border:1px solid var(--line-strong); border-radius:3px;
+  background:var(--paper); color:var(--ink); font-family:var(--font-serif); font-size:17px;
+  font-weight:700; letter-spacing:.16em; transition:background .2s, color .2s, transform .12s;
+}
+.tab:active{ transform:translateY(1px); }
+.tab[aria-selected="true"]{
+  background:var(--ink); color:var(--paper-3); border-color:var(--ink);
+  box-shadow:inset 0 0 0 2px var(--paper-3), inset 0 0 0 3px var(--gold); 
+}
+@media (prefers-color-scheme: dark){
+  .tab[aria-selected="true"]{ box-shadow:inset 0 0 0 2px var(--ink); }
+}
+
+/* ---------- 공통 카드(한지 조각) ---------- */
+.paper-card{
+  position:relative;
+  background:var(--paper-3);
+  border:1px solid var(--line-strong);
+  border-radius:3px;
+  padding:20px 16px 18px;
+  box-shadow:var(--shadow);
+  min-width:0;
+}
+.paper-card::before{
+  content:""; position:absolute; inset:5px; border:1px solid var(--gold-soft);
+  border-radius:2px; pointer-events:none; opacity:.7;
+}
+.paper-card > *{ position:relative; }
+.stack{ display:grid; gap:14px; }
+.two-col{ display:grid; gap:14px; grid-template-columns:minmax(0,1fr); }
+
+.sec-head{ display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+.sec-mark{
+  flex:0 0 auto; width:28px; height:28px; display:grid; place-items:center;
+  background:var(--red); color:#fdf3df; border-radius:3px;
+  font-family:var(--font-serif); font-size:15px; font-weight:700; line-height:1;
+  box-shadow:inset 0 0 0 1px rgba(255,232,186,.55);
+}
+.sec-head h2{ font-family:var(--font-serif); font-size:20px; font-weight:700; letter-spacing:.05em; line-height:1.25; }
+.sec-rule{ flex:1 1 30px; min-width:16px; height:1px; background:linear-gradient(90deg, var(--line-strong), transparent); }
+.sub-tag{ font-size:12px; color:var(--muted); letter-spacing:.02em; }
+.date-pill{
+  font-family:var(--font-serif); font-size:13px; border:1px solid var(--line-strong);
+  padding:3px 9px; border-radius:999px; color:var(--ink-2); background:var(--paper);
+}
+.sub-title{
+  font-family:var(--font-serif); font-size:17px; font-weight:700; letter-spacing:.04em;
+  margin:20px 0 8px; padding-top:14px; border-top:1px dashed var(--line);
+}
+.body{ font-size:14.5px; line-height:1.75; color:var(--ink-2); }
+.body + .body{ margin-top:6px; }
+.body.small{ font-size:13px; }
+.muted{ color:var(--muted); }
+.illu-title{ font-family:var(--font-serif); font-size:21px; font-weight:700; line-height:1.4; letter-spacing:.01em; }
+.illu-title.sm{ font-size:18px; margin-top:2px; }
+.divider{ height:1px; background:var(--line); margin:14px 0; }
+.lead-line{ font-size:13.5px; line-height:1.7; color:var(--ink-2); margin-top:10px; }
+.lead-line b{ font-weight:700; }
+
+/* ---------- 입력 폼 ---------- */
+.form-card{ padding:20px 16px 18px; }
+.form-note{ font-size:13px; line-height:1.65; color:var(--muted); margin-bottom:14px; }
+.field{ border:0; margin:0 0 14px; padding:0; min-width:0; }
+.field > legend, .field-label{
+  display:block; padding:0; margin-bottom:7px;
+  font-size:13px; font-weight:600; letter-spacing:.04em; color:var(--ink-2);
+}
+.seg{ display:grid; grid-template-columns:1fr 1fr; gap:0; }
+.seg-item{ position:relative; display:block; }
+.seg-item input{ position:absolute; inset:0; opacity:0; margin:0; cursor:pointer; }
+.seg-item span{
+  display:flex; align-items:center; justify-content:center; min-height:46px;
+  border:1px solid var(--line-strong); background:var(--paper); font-size:15px;
+  color:var(--ink-2); transition:background .18s, color .18s; text-align:center; padding:4px 6px;
+}
+.seg-item:first-child span{ border-radius:3px 0 0 3px; }
+.seg-item:last-child span{ border-radius:0 3px 3px 0; }
+.seg-item + .seg-item span{ margin-left:-1px; }
+.seg-item input:checked + span{
+  background:var(--ink); color:var(--paper-3); border-color:var(--ink); position:relative; z-index:1;
+  box-shadow:inset 0 0 0 1px var(--gold-soft);
+}
+.seg-item input:focus-visible + span{ outline:2px solid var(--gold); outline-offset:2px; }
+.date-row{ display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:7px; }
+select{
+  appearance:none; -webkit-appearance:none; width:100%; min-height:46px;
+  padding:0 30px 0 11px; font-size:16px; background-color:var(--paper);
+  border:1px solid var(--line-strong); border-radius:3px; color:var(--ink);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23b28a3c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:right 10px center; background-size:12px 8px;
+  text-overflow:ellipsis;
+}
+select:focus{ border-color:var(--gold); }
+select option{ color:#1c1a16; background:#faf5e8; }
+.field-hint{ font-size:12px; color:var(--muted); margin-top:6px; line-height:1.5; }
+.form-error{
+  font-size:13.5px; color:var(--red); background:var(--red-soft);
+  border:1px solid var(--red); border-left-width:3px; border-radius:3px;
+  padding:8px 10px; margin:2px 0 12px; line-height:1.5;
+}
+.btn-primary{
+  width:100%; min-height:54px; border:1px solid var(--red-2); border-radius:3px;
+  background:var(--red); color:#fff7e8; font-family:var(--font-serif); font-size:19px; font-weight:700;
+  letter-spacing:.1em; box-shadow:inset 0 0 0 1px rgba(255,224,170,.5), 0 12px 22px -14px rgba(130,34,16,.8);
+  transition:transform .12s, filter .18s;
+}
+.btn-primary:hover{ filter:brightness(1.05); }
+.btn-primary:active{ transform:translateY(1px) scale(.995); }
+.btn-ghost{
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  min-height:46px; padding:6px 14px; border:1px solid var(--line-strong); border-radius:3px;
+  background:var(--paper); color:var(--ink); font-size:14.5px; font-weight:600;
+  text-align:center; text-decoration:none; transition:background .18s, transform .12s;
+}
+.btn-ghost:hover{ background:var(--paper-2); }
+.btn-ghost:active{ transform:translateY(1px); }
+.form-foot{ font-size:12px; color:var(--muted); text-align:center; margin-top:10px; line-height:1.5; }
+.adv{ margin-top:14px; border-top:1px dashed var(--line); padding-top:4px; }
+.adv summary{
+  display:flex; align-items:center; gap:8px; min-height:44px; cursor:pointer; list-style:none;
+  font-size:13.5px; font-weight:600; color:var(--ink-2);
+}
+.adv summary::-webkit-details-marker{ display:none; }
+.adv summary::before{ content:"+"; font-family:var(--font-serif); font-size:16px; color:var(--gold-text); width:14px; text-align:center; }
+.adv[open] summary::before{ content:"−"; }
+.adv-body{ padding-top:8px; }
+.adv-body .field{ margin-bottom:12px; }
+
+/* ---------- 결과 배치 ---------- */
+.saju-grid{ display:grid; gap:14px; grid-template-columns:minmax(0,1fr); }
+.result-col{ display:grid; gap:14px; min-width:0; }
+
+/* ---------- 명식표 ---------- */
+.chart{ display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:6px; }
+.pillar{
+  border:1px solid var(--line-strong); background:var(--paper); border-radius:2px;
+  padding:7px 2px 6px; text-align:center; min-width:0;
+}
+.pillar.is-day{ border-color:var(--red); background:var(--paper-3); box-shadow:inset 0 0 0 1px var(--gold-soft); }
+.pillar-label{
+  font-size:12px; letter-spacing:.14em; color:var(--muted); display:flex; align-items:center;
+  justify-content:center; gap:4px; line-height:1.3; min-height:18px;
+}
+.pillar-label em{
+  font-style:normal; font-size:10px; background:var(--red); color:#fdf3df; border-radius:2px;
+  padding:1px 4px; letter-spacing:0;
+}
+.pillar-top, .pillar-bot{ padding:4px 0 3px; }
+.pillar-top{ border-bottom:1px dotted var(--line); }
+.sg{ display:block; font-size:11px; color:var(--muted); line-height:1.3; letter-spacing:.02em; }
+.char{
+  font-family:var(--font-serif); font-size:33px; font-weight:700; line-height:1.08; letter-spacing:0;
+}
+.char small{
+  display:block; font-family:var(--font-sans); font-size:10.5px; font-weight:500;
+  letter-spacing:.01em; opacity:.9; margin-top:1px; line-height:1.2;
+}
+.hid{ font-size:10px; color:var(--muted); border-top:1px dotted var(--line); padding-top:3px; line-height:1.4; letter-spacing:.01em; }
+.hid b{ font-weight:600; }
+.ws{ font-size:11px; color:var(--gold-text); font-weight:700; margin-top:2px; letter-spacing:.02em; }
+.pillar.is-empty{ display:flex; flex-direction:column; align-items:center; justify-content:center; border-style:dashed; }
+.empty-char{ font-family:var(--font-serif); font-size:32px; color:var(--muted); opacity:.55; line-height:1.2; margin:12px 0 4px; }
+.empty-note{ font-size:11px; color:var(--muted); line-height:1.4; margin-bottom:10px; }
+.el0{ color:var(--el-mok); }
+.el1{ color:var(--el-hwa); }
+.el2{ color:var(--el-to); }
+.el3{ color:var(--el-geum); }
+.el4{ color:var(--el-su); }
+
+.chip-row{ display:flex; flex-wrap:wrap; gap:6px; margin-top:10px; }
+.chip{
+  display:inline-flex; align-items:center; gap:6px; min-height:30px; padding:3px 10px;
+  border:1px solid var(--line); border-radius:999px; font-size:12.5px; line-height:1.4;
+  color:var(--ink-2); background:var(--paper);
+}
+.chip b{ font-weight:700; color:var(--ink); }
+.chip.warn{ border-color:var(--red); color:var(--red); background:var(--red-soft); }
+.chart-meta{ margin-top:10px; }
+.chart-note{ font-size:11.5px; color:var(--muted); line-height:1.55; margin-top:8px; }
+
+/* ---------- 막대 그래프 ---------- */
+.bars{ display:grid; gap:8px; }
+.bar-row{ display:grid; grid-template-columns:62px minmax(0,1fr) 52px; align-items:center; gap:8px; font-size:13px; }
+.bar-name{ display:flex; align-items:baseline; gap:4px; font-weight:600; line-height:1.2; }
+.bar-name .h{ font-family:var(--font-serif); font-size:15px; }
+.bar-name .k{ font-size:11px; color:var(--muted); font-weight:500; }
+.bar-track{ height:13px; border-radius:7px; background:var(--paper); border:1px solid var(--line); overflow:hidden; }
+.bar-fill{ height:100%; border-radius:6px; background:var(--c, var(--gold)); min-width:0; transition:width .8s cubic-bezier(.2,.8,.2,1); }
+.bar-val{ text-align:right; font-size:12px; color:var(--muted); white-space:nowrap; }
+.bar-val b{ color:var(--ink); font-weight:700; font-size:13px; }
+
+/* ---------- 기운 게이지 ---------- */
+.gauge-wrap{ margin:12px 0 6px; }
+.gauge-labels{ display:flex; justify-content:space-between; font-size:11.5px; color:var(--muted); margin-bottom:4px; }
+.gauge{
+  position:relative; height:12px; border-radius:6px; border:1px solid var(--line);
+  background:linear-gradient(90deg, rgba(31,50,69,.22) 0 42%, rgba(178,138,60,.22) 42% 55%, rgba(179,55,42,.24) 55% 100%);
+}
+.gauge-mark{
+  position:absolute; top:-6px; width:4px; height:24px; border-radius:2px; background:var(--ink);
+  box-shadow:0 0 0 2px var(--paper-3); transform:translateX(-50%);
+}
+.gauge-caption{ font-size:12.5px; color:var(--ink-2); margin-top:8px; line-height:1.6; }
+
+/* ---------- 오늘의 운세 ---------- */
+.today-ganji{ font-size:13.5px; color:var(--ink-2); margin-bottom:10px; }
+.today-ganji b{ font-family:var(--font-serif); color:var(--ink); font-size:15px; }
+.score-hero{
+  display:flex; align-items:center; gap:14px; padding:12px 14px; border:1px solid var(--line);
+  border-radius:3px; background:var(--paper); margin-bottom:12px;
+}
+.score-num{
+  flex:0 0 auto; display:flex; align-items:baseline; gap:2px; font-family:var(--font-serif);
+  color:var(--red); font-weight:800; line-height:1;
+}
+.score-num span{ font-size:46px; letter-spacing:-.01em; }
+.score-num small{ font-size:15px; font-weight:700; }
+.score-side{ min-width:0; }
+.score-side .tier{
+  display:inline-block; font-family:var(--font-serif); font-size:16px; font-weight:700;
+  letter-spacing:.04em; margin-bottom:2px;
+}
+.score-side p{ font-size:13px; line-height:1.55; color:var(--ink-2); }
+.tier-high{ color:var(--red); }
+.tier-mid{ color:var(--gold-text); }
+.tier-low{ color:var(--el-su); }
+
+.cats{ display:grid; gap:7px; margin:4px 0 12px; }
+.cat-row{ display:grid; grid-template-columns:58px minmax(0,1fr) 34px; align-items:center; gap:8px; font-size:13px; }
+.cat-row > span{ font-weight:600; color:var(--ink-2); }
+.cat-row > b{ text-align:right; font-family:var(--font-serif); font-size:15px; }
+.mini-track{ height:9px; border-radius:5px; background:var(--paper); border:1px solid var(--line); overflow:hidden; }
+.mini-fill{ height:100%; border-radius:4px; background:linear-gradient(90deg, var(--gold), var(--red)); transition:width .8s cubic-bezier(.2,.8,.2,1); }
+.cat-notes{ display:grid; gap:6px; margin:10px 0 12px; }
+.cat-notes li{ font-size:13px; line-height:1.65; color:var(--ink-2); padding-left:11px; position:relative; }
+.cat-notes li::before{ content:""; position:absolute; left:0; top:.62em; width:5px; height:5px; border-radius:50%; background:var(--gold); }
+.cat-notes b{ font-weight:700; color:var(--ink); }
+.advice-box{
+  border:1px solid var(--line-strong); border-left:3px solid var(--red); border-radius:2px;
+  padding:11px 12px; background:var(--paper); margin:4px 0 14px;
+}
+.advice-box h3{ font-family:var(--font-serif); font-size:14px; letter-spacing:.08em; color:var(--red); margin-bottom:4px; }
+.advice-box p{ font-size:14px; line-height:1.7; color:var(--ink); }
+.lucky-grid{ display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:8px; }
+.lucky-item{ border:1px solid var(--line); border-radius:3px; background:var(--paper); padding:9px 10px 8px; min-width:0; }
+.lucky-item > span{ display:block; font-size:11.5px; color:var(--muted); letter-spacing:.03em; }
+.lucky-item > b{ display:flex; align-items:center; gap:6px; flex-wrap:wrap; font-family:var(--font-serif); font-size:16px; font-weight:700; margin-top:3px; line-height:1.35; }
+.lucky-item > b small{ font-family:var(--font-sans); font-size:11.5px; font-weight:500; color:var(--muted); }
+.swatch{ flex:0 0 auto; width:15px; height:15px; border-radius:50%; border:1px solid var(--line-strong); box-shadow:inset 0 0 0 2px var(--paper-3); }
+
+/* ---------- 대운 ---------- */
+.daeun-row{
+  display:flex; gap:7px; overflow-x:auto; padding:2px 2px 10px; margin:0 -2px;
+  scroll-snap-type:x proximity; -webkit-overflow-scrolling:touch;
+}
+.daeun-item{
+  flex:0 0 88px; scroll-snap-align:start; position:relative;
+  display:flex; flex-direction:column; align-items:center; gap:1px;
+  border:1px solid var(--line-strong); border-radius:3px; background:var(--paper);
+  padding:8px 4px 7px; text-align:center; min-height:104px;
+}
+.daeun-item.is-now{ border-color:var(--red); background:var(--paper-3); box-shadow:inset 0 0 0 1px var(--gold-soft); }
+.daeun-item.is-past{ opacity:.6; }
+.d-age{ font-size:11px; color:var(--muted); white-space:nowrap; }
+.d-gz{ font-family:var(--font-serif); font-size:21px; font-weight:700; line-height:1.2; letter-spacing:.02em; }
+.d-sg{ font-size:11.5px; color:var(--ink-2); line-height:1.3; }
+.d-year{ font-size:10.5px; color:var(--muted); }
+.now-tag{
+  position:absolute; top:-1px; right:-1px; font-style:normal; font-size:10px; font-weight:700;
+  background:var(--red); color:#fdf3df; padding:1px 5px; border-radius:0 3px 0 4px; letter-spacing:.04em;
+}
+.daeun-now{ margin-top:6px; padding:11px 12px; border:1px solid var(--line); border-radius:3px; background:var(--paper); }
+.daeun-title{ font-size:14.5px; font-weight:600; margin-bottom:4px; line-height:1.5; }
+.daeun-title b{ font-family:var(--font-serif); font-size:17px; color:var(--red); }
+
+/* ---------- 세운 ---------- */
+.year-grid{ display:grid; gap:10px; grid-template-columns:minmax(0,1fr); }
+.year-card{ border:1px solid var(--line-strong); border-radius:3px; background:var(--paper); padding:12px; min-width:0; }
+.year-card.is-next{ border-color:var(--red); box-shadow:inset 0 0 0 1px var(--gold-soft); }
+.year-top{ display:flex; align-items:baseline; gap:8px; flex-wrap:wrap; }
+.year-num{ font-family:var(--font-serif); font-size:21px; font-weight:800; letter-spacing:.02em; }
+.year-gz{ font-family:var(--font-serif); font-size:17px; font-weight:700; color:var(--red); }
+.year-name{ font-size:12.5px; color:var(--muted); }
+.year-score{ margin-left:auto; font-family:var(--font-serif); font-size:20px; font-weight:800; }
+.year-score small{ font-size:12px; font-weight:600; color:var(--muted); margin-left:1px; }
+.year-tags{ display:flex; flex-wrap:wrap; gap:5px; margin:7px 0 8px; }
+.year-tags .chip{ min-height:26px; font-size:11.5px; padding:2px 8px; }
+.year-cats{ margin-top:8px; padding-top:7px; border-top:1px dotted var(--line); font-size:12px; color:var(--ink-2); display:flex; gap:10px; flex-wrap:wrap; }
+.year-cats b{ font-family:var(--font-serif); font-size:13.5px; }
+.month-chart{ display:grid; grid-template-columns:repeat(12, minmax(0,1fr)); gap:4px; align-items:end; height:128px; margin:6px 0 4px; }
+.mcol{ display:flex; flex-direction:column; justify-content:flex-end; align-items:center; gap:3px; height:100%; min-width:0; }
+.mval{ font-size:9.5px; color:var(--muted); line-height:1; font-variant-numeric:tabular-nums; }
+.mbar{ width:100%; max-width:20px; border-radius:3px 3px 0 0; background:var(--gold); min-height:5px; }
+.mcol.is-high .mbar{ background:var(--red); }
+.mcol.is-low .mbar{ background:var(--line-strong); opacity:.75; }
+.mlabel{ font-size:10.5px; color:var(--muted); line-height:1.2; white-space:nowrap; }
+.month-note{ font-size:13px; color:var(--ink-2); line-height:1.65; margin-top:6px; }
+.month-note b{ color:var(--ink); }
+
+/* ---------- 시기 조언 ---------- */
+.advice-grid{ display:grid; gap:10px; grid-template-columns:minmax(0,1fr); }
+.advice-item{ border:1px solid var(--line); border-radius:3px; background:var(--paper); padding:12px; }
+.advice-item h3{ font-family:var(--font-serif); font-size:16px; letter-spacing:.06em; margin-bottom:6px; display:flex; align-items:center; gap:7px; }
+.advice-item h3 .dot{ width:8px; height:8px; border-radius:50%; background:var(--red); flex:0 0 auto; }
+.advice-item p{ font-size:13px; line-height:1.7; color:var(--ink-2); }
+.advice-item p + p{ margin-top:3px; }
+.advice-item .kv{ display:flex; gap:6px; flex-wrap:wrap; margin-top:7px; }
+.advice-item .kv span{ font-size:12px; border:1px solid var(--line-strong); border-radius:999px; padding:2px 9px; background:var(--paper-3); }
+.advice-item .kv b{ color:var(--red); font-weight:700; }
+
+/* ---------- 공유 ---------- */
+.share-row{ display:flex; gap:8px; flex-wrap:wrap; margin-top:12px; }
+.share-row > *{ flex:1 1 150px; }
+.share-row .btn-ghost{ min-height:48px; }
+
+/* ---------- 프리미엄 잠금 티저 ---------- */
+.premium-card{ overflow:hidden; }
+.premium-card::after{
+  content:""; position:absolute; right:-46px; top:-46px; width:150px; height:150px; border-radius:50%;
+  background:radial-gradient(circle at 40% 60%, rgba(179,55,42,.16), rgba(179,55,42,0) 70%);
+  pointer-events:none;
+}
+.premium-kicker{ font-size:12px; letter-spacing:.22em; color:var(--red); font-weight:700; margin-bottom:2px; }
+.premium-title{ font-family:var(--font-serif); font-size:23px; font-weight:800; line-height:1.35; letter-spacing:.01em; }
+.lock-badge{
+  display:inline-flex; align-items:center; gap:5px; font-size:12px; font-weight:700;
+  border:1px solid var(--line-strong); border-radius:999px; padding:3px 9px; color:var(--ink-2); background:var(--paper);
+}
+.lock-badge svg{ width:13px; height:13px; }
+.premium-card .body{ margin-top:8px; }
+.locked-wrap{ position:relative; margin:12px 0; border:1px solid var(--line); border-radius:3px; background:var(--paper); overflow:hidden; }
+.blurred{
+  padding:12px 14px; font-size:13px; line-height:1.9; color:var(--ink-2);
+  filter:blur(4.2px); user-select:none; pointer-events:none; opacity:.75;
+}
+.blurred p + p{ margin-top:2px; }
+.locked-veil{
+  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(180deg, rgba(250,245,232,.25), rgba(250,245,232,.86));
+  font-size:12.5px; font-weight:700; letter-spacing:.08em; color:var(--ink-2);
+}
+@media (prefers-color-scheme: dark){ .locked-veil{ background:linear-gradient(180deg, rgba(34,30,23,.25), rgba(34,30,23,.9)); } }
+.locked-chapters{ display:grid; gap:6px; margin:10px 0 12px; }
+.locked-chapters li{
+  display:flex; align-items:baseline; gap:8px; font-size:13px; line-height:1.6; color:var(--ink-2);
+  padding-bottom:6px; border-bottom:1px dotted var(--line);
+}
+.locked-chapters li:last-child{ border-bottom:0; padding-bottom:0; }
+.locked-chapters li span{ flex:0 0 auto; font-family:var(--font-serif); font-size:12px; font-weight:700; color:var(--red); letter-spacing:.02em; }
+.locked-chapters li em{ margin-left:auto; font-style:normal; font-size:11.5px; color:var(--muted); white-space:nowrap; }
+.price-row{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:10px 0 12px; }
+.price{ font-family:var(--font-serif); font-size:27px; font-weight:800; color:var(--ink); }
+.price small{ font-size:12.5px; font-weight:600; color:var(--muted); margin-left:3px; }
+.price-note{ font-size:12px; color:var(--muted); line-height:1.5; }
+.premium-detail{ margin-top:12px; padding:12px; border:1px dashed var(--line-strong); border-radius:3px; background:var(--paper); }
+.premium-detail p{ font-size:13px; line-height:1.7; color:var(--ink-2); }
+.premium-detail .ph-note{ font-size:11.5px; color:var(--muted); margin:6px 0 10px; }
+.premium-detail .btn-ghost{ width:100%; }
+
+/* ---------- 수익화 슬롯 ---------- */
+.money-card{ margin-top:14px; }
+.partner-desc{ font-size:13.5px; line-height:1.7; color:var(--ink-2); margin-bottom:10px; }
+.slot-box{
+  position:relative; border:1px dashed var(--line-strong); border-radius:4px;
+  background:var(--paper); padding:16px 12px 14px; text-align:center;
+}
+.slot-tag{
+  display:inline-block; font-size:10.5px; font-weight:700; letter-spacing:.16em; color:var(--gold-text);
+  border:1px solid var(--line-strong); border-radius:2px; padding:1px 7px; background:var(--paper-3); margin-bottom:6px;
+}
+.slot-hint{ font-size:12.5px; color:var(--muted); line-height:1.55; }
+.slot-rows{ display:flex; gap:8px; justify-content:center; margin-top:10px; }
+.slot-rows span{ display:block; height:44px; border-radius:3px; background:linear-gradient(135deg, var(--paper-2), var(--paper)); border:1px solid var(--line); }
+.slot-rows span:nth-child(1){ width:34%; }
+.slot-rows span:nth-child(2){ width:26%; }
+.slot-rows span:nth-child(3){ width:22%; }
+.ad-slot{
+  margin-top:12px; border:1px dashed var(--line-strong); border-radius:4px; background:var(--paper);
+  padding:18px 12px; text-align:center; min-height:96px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+}
+.ad-slot .slot-tag{ margin-bottom:2px; }
+
+/* ---------- 타로 ---------- */
+.tarot-intro{ margin-bottom:14px; }
+.tarot-board{ display:grid; gap:14px; }
+.tarot-grid{ display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:10px; align-items:start; }
+.tarot-slot{ display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; }
+.pos-head{ display:flex; flex-direction:column; align-items:center; line-height:1.2; }
+.pos-ko{ font-family:var(--font-serif); font-size:17px; font-weight:700; letter-spacing:.2em; margin-left:.2em; }
+.pos-hanja{ font-size:10.5px; letter-spacing:.18em; color:var(--muted); font-family:var(--font-serif); }
+.flip-card{
+  display:block; width:100%; aspect-ratio:5 / 8; min-height:44px; padding:0; border:0; background:none;
+  perspective:900px; -webkit-perspective:900px; position:relative; text-align:center;
+  transition:transform .12s; appearance:none; -webkit-appearance:none;
+}
+.flip-card:active{ transform:translateY(1px); }
+.flip-inner{
+  position:relative; display:block; width:100%; height:100%;
+  transform-style:preserve-3d; -webkit-transform-style:preserve-3d;
+  transition:transform .78s cubic-bezier(.22,.78,.22,1);
+}
+.flip-card.is-flipped .flip-inner{ transform:rotateY(180deg); }
+.face{
+  position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  border-radius:6px; overflow:hidden;
+  -webkit-backface-visibility:hidden; backface-visibility:hidden;
+}
+.face.back{
+  background:
+    radial-gradient(circle at 50% 30%, rgba(212,176,98,.18), transparent 55%),
+    repeating-linear-gradient(45deg, rgba(212,176,98,.07) 0 1px, transparent 1px 9px),
+    repeating-linear-gradient(-45deg, rgba(212,176,98,.07) 0 1px, transparent 1px 9px),
+    #1d1a15;
+  border:1px solid var(--gold);
+  box-shadow:inset 0 0 0 5px #1d1a15, inset 0 0 0 6px var(--gold-2), inset 0 0 0 8px #1d1a15, inset 0 0 0 9px rgba(212,176,98,.5);
+  color:var(--gold-2);
+}
+.back-mark{
+  width:44%; aspect-ratio:1; display:grid; place-items:center; border:1px solid var(--gold-2);
+  transform:rotate(45deg); font-family:var(--font-serif); font-size:22px; font-weight:700; color:var(--gold-2);
+  box-shadow:0 0 0 3px #1d1a15, 0 0 0 4px rgba(212,176,98,.55); background:rgba(212,176,98,.05);
+}
+.back-mark span{ transform:rotate(-45deg); display:block; }
+.face.front{
+  transform:rotateY(180deg);
+  background:radial-gradient(circle at 50% 18%, #fffaf0, var(--paper-3) 70%);
+  border:1px solid var(--line-strong); color:var(--ink);
+  box-shadow:inset 0 0 0 4px var(--paper-3), inset 0 0 0 5px var(--gold-soft), 0 10px 20px -14px rgba(50,35,10,.6);
+  padding:8px 5px 7px; gap:1px;
+}
+@media (prefers-color-scheme: dark){
+  .face.front{ background:radial-gradient(circle at 50% 18%, #2b251b, var(--paper-3) 72%); }
+}
+.t-num{ font-family:var(--font-serif); font-size:12.5px; font-weight:700; letter-spacing:.12em; color:var(--gold-text); line-height:1; }
+.t-art{ width:66%; max-width:150px; aspect-ratio:1; color:var(--ink); margin:2px 0; }
+.t-art svg{ width:100%; height:100%; display:block; }
+.t-art svg *{ vector-effect:non-scaling-stroke; }
+.t-name{ font-family:var(--font-serif); font-size:14px; font-weight:700; letter-spacing:.02em; line-height:1.25; }
+.t-en{ font-size:9.5px; letter-spacing:.08em; color:var(--muted); text-transform:uppercase; line-height:1.2; }
+.t-orient{ display:none; font-size:9.5px; font-weight:700; color:var(--red); letter-spacing:.06em; margin-top:2px; }
+.flip-card.is-rev .t-orient{ display:block; }
+.flip-card.is-rev .t-num, .flip-card.is-rev .t-art{ transform:rotate(180deg); }
+.pos-sub{ font-size:11.5px; line-height:1.45; color:var(--muted); text-align:center; }
+.tarot-status{ font-size:13.5px; color:var(--ink-2); text-align:center; line-height:1.6; min-height:22px; }
+.center-row{ display:flex; justify-content:center; gap:8px; flex-wrap:wrap; }
+.tarot-reading{ display:grid; gap:0; margin-top:2px; }
+.reading-item{ display:grid; grid-template-columns:56px minmax(0,1fr); gap:10px; padding:13px 0; border-top:1px solid var(--line); }
+.reading-item:last-of-type{ border-bottom:1px solid var(--line); }
+.r-pos{ font-family:var(--font-serif); font-size:14px; font-weight:700; letter-spacing:.14em; color:var(--red); line-height:1.3; }
+.r-pos small{ display:block; font-family:var(--font-sans); font-size:10.5px; font-weight:500; color:var(--muted); letter-spacing:0; margin-top:2px; }
+.r-body h3{ font-family:var(--font-serif); font-size:18px; font-weight:700; line-height:1.3; margin-bottom:3px; }
+.r-body h3 em{ font-style:normal; font-size:11px; font-weight:700; border:1px solid var(--line-strong); border-radius:999px; padding:1px 7px; margin-left:5px; vertical-align:middle; color:var(--red); }
+.r-body p{ font-size:14px; line-height:1.7; color:var(--ink-2); }
+.r-kw{ display:flex; gap:5px; flex-wrap:wrap; margin:6px 0 5px; }
+.r-kw span{ font-size:11px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:1px 8px; background:var(--paper); }
+.r-tip{ margin-top:6px; font-size:13px; color:var(--ink); font-weight:600; line-height:1.55; }
+.r-tip::before{ content:"☞ "; color:var(--red); font-weight:700; }
+.tarot-summary{ margin-top:14px; padding:13px 14px; border:1px solid var(--line-strong); border-left:3px solid var(--red); background:var(--paper); border-radius:2px; }
+.tarot-summary h3{ font-family:var(--font-serif); font-size:15px; letter-spacing:.08em; color:var(--red); margin-bottom:5px; }
+.tarot-summary p{ font-size:14.5px; line-height:1.75; color:var(--ink); }
+
+/* ---------- 푸터 ---------- */
+.site-foot{ margin-top:22px; padding-top:14px; border-top:1px solid var(--line); font-size:11.5px; line-height:1.7; color:var(--muted); }
+.site-foot .foot-meta{ margin-top:4px; font-size:10.5px; }
+
+/* ---------- 토스트 ---------- */
+.toast{
+  position:fixed; left:50%; bottom:calc(20px + env(safe-area-inset-bottom)); z-index:120;
+  max-width:calc(100vw - 32px); transform:translate(-50%, 16px); opacity:0; pointer-events:none;
+  background:var(--ink); color:var(--paper-3); font-size:13.5px; line-height:1.5; text-align:center;
+  padding:11px 18px; border-radius:999px; box-shadow:0 12px 26px -12px rgba(0,0,0,.6);
+  transition:opacity .22s, transform .22s;
+}
+.toast.show{ opacity:1; transform:translate(-50%, 0); }
+
+/* 수동 복사 패널 — 선택 가능한 평문 */
+.manual-copy{ margin-top:10px; }
+.copy-text{
+  margin:0; padding:11px 12px; font:13px/1.7 var(--font-sans); color:var(--ink);
+  background:var(--paper); border:1px solid var(--line-strong); border-radius:3px;
+  white-space:pre-wrap; word-break:break-word; max-height:280px; overflow:auto;
+  user-select:text; -webkit-user-select:text; -webkit-touch-callout:default; cursor:text;
+}
+
+/* ---------- 넓은 화면 ---------- */
+@media (min-width: 860px){
+  .app{ padding:30px 32px calc(64px + env(safe-area-inset-bottom)); }
+  .brand-name{ font-size:36px; }
+  .brand-sub{ font-size:12px; }
+  .lede{ font-size:15px; max-width:760px; }
+  .tabs{ max-width:420px; }
+  .saju-grid{ grid-template-columns:396px minmax(0,1fr); gap:22px; align-items:start; }
+  .saju-grid:not(.has-result){ grid-template-columns:minmax(0,640px); justify-content:center; }
+  .form-card{ position:sticky; top:18px; }
+  .two-col{ grid-template-columns:repeat(2, minmax(0,1fr)); gap:14px; }
+  .year-grid{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .advice-grid{ grid-template-columns:repeat(3, minmax(0,1fr)); }
+  .lucky-grid{ grid-template-columns:repeat(4, minmax(0,1fr)); }
+  .char{ font-size:40px; }
+  .chart{ gap:10px; }
+  .pillar{ padding:10px 4px 8px; }
+  .daeun-row{ display:grid; grid-template-columns:repeat(8, minmax(0,1fr)); overflow:visible; gap:7px; }
+  .daeun-item{ flex:none; }
+  .tarot-board{ max-width:880px; margin:0 auto; }
+  .tarot-grid{ gap:26px; max-width:660px; justify-self:center; width:100%; }
+  .t-name{ font-size:18px; }
+  .t-num{ font-size:14px; }
+  .t-en{ font-size:10.5px; }
+  .reading-item{ grid-template-columns:84px minmax(0,1fr); gap:14px; }
+  .r-body h3{ font-size:21px; }
+  .premium-title{ font-size:27px; }
+}
+
+@media (min-width: 860px) and (max-width: 1020px){
+  .saju-grid{ grid-template-columns:340px minmax(0,1fr); }
+}
+
+@media (max-width: 359px){
+  .brand-name{ font-size:25px; }
+  .brand-sub{ letter-spacing:.16em; }
+  .today-stamp{ font-size:11px; padding-left:8px; }
+  .today-stamp span{ font-size:10px; }
+  .char{ font-size:29px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  *, *::before, *::after{ transition-duration:.01ms !important; animation-duration:.01ms !important; scroll-behavior:auto !important; }
+}
+</style>
+/* ---------- English typography & language switch ---------- */
+.brand-name{ letter-spacing:.05em; }
+.brand-sub{ letter-spacing:.18em; }
+.masthead-tools{ display:flex; justify-content:flex-end; margin-top:6px; }
+.lang-switch{
+  display:inline-flex; align-items:center; justify-content:center; min-height:40px; padding:4px 13px;
+  border:1px solid var(--line-strong); border-radius:3px; background:var(--paper); color:var(--ink);
+  font-size:13px; font-weight:700; letter-spacing:.06em; text-decoration:none; cursor:pointer;
+  transition:background .18s, transform .12s;
+}
+.lang-switch:hover{ background:var(--paper-2); }
+.lang-switch:active{ transform:translateY(1px); }
+.tab{ letter-spacing:.06em; }
+.pos-ko{ letter-spacing:.06em; margin-left:0; }
+.sec-head h2{ letter-spacing:.02em; }
+.r-pos{ letter-spacing:.04em; }
+@media (max-width: 520px){
+  .brand-name{ font-size:24px; }
+  .brand-sub{ font-size:10px; letter-spacing:.12em; }
+  .today-stamp{ font-size:11px; padding-left:8px; }
+  .today-stamp b{ font-size:13px; }
+  .today-stamp span{ font-size:10px; letter-spacing:0; }
+  .tab{ font-size:15px; letter-spacing:.02em; }
+  .pos-ko{ font-size:14px; }
+}
+@media (max-width: 359px){
+  .brand-name{ font-size:21px; }
+  .today-stamp{ display:none; }
+}
+</head>
+<body>
+<div class="app">
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="brand">
+        <span class="seal" aria-hidden="true">運</span>
+        <div class="brand-text">
+          <p class="brand-name">Unsecheop</p>
+          <p class="brand-sub">FOUR PILLARS · DAILY FORTUNE · TAROT</p>
+        </div>
+      </div>
+      <div class="today-stamp" id="today-stamp" aria-live="polite"></div>
+    </div>
+    <div class="masthead-tools"><a class="lang-switch" href="../" hreflang="ko" lang="ko" aria-label="Switch to the Korean version">한국어</a></div>
+    <p class="lede">Read the eight characters of your birth — your Day Master, Five Elements, today's flow, 10-year luck cycles and the 2026–2027 outlook — unfolded on one page.</p>
+  </header>
+
+  <nav class="tabs" role="tablist" aria-label="Reading menu">
+    <button class="tab" type="button" role="tab" id="tab-saju" aria-controls="panel-saju" aria-selected="true">Four Pillars</button>
+    <button class="tab" type="button" role="tab" id="tab-tarot" aria-controls="panel-tarot" aria-selected="false" tabindex="-1">Daily Tarot</button>
+  </nav>
+
+  <main>
+    <!-- ================= Four Pillars ================= -->
+    <section id="panel-saju" role="tabpanel" aria-labelledby="tab-saju">
+      <div class="saju-grid" id="saju-grid">
+        <form class="paper-card form-card" id="saju-form" novalidate>
+          <div class="sec-head"><span class="sec-mark" aria-hidden="true">命</span><h2>Request Your Chart</h2></div>
+          <p class="form-note">Enter the year, month, day and hour you were born to cast your Four Pillars. Everything is calculated and stored only on this device.</p>
+
+          <fieldset class="field">
+            <legend>Gender</legend>
+            <div class="seg">
+              <label class="seg-item"><input type="radio" name="gender" value="M" checked><span>Male</span></label>
+              <label class="seg-item"><input type="radio" name="gender" value="F"><span>Female</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend>Calendar</legend>
+            <div class="seg">
+              <label class="seg-item"><input type="radio" name="cal" value="solar" checked><span>Solar</span></label>
+              <label class="seg-item"><input type="radio" name="cal" value="lunar"><span>Lunar</span></label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label class="field-label" for="birth-year">Date of birth</label>
+            <div class="date-row">
+              <select id="birth-year" name="year" aria-label="Birth year"></select>
+              <select id="birth-month" name="month" aria-label="Birth month"></select>
+              <select id="birth-day" name="day" aria-label="Birth day"></select>
+            </div>
+            <p class="field-hint" id="lunar-hint" hidden>Lunar dates are converted with the standard 1900–2100 lunar calendar. In years with a leap month, a “Leap …” option appears in the month list.</p>
+          </div>
+
+          <div class="field">
+            <label class="field-label" for="birth-hour">Time of birth</label>
+            <select id="birth-hour" name="hour"></select>
+            <p class="field-hint">If you do not know the hour, we read the six characters (Year, Month, Day) and calculate luck cycles from noon.</p>
+          </div>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+
+          <button class="btn-primary" type="submit" id="btn-submit">Reveal My Four Pillars</button>
+          <p class="form-foot">Your details stay on this device and are never sent to a server.</p>
+
+          <details class="adv">
+            <summary>Advanced — Zi-hour rule · Time zone · Birth city</summary>
+            <div class="adv-body">
+              <div class="field">
+                <label class="field-label" for="jasi">Zi hour (23:00–01:00) convention</label>
+                <select id="jasi">
+                  <option value="jo" selected>Standard Zi — the day changes at 23:00 (default)</option>
+                  <option value="ya">Late Zi — 23:00–24:00 stays on the same day</option>
+                </select>
+                <p class="field-hint">Standard Zi treats births from 23:00 as the next day for both the day pillar and the hour pillar. Late Zi keeps the day pillar on the same day and only takes the hour stem from the next day's Day Master.</p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="tz">Time zone at birth (UTC offset)</label>
+                <select id="tz"></select>
+                <p class="field-hint">Choose the UTC offset in effect at your birthplace and birth time — if daylight saving was active, pick the offset one hour ahead. The default follows this device.</p>
+              </div>
+              <div class="field">
+                <label class="field-label" for="region">Birth city — true solar time correction (optional)</label>
+                <select id="region"></select>
+                <p class="field-hint">Adds the longitude difference plus the equation of time, like a sundial (usually within ±30–60 minutes). Choosing a city sets its standard time zone above; adjust the zone yourself if daylight saving applied.</p>
+              </div>
+            </div>
+          </details>
+        </form>
+
+        <section id="saju-result" class="result-col" hidden aria-live="polite" aria-label="Four Pillars reading result"></section>
+      </div>
+    </section>
+
+    <!-- ================= Daily Tarot ================= -->
+    <section id="panel-tarot" role="tabpanel" aria-labelledby="tab-tarot" hidden>
+      <div class="paper-card tarot-intro">
+        <div class="sec-head"><span class="sec-mark" aria-hidden="true">占</span><h2>Daily 3-Card Tarot</h2></div>
+        <p class="body">Hold a question in mind, then tap one card for each of the three positions — Past, Present and Advice. The 22 Major Arcana are read upright or reversed.</p>
+      </div>
+      <div class="tarot-board">
+        <div class="tarot-grid" id="tarot-grid"></div>
+        <p class="tarot-status" id="tarot-status" aria-live="polite">Tap each of the three cards in turn to turn it over.</p>
+        <div class="center-row"><button class="btn-ghost" type="button" id="tarot-reset">Draw again</button></div>
+        <div class="tarot-reading" id="tarot-reading" hidden></div>
+      </div>
+    </section>
+
+    <!-- ================= Monetisation slot: lucky item ================= -->
+    <section class="paper-card money-card" id="partner-card" aria-labelledby="partner-title">
+      <div class="sec-head"><span class="sec-mark" aria-hidden="true">緣</span><h2 id="partner-title">Today's Lucky Item</h2></div>
+      <p class="partner-desc" id="partner-desc">Once you cast your chart, we can pick a lucky item that matches the element supporting you today. The area below is reserved for partner recommendations.</p>
+      <!-- [Monetisation slot 1 · lucky item / affiliate banner]
+           Paste an affiliate product banner or link (e.g. Amazon Associates) into <div id="partner-slot"> below. -->
+      <div id="partner-slot" class="slot-box" data-slot="partner">
+        <span class="slot-tag">PARTNER SPOT</span>
+        <p class="slot-hint">Paste an affiliate product banner or link here (e.g., Amazon Associates).</p>
+        <div class="slot-rows" aria-hidden="true"><span></span><span></span><span></span></div>
+      </div>
+    </section>
+
+    <!-- [Monetisation slot 2 · bottom ad slot]
+         Google AdSense ad unit (<ins class="adsbygoogle"> + script) goes inside <aside id="ad-slot-bottom">.
+         The site-wide AdSense script is already loaded in <head>. -->
+    <aside class="ad-slot" id="ad-slot-bottom" data-slot="ad" aria-label="Advertisement" hidden>
+      <span class="slot-tag">AD</span>
+      <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-9706636371252464" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+  </main>
+
+  <footer class="site-foot">
+    <p>Unsecheop provides entertainment and reference content based on traditional East Asian astrology and tarot. Do not rely on it for medical, legal or financial decisions.</p>
+    <p class="foot-meta">Calendar basis: 24 solar terms from apparent solar longitude (checked against Korea Astronomy and Space Science Institute term times) · 60-day cycle anchored to 2000-01-01 = 戊午 (Wu-Wu) · standard lunar calendar 1900–2100 · day and hour pillars follow the time zone and Zi-hour convention you select · true solar time correction adds longitude and the equation of time.</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============================================================
+     Tarot Major Arcana — 22 inline SVG symbols (sprite · no external requests)
+     ============================================================ -->
+<svg width="0" height="0" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="g0" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="16" r="7"/><path d="M50 5V3M50 29v-2M36 16h-2M66 16h-2M40 6l-2-2M60 6l2-2"/><path d="M16 86c10-2 14-12 24-12s10 10 20 6 12-12 20-14"/><circle cx="72" cy="56" r="6"/><path d="M72 50c0-6 4-9 8-10"/></g></symbol>
+    <symbol id="g1" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 60C42 46 26 46 26 60s16 14 24 0c8-14 24-14 24 0s-16 14-24 0Z"/><path d="M32 84h36"/><path d="M38 78L65 32"/><path d="M65 32l-1-9M65 32l9-1M61 37l-7-4M70 28l6-5"/></g></symbol>
+    <symbol id="g2" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M60 14a24 24 0 1 0 0 48a18 18 0 1 1 0-48Z"/><path d="M20 86V64M80 86V64M14 64h12M74 64h12"/><rect x="40" y="72" width="20" height="10" rx="1"/></g></symbol>
+    <symbol id="g3" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 44l8-20 12 14 12-14 8 20Z"/><path d="M30 44v6h40v-6"/><circle cx="38" cy="20" r="2.6"/><circle cx="62" cy="20" r="2.6"/><circle cx="50" cy="33" r="2.6"/><path d="M50 88V66M42 88c0-8 3-12 8-14M58 88c0-8-3-12-8-14"/></g></symbol>
+    <symbol id="g4" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 80l22-38 14 18 12-24 24 44Z"/><circle cx="76" cy="22" r="6"/><path d="M14 86h72"/></g></symbol>
+    <symbol id="g5" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 24v58"/><path d="M34 40h32M40 52h20"/><circle cx="50" cy="17" r="5"/><circle cx="26" cy="76" r="8"/><path d="M32 70l14-8"/></g></symbol>
+    <symbol id="g6" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="40" cy="62" r="17"/><circle cx="60" cy="62" r="17"/><circle cx="50" cy="20" r="8"/><path d="M50 7V5M35 20h-2M67 20h-2M40 9l-2-2M60 9l2-2"/></g></symbol>
+    <symbol id="g7" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="28" y="50" width="44" height="24" rx="2"/><circle cx="36" cy="82" r="6"/><circle cx="64" cy="82" r="6"/><path d="M26 50h48M50 50V34"/><path d="M50 24l5 6h8l-6 6 2 8-9-5-9 5 2-8-6-6h8Z"/></g></symbol>
+    <symbol id="g8" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="58" r="15"/><path d="M50 39v-4M67 44l3-3M77 58h3M67 72l3 3M50 77v4M33 72l-3 3M23 58h-3M33 44l-3-3"/><path d="M50 26c-6-7-16-7-16 0s10 9 16 0c6-7 16-7 16 0s-10 9-16 0Z"/><circle cx="42" cy="55" r="1.8" fill="currentColor" stroke="none"/><circle cx="58" cy="55" r="1.8" fill="currentColor" stroke="none"/><path d="M44 65c4 3 8 3 12 0"/></g></symbol>
+    <symbol id="g9" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M68 14v72"/><path d="M42 38c0-6 4-10 8-10s8 4 8 10"/><path d="M32 46l10-8h16l8 8v18l-8 8H42l-10-8Z"/><path d="M42 46h24M42 64h24"/><path d="M50 48l2 5h5l-4 3 2 5-5-3-5 3 2-5-4-3h5Z"/></g></symbol>
+    <symbol id="g10" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="50" r="25"/><circle cx="50" cy="50" r="5"/><path d="M50 25v50M25 50h50M32 32l36 36M68 32L32 68"/><circle cx="50" cy="50" r="15" stroke-dasharray="3 6"/></g></symbol>
+    <symbol id="g11" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 20v64M38 86h24M24 32h52"/><path d="M24 32L16 55M24 32l8 23M12 55c0 7 24 7 24 0"/><path d="M76 32L68 55M76 32l8 23M64 55c0 7 24 7 24 0"/><circle cx="50" cy="18" r="3"/></g></symbol>
+    <symbol id="g12" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 16h52M50 16v14"/><path d="M50 30v32"/><path d="M36 50h28"/><path d="M50 30l-10-10M50 30l10-10"/><circle cx="50" cy="72" r="8"/></g></symbol>
+    <symbol id="g13" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M30 86L62 22"/><path d="M62 22c16-2 26 10 28 28c-10-10-18-14-28-14"/><circle cx="70" cy="68" r="5"/><path d="M68 64c2-4 6-4 8-2"/></g></symbol>
+    <symbol id="g14" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M16 42h18l-4 22H20Z"/><path d="M66 42h18l-4 22H70Z"/><path d="M36 46c8-16 20-16 28 0" stroke-dasharray="2 5"/><path d="M40 84h20M50 56v10"/><circle cx="50" cy="74" r="3"/></g></symbol>
+    <symbol id="g15" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34c-8-10-20-8-18 6M72 34c8-10 20-8 18 6"/><circle cx="50" cy="44" r="17"/><path d="M50 32l9 16H41Z"/><rect x="34" y="70" width="14" height="8" rx="4" transform="rotate(18 41 74)"/><rect x="52" y="74" width="14" height="8" rx="4" transform="rotate(18 59 78)"/><path d="M47 73l4-2"/></g></symbol>
+    <symbol id="g16" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M38 86V40h24v46"/><path d="M34 40V30h8v10M46 40V30h8v10M58 40V30h8v10"/><path d="M42 86V72h16v14"/><path d="M64 8L50 32l10 3-15 17" class="acc"/></g></symbol>
+    <symbol id="g17" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 14l5 17 17 5-17 5-5 17-5-17-17-5 17-5Z"/><path d="M24 56l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="M78 52l2 6 6 2-6 2-2 6-2-6-6-2 6-2Z"/><path d="M22 88c6-5 10-5 16 0s10 5 16 0 10-5 16 0 6 3 8 2"/></g></symbol>
+    <symbol id="g18" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M50 12a22 22 0 1 0 8 42a17 17 0 1 1-8-42Z"/><path d="M22 88V68l7-7 7 7v20M64 88V68l7-7 7 7v20"/><path d="M50 62v24" stroke-dasharray="1 6"/></g></symbol>
+    <symbol id="g19" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="50" cy="44" r="15"/><path d="M50 19V10M50 78V69M25 44H16M84 44h-9M32 26l-6-6M74 26l-6-6M32 62l-6 6M74 62l6 6"/><path d="M20 90c6-4 10-4 16 0s10 4 16 0 10-4 16 0 8 4 10 2"/></g></symbol>
+    <symbol id="g20" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 50h44l14-6v20l-14-6"/><path d="M40 50v16h16V50"/><path d="M16 36a24 24 0 0 0 0 28"/><path d="M8 28a36 36 0 0 0 0 44"/></g></symbol>
+    <symbol id="g21" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="50" cy="50" rx="20" ry="27"/><path d="M50 23c-8 8-8 46 0 54M50 23c8 8 8 46 0 54M30 50h40"/><path d="M26 28l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/><path d="M74 28l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/><path d="M26 74l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/><path d="M74 74l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z"/></g></symbol>
+  </defs>
+</svg>
+
+<script>
+/* ============================================================
+   Unsecheop (EN) · CORE — Four Pillars (Saju / BaZi) calculation ·
+   interpretive data · HTML renderers
+   100% self-contained, no external requests:
+   - 24 solar terms: apparent solar longitude (Meeus) with seasonal calibration
+     checked against Korea Astronomy and Space Science Institute (KASI) term times
+   - Day pillar: JDN based (2000-01-01 = 戊午 day, index 54) -> (JDN + 49) % 60
+   - Month pillar: solar-term entry (Start of Spring, ...) + Five-Tiger rule
+   - Hour pillar: Five-Rat rule · Standard Zi / Late Zi convention
+   - Lunar calendar: standard 1900–2100 lunar table (lunarInfo)
+   - Ten Gods · Twelve Stages · Five Elements · Day Master strength · useful element
+     reference · 10-year luck cycles · annual & monthly outlook
+   - Time zone (UTC offset at birth) and optional true-solar-time city correction
+   ============================================================ */
+(function (global) {
+  'use strict';
+
+  /* ---------- small helpers ---------- */
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
+  function hash32(n) {
+    var x = (n | 0) + 0x9e3779b9;
+    x = Math.imul(x ^ (x >>> 16), 0x85ebca6b);
+    x = Math.imul(x ^ (x >>> 13), 0xc2b2ae35);
+    x ^= x >>> 16;
+    return Math.abs(x);
+  }
+  function esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+  function fmtTz(tzMin) {
+    var sign = tzMin < 0 ? '\u2212' : '+';
+    var a = Math.abs(tzMin);
+    return 'UTC' + sign + pad2(Math.floor(a / 60)) + ':' + pad2(a % 60);
+  }
+
+  /* ---------- stems & branches ---------- */
+  var GAN = ['甲', '乙', '丙', '丁', '戊', '己', '庚', '辛', '壬', '癸'];
+  var GAN_ROM = ['Jia', 'Yi', 'Bing', 'Ding', 'Wu', 'Ji', 'Geng', 'Xin', 'Ren', 'Gui'];
+  var GAN_ELEM = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4];          // 0 Wood 1 Fire 2 Earth 3 Metal 4 Water
+  var GAN_YIN = [0, 1, 0, 1, 0, 1, 0, 1, 0, 1];            // 0 Yang 1 Yin
+  var ZHI = ['子', '丑', '寅', '卯', '辰', '巳', '午', '未', '申', '酉', '戌', '亥'];
+  var ZHI_ROM = ['Zi', 'Chou', 'Yin', 'Mao', 'Chen', 'Si', 'Wu', 'Wei', 'Shen', 'You', 'Xu', 'Hai'];
+  var ZHI_ELEM = [4, 2, 0, 0, 2, 1, 1, 2, 3, 3, 2, 4];
+  var ZHI_YIN = [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1];
+  var ZHI_ANIMAL = ['Rat', 'Ox', 'Tiger', 'Rabbit', 'Dragon', 'Snake', 'Horse', 'Goat', 'Monkey', 'Rooster', 'Dog', 'Pig'];
+  // hidden stems in each branch (main, middle, residual -> stem index)
+  var ZHI_HIDDEN = [
+    [9],          // 子 癸
+    [5, 9, 7],    // 丑 己癸辛
+    [0, 2, 4],    // 寅 甲丙戊
+    [1],          // 卯 乙
+    [4, 1, 9],    // 辰 戊乙癸
+    [2, 4, 6],    // 巳 丙戊庚
+    [3, 5],       // 午 丁己
+    [5, 3, 1],    // 未 己丁乙
+    [6, 8, 4],    // 申 庚壬戊
+    [7],          // 酉 辛
+    [4, 7, 3],    // 戌 戊辛丁
+    [8, 0]        // 亥 壬甲
+  ];
+
+  var ELEM_KO = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
+  var ELEM_HANJA = ['木', '火', '土', '金', '水'];
+  var ELEM_INFO = [
+    { ko: 'Wood', hanja: '木', colorName: 'Green', hex: '#2c7652', hexDark: '#6bb994', num: '3 · 8', dir: 'East', time: 'Yin–Mao hours (03:00–07:00)', item: 'green plants and wooden decor', habit: 'morning walks and reading, keeping a growth journal', image: 'a tree reaching for the sky' },
+    { ko: 'Fire', hanja: '火', colorName: 'Red-orange', hex: '#bf3627', hexDark: '#ea7b66', num: '2 · 7', dir: 'South', time: 'Si–Wu hours (09:00–13:00)', item: 'warm lights, incense, a sunny spot', habit: 'sunlight and cardio, meeting people', image: 'a bright leaping flame' },
+    { ko: 'Earth', hanja: '土', colorName: 'Ochre', hex: '#a6731c', hexDark: '#d6a850', num: '5 · 10', dir: 'Center (home)', time: 'Chen, Wei, Xu, Chou hours', item: 'ceramics, ochre cushions, clay planters', habit: 'regular meals and tidying, cooking or gardening', image: 'soil that holds everything' },
+    { ko: 'Metal', hanja: '金', colorName: 'Silver-white', hex: '#79736a', hexDark: '#c7c0b0', num: '4 · 9', dir: 'West', time: 'Shen–You hours (15:00–19:00)', item: 'metal accessories, white objects', habit: 'breathwork, decluttering and deciding, strength training', image: 'tempered steel' },
+    { ko: 'Water', hanja: '水', colorName: 'Black / Navy', hex: '#1f3245', hexDark: '#82a8cd', num: '1 · 6', dir: 'North', time: 'Hai–Zi hours (21:00–01:00)', item: 'glass, water features, a navy notebook', habit: 'enough sleep and warm baths, quiet meditation', image: 'water flowing to the low places' }
+  ];
+
+  /* ---------- birth city (true solar time correction) ----------
+     tzMin = standard UTC offset in minutes. If daylight saving was in force at
+     birth, the user picks the UTC offset one hour ahead in the time-zone field. */
+  var REGIONS = {
+    seoul: { name: 'Seoul, Korea', lon: 126.98, tzMin: 540 },
+    busan: { name: 'Busan, Korea', lon: 129.08, tzMin: 540 },
+    daegu: { name: 'Daegu, Korea', lon: 128.60, tzMin: 540 },
+    incheon: { name: 'Incheon, Korea', lon: 126.70, tzMin: 540 },
+    gwangju: { name: 'Gwangju, Korea', lon: 126.85, tzMin: 540 },
+    daejeon: { name: 'Daejeon, Korea', lon: 127.38, tzMin: 540 },
+    ulsan: { name: 'Ulsan, Korea', lon: 129.31, tzMin: 540 },
+    suwon: { name: 'Suwon, Korea', lon: 127.00, tzMin: 540 },
+    chuncheon: { name: 'Chuncheon, Korea', lon: 127.73, tzMin: 540 },
+    cheongju: { name: 'Cheongju, Korea', lon: 127.49, tzMin: 540 },
+    jeonju: { name: 'Jeonju, Korea', lon: 127.15, tzMin: 540 },
+    changwon: { name: 'Changwon, Korea', lon: 128.68, tzMin: 540 },
+    jeju: { name: 'Jeju, Korea', lon: 126.53, tzMin: 540 },
+    gangneung: { name: 'Gangneung, Korea', lon: 128.89, tzMin: 540 },
+    tokyo: { name: 'Tokyo, Japan', lon: 139.69, tzMin: 540 },
+    osaka: { name: 'Osaka, Japan', lon: 135.50, tzMin: 540 },
+    beijing: { name: 'Beijing, China', lon: 116.41, tzMin: 480 },
+    shanghai: { name: 'Shanghai, China', lon: 121.47, tzMin: 480 },
+    hongkong: { name: 'Hong Kong', lon: 114.17, tzMin: 480 },
+    taipei: { name: 'Taipei, Taiwan', lon: 121.56, tzMin: 480 },
+    singapore: { name: 'Singapore', lon: 103.82, tzMin: 480 },
+    kualalumpur: { name: 'Kuala Lumpur, Malaysia', lon: 101.69, tzMin: 480 },
+    manila: { name: 'Manila, Philippines', lon: 120.98, tzMin: 480 },
+    bangkok: { name: 'Bangkok, Thailand', lon: 100.50, tzMin: 420 },
+    jakarta: { name: 'Jakarta, Indonesia', lon: 106.85, tzMin: 420 },
+    hanoi: { name: 'Hanoi, Vietnam', lon: 105.83, tzMin: 420 },
+    hochiminh: { name: 'Ho Chi Minh City, Vietnam', lon: 106.63, tzMin: 420 },
+    delhi: { name: 'Delhi, India', lon: 77.21, tzMin: 330 },
+    mumbai: { name: 'Mumbai, India', lon: 72.87, tzMin: 330 },
+    kolkata: { name: 'Kolkata, India', lon: 88.36, tzMin: 330 },
+    chennai: { name: 'Chennai, India', lon: 80.27, tzMin: 330 },
+    bengaluru: { name: 'Bengaluru, India', lon: 77.59, tzMin: 330 },
+    hyderabad: { name: 'Hyderabad, India', lon: 78.47, tzMin: 330 },
+    dubai: { name: 'Dubai, UAE', lon: 55.27, tzMin: 240 },
+    london: { name: 'London, UK', lon: -0.13, tzMin: 0 },
+    paris: { name: 'Paris, France', lon: 2.35, tzMin: 60 },
+    berlin: { name: 'Berlin, Germany', lon: 13.40, tzMin: 60 },
+    madrid: { name: 'Madrid, Spain', lon: -3.70, tzMin: 60 },
+    rome: { name: 'Rome, Italy', lon: 12.50, tzMin: 60 },
+    amsterdam: { name: 'Amsterdam, Netherlands', lon: 4.90, tzMin: 60 },
+    stockholm: { name: 'Stockholm, Sweden', lon: 18.07, tzMin: 60 },
+    zurich: { name: 'Zurich, Switzerland', lon: 8.54, tzMin: 60 },
+    istanbul: { name: 'Istanbul, Türkiye', lon: 28.98, tzMin: 180 },
+    moscow: { name: 'Moscow, Russia', lon: 37.62, tzMin: 180 },
+    newyork: { name: 'New York, USA', lon: -74.01, tzMin: -300 },
+    washington: { name: 'Washington, D.C., USA', lon: -77.04, tzMin: -300 },
+    boston: { name: 'Boston, USA', lon: -71.06, tzMin: -300 },
+    chicago: { name: 'Chicago, USA', lon: -87.63, tzMin: -360 },
+    houston: { name: 'Houston, USA', lon: -95.37, tzMin: -360 },
+    denver: { name: 'Denver, USA', lon: -104.99, tzMin: -420 },
+    phoenix: { name: 'Phoenix, USA', lon: -112.07, tzMin: -420 },
+    losangeles: { name: 'Los Angeles, USA', lon: -118.24, tzMin: -480 },
+    sanfrancisco: { name: 'San Francisco, USA', lon: -122.42, tzMin: -480 },
+    seattle: { name: 'Seattle, USA', lon: -122.33, tzMin: -480 },
+    toronto: { name: 'Toronto, Canada', lon: -79.38, tzMin: -300 },
+    vancouver: { name: 'Vancouver, Canada', lon: -123.12, tzMin: -480 },
+    mexicocity: { name: 'Mexico City, Mexico', lon: -99.13, tzMin: -360 },
+    honolulu: { name: 'Honolulu, USA', lon: -157.86, tzMin: -600 },
+    anchorage: { name: 'Anchorage, USA', lon: -149.90, tzMin: -540 },
+    saopaulo: { name: 'São Paulo, Brazil', lon: -46.63, tzMin: -180 },
+    buenosaires: { name: 'Buenos Aires, Argentina', lon: -58.38, tzMin: -180 },
+    lima: { name: 'Lima, Peru', lon: -77.04, tzMin: -300 },
+    bogota: { name: 'Bogotá, Colombia', lon: -74.07, tzMin: -300 },
+    lagos: { name: 'Lagos, Nigeria', lon: 3.38, tzMin: 60 },
+    nairobi: { name: 'Nairobi, Kenya', lon: 36.82, tzMin: 180 },
+    johannesburg: { name: 'Johannesburg, South Africa', lon: 28.05, tzMin: 120 },
+    cairo: { name: 'Cairo, Egypt', lon: 31.24, tzMin: 120 },
+    sydney: { name: 'Sydney, Australia', lon: 151.21, tzMin: 600 },
+    melbourne: { name: 'Melbourne, Australia', lon: 144.96, tzMin: 600 },
+    brisbane: { name: 'Brisbane, Australia', lon: 153.03, tzMin: 600 },
+    perth: { name: 'Perth, Australia', lon: 115.86, tzMin: 480 },
+    auckland: { name: 'Auckland, New Zealand', lon: 174.76, tzMin: 720 },
+    none: { name: 'No solar correction (use the time zone only)', lon: null, tzMin: null }
+  };
+  var REGION_ORDER = [
+    'seoul', 'busan', 'daegu', 'incheon', 'gwangju', 'daejeon', 'ulsan', 'suwon', 'chuncheon', 'cheongju', 'jeonju', 'changwon', 'jeju', 'gangneung',
+    'tokyo', 'osaka', 'beijing', 'shanghai', 'hongkong', 'taipei', 'singapore', 'kualalumpur', 'manila', 'bangkok', 'jakarta', 'hanoi', 'hochiminh', 'delhi', 'mumbai', 'kolkata', 'chennai', 'bengaluru', 'hyderabad', 'dubai',
+    'london', 'paris', 'berlin', 'madrid', 'rome', 'amsterdam', 'stockholm', 'zurich', 'istanbul', 'moscow',
+    'newyork', 'washington', 'boston', 'chicago', 'houston', 'denver', 'phoenix', 'losangeles', 'sanfrancisco', 'seattle', 'toronto', 'vancouver', 'mexicocity', 'honolulu', 'anchorage',
+    'saopaulo', 'buenosaires', 'lima', 'bogota',
+    'lagos', 'nairobi', 'johannesburg', 'cairo',
+    'sydney', 'melbourne', 'brisbane', 'perth', 'auckland',
+    'none'
+  ];
+  var MONTH_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+  var WEEK_EN = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+
+  /* ---------- 60-day cycle · JDN ---------- */
+  function gregorianToJDN(y, m, d) {
+    var a = Math.floor((14 - m) / 12);
+    var yy = y + 4800 - a;
+    var mm = m + 12 * a - 3;
+    return d + Math.floor((153 * mm + 2) / 5) + 365 * yy + Math.floor(yy / 4) - Math.floor(yy / 100) + Math.floor(yy / 400) - 32045;
+  }
+  // Anchors: JDN(2000-01-01)=2451545 -> (2451545+49)%60=54 -> 戊午 ✓
+  //          JDN(1990-05-15)=2448027 -> (2448027+49)%60=16 -> 庚辰 ✓
+  function dayIndexFromJDN(jdn) {
+    return (((jdn + 49) % 60) + 60) % 60;
+  }
+  function ganjiOf60(i) { i = ((i % 60) + 60) % 60; return GAN[i % 10] + ZHI[i % 12]; }
+  function index60FromStemBranch(stem, branch) {
+    for (var i = stem; i < 60; i += 10) { if (i % 12 === branch) return i; }
+    return 0;
+  }
+
+  /* ---------- 24 solar terms (apparent solar longitude) ---------- */
+  var JEOL_DEFS = [
+    { name: '소한', en: 'Minor Cold', hanja: '小寒', deg: 285, gm: 1, gd: 6, idx: 11 },
+    { name: '입춘', en: 'Start of Spring', hanja: '立春', deg: 315, gm: 2, gd: 4, idx: 0 },
+    { name: '경칩', en: 'Awakening of Insects', hanja: '驚蟄', deg: 345, gm: 3, gd: 6, idx: 1 },
+    { name: '청명', en: 'Clear and Bright', hanja: '淸明', deg: 15, gm: 4, gd: 5, idx: 2 },
+    { name: '입하', en: 'Start of Summer', hanja: '立夏', deg: 45, gm: 5, gd: 6, idx: 3 },
+    { name: '망종', en: 'Grain in Ear', hanja: '芒種', deg: 75, gm: 6, gd: 6, idx: 4 },
+    { name: '소서', en: 'Minor Heat', hanja: '小暑', deg: 105, gm: 7, gd: 7, idx: 5 },
+    { name: '입추', en: 'Start of Autumn', hanja: '立秋', deg: 135, gm: 8, gd: 8, idx: 6 },
+    { name: '백로', en: 'White Dew', hanja: '白露', deg: 165, gm: 9, gd: 8, idx: 7 },
+    { name: '한로', en: 'Cold Dew', hanja: '寒露', deg: 195, gm: 10, gd: 8, idx: 8 },
+    { name: '입동', en: 'Start of Winter', hanja: '立冬', deg: 225, gm: 11, gd: 7, idx: 9 },
+    { name: '대설', en: 'Major Snow', hanja: '大雪', deg: 255, gm: 12, gd: 7, idx: 10 }
+  ];
+  var JD_EPOCH = 2440587.5; // 1970-01-01 00:00 UT
+  function jdFromMs(ms) { return ms / 86400000 + JD_EPOCH; }
+  function msFromJd(jd) { return (jd - JD_EPOCH) * 86400000; }
+
+  function deltaTSeconds(yearFloat) {
+    var y = yearFloat;
+    if (y >= 1900 && y < 1920) { var t = y - 1900; return -2.79 + 1.494119 * t - 0.0598939 * t * t + 0.0061966 * t * t * t - 0.000197 * t * t * t * t; }
+    if (y < 1941) { var t1 = y - 1920; return 21.20 + 0.84493 * t1 - 0.076100 * t1 * t1 + 0.0020936 * t1 * t1 * t1; }
+    if (y < 1961) { var t2 = y - 1950; return 29.07 + 0.407 * t2 - t2 * t2 / 233 + t2 * t2 * t2 / 2547; }
+    if (y < 1986) { var t3 = y - 1975; return 45.45 + 1.067 * t3 - t3 * t3 / 260 - t3 * t3 * t3 / 718; }
+    if (y <= 2005) { var t4 = y - 2000; return 63.86 + 0.3345 * t4 - 0.060374 * t4 * t4 + 0.0017275 * t4 * t4 * t4 + 0.000651814 * t4 * t4 * t4 * t4 + 0.00002373599 * t4 * t4 * t4 * t4 * t4; }
+    if (y <= 2150) { var t5 = y - 2000; return 62.92 + 0.32217 * t5 + 0.005589 * t5 * t5; }
+    return 70;
+  }
+
+  // Apparent solar longitude (degrees). Low-precision Meeus formula plus the
+  // seasonal calibration obtained against KASI 2024·2025 term times
+  // (keeps term times within about 3 minutes).
+  function sunApparentLongitude(jdTT) {
+    var T = (jdTT - 2451545.0) / 36525;
+    var L0 = 280.46646 + 36000.76983 * T + 0.0003032 * T * T;
+    var M = 357.52911 + 35999.05029 * T - 0.0001537 * T * T;
+    var Mr = (M * Math.PI) / 180;
+    var C = (1.914602 - 0.004817 * T - 0.000014 * T * T) * Math.sin(Mr)
+          + (0.019993 - 0.000102 * T) * Math.sin(2 * Mr)
+          + 0.000289 * Math.sin(3 * Mr);
+    var Om = 125.04 - 1934.136 * T;
+    var lam = L0 + C - 0.00569 - 0.00478 * Math.sin((Om * Math.PI) / 180) - 0.0030;
+    var lr = (lam * Math.PI) / 180;
+    var calibMin = 0.5417 + 0.0929 * Math.sin(lr) - 3.4602 * Math.cos(lr) - 1.3292 * Math.sin(2 * lr) - 0.0217 * Math.cos(2 * lr);
+    lam = lam + 0.0006844 * calibMin;
+    return ((lam % 360) + 360) % 360;
+  }
+  function termDiff(jdUT, deg) {
+    var ms = msFromJd(jdUT);
+    var d = new Date(ms);
+    var yf = d.getUTCFullYear() + (d.getUTCMonth() + (d.getUTCDate() - 1) / 30.4) / 12;
+    var jdTT = jdUT + deltaTSeconds(yf) / 86400;
+    var diff = sunApparentLongitude(jdTT) - deg;
+    diff = (((diff + 540) % 360) + 360) % 360 - 180;
+    return diff;
+  }
+  function findTermMs(year, def) {
+    var guess = Date.UTC(year, def.gm - 1, def.gd, 0, 0, 0);
+    var lo = jdFromMs(guess - 6 * 86400000);
+    var hi = lo + 12;
+    for (var i = 0; i < 46; i++) {
+      var mid = (lo + hi) / 2;
+      if (termDiff(mid, def.deg) < 0) lo = mid; else hi = mid;
+    }
+    return msFromJd((lo + hi) / 2);
+  }
+  var termCache = {};
+  function getTerms(year) {
+    if (termCache[year]) return termCache[year];
+    var arr = JEOL_DEFS.map(function (j) {
+      return { name: j.name, en: j.en, hanja: j.hanja, idx: j.idx, deg: j.deg, ms: findTermMs(year, j) };
+    });
+    arr.sort(function (a, b) { return a.ms - b.ms; });
+    termCache[year] = arr;
+    return arr;
+  }
+  function getTermsAround(year) {
+    return getTerms(year - 1).concat(getTerms(year), getTerms(year + 1));
+  }
+  // equation of time (minutes) — NOAA approximation
+  function equationOfTimeMin(utcMs) {
+    var d = new Date(utcMs);
+    var start = Date.UTC(d.getUTCFullYear(), 0, 1);
+    var N = Math.floor((utcMs - start) / 86400000) + 1;
+    var B = (2 * Math.PI * (N - 81)) / 365;
+    return 9.87 * Math.sin(2 * B) - 7.53 * Math.cos(B) - 1.5 * Math.sin(B);
+  }
+
+  /* ---------- lunar calendar (1900–2100 standard lunar table) ---------- */
+  var LUNAR_INFO = [
+    0x04bd8, 0x04ae0, 0x0a570, 0x054d5, 0x0d260, 0x0d950, 0x16554, 0x056a0, 0x09ad0, 0x055d2, // 1900-1909
+    0x04ae0, 0x0a5b6, 0x0a4d0, 0x0d250, 0x1d255, 0x0b540, 0x0d6a0, 0x0ada2, 0x095b0, 0x14977, // 1910-1919
+    0x04970, 0x0a4b0, 0x0b4b5, 0x06a50, 0x06d40, 0x1ab54, 0x02b60, 0x09570, 0x052f2, 0x04970, // 1920-1929
+    0x06566, 0x0d4a0, 0x0ea50, 0x16a95, 0x05ad0, 0x02b60, 0x186e3, 0x092e0, 0x1c8d7, 0x0c950, // 1930-1939
+    0x0d4a0, 0x1d8a6, 0x0b550, 0x056a0, 0x1a5b4, 0x025d0, 0x092d0, 0x0d2b2, 0x0a950, 0x0b557, // 1940-1949
+    0x06ca0, 0x0b550, 0x15355, 0x04da0, 0x0a5b0, 0x14573, 0x052b0, 0x0a9a8, 0x0e950, 0x06aa0, // 1950-1959
+    0x0aea6, 0x0ab50, 0x04b60, 0x0aae4, 0x0a570, 0x05260, 0x0f263, 0x0d950, 0x05b57, 0x056a0, // 1960-1969
+    0x096d0, 0x04dd5, 0x04ad0, 0x0a4d0, 0x0d4d4, 0x0d250, 0x0d558, 0x0b540, 0x0b6a0, 0x195a6, // 1970-1979
+    0x095b0, 0x049b0, 0x0a974, 0x0a4b0, 0x0b27a, 0x06a50, 0x06d40, 0x0af46, 0x0ab60, 0x09570, // 1980-1989
+    0x04af5, 0x04970, 0x064b0, 0x074a3, 0x0ea50, 0x06b58, 0x05ac0, 0x0ab60, 0x096d5, 0x092e0, // 1990-1999
+    0x0c960, 0x0d954, 0x0d4a0, 0x0da50, 0x07552, 0x056a0, 0x0abb7, 0x025d0, 0x092d0, 0x0cab5, // 2000-2009
+    0x0a950, 0x0b4a0, 0x0baa4, 0x0ad50, 0x055d9, 0x04ba0, 0x0a5b0, 0x15176, 0x052b0, 0x0a930, // 2010-2019
+    0x07954, 0x06aa0, 0x0ad50, 0x05b52, 0x04b60, 0x0a6e6, 0x0a4e0, 0x0d260, 0x0ea65, 0x0d530, // 2020-2029
+    0x05aa0, 0x076a3, 0x096d0, 0x04afb, 0x04ad0, 0x0a4d0, 0x1d0b6, 0x0d250, 0x0d520, 0x0dd45, // 2030-2039
+    0x0b5a0, 0x056d0, 0x055b2, 0x049b0, 0x0a577, 0x0a4b0, 0x0aa50, 0x1b255, 0x06d20, 0x0ada0, // 2040-2049
+    0x14b63, 0x09370, 0x049f8, 0x04970, 0x064b0, 0x168a6, 0x0ea50, 0x06aa0, 0x1a6c4, 0x0aae0, // 2050-2059
+    0x092e0, 0x0d2e3, 0x0c960, 0x0d557, 0x0d4a0, 0x0da50, 0x05d55, 0x056a0, 0x0a6d0, 0x055d4, // 2060-2069
+    0x052d0, 0x0a9b8, 0x0a950, 0x0b4a0, 0x0b6a6, 0x0ad50, 0x055a0, 0x0aba4, 0x0a5b0, 0x052b0, // 2070-2079
+    0x0b273, 0x06930, 0x07337, 0x06aa0, 0x0ad50, 0x14b55, 0x04b60, 0x0a570, 0x054e4, 0x0d160, // 2080-2089
+    0x0e968, 0x0d520, 0x0daa0, 0x16aa6, 0x056d0, 0x04ae0, 0x0a9d4, 0x0a2d0, 0x0d150, 0x0f252, // 2090-2099
+    0x0d520, // 2100-2100
+  ];
+  function lunarLeapMonth(y) { return LUNAR_INFO[y - 1900] & 0xf; }
+  function lunarLeapDays(y) { return lunarLeapMonth(y) ? ((LUNAR_INFO[y - 1900] & 0x10000) ? 30 : 29) : 0; }
+  function lunarMonthDays(y, m) { return (LUNAR_INFO[y - 1900] & (0x10000 >> m)) ? 30 : 29; }
+  function lunarYearDays(y) {
+    var sum = 348;
+    for (var i = 0x8000; i > 0x8; i >>= 1) sum += (LUNAR_INFO[y - 1900] & i) ? 1 : 0;
+    return sum + lunarLeapDays(y);
+  }
+  function lunarToSolar(y, m, d, isLeap) {
+    if (y < 1900 || y > 2100 || m < 1 || m > 12) return null;
+    if (isLeap && lunarLeapMonth(y) !== m) return null;
+    var md = isLeap ? lunarLeapDays(y) : lunarMonthDays(y, m);
+    if (d < 1 || d > md) return null;
+    var offset = 0, i;
+    for (i = 1900; i < y; i++) offset += lunarYearDays(i);
+    for (i = 1; i < m; i++) {
+      offset += lunarMonthDays(y, i);
+      if (lunarLeapMonth(y) === i) offset += lunarLeapDays(y);
+    }
+    if (isLeap) offset += lunarMonthDays(y, m);
+    offset += (d - 1);
+    var jdn = 2415051 + offset; // JDN(1900-01-31) = 2415051 = lunar 1900-01-01
+    var dt = new Date((jdn - 2440587.5) * 86400000);
+    return { y: dt.getUTCFullYear(), m: dt.getUTCMonth() + 1, d: dt.getUTCDate() };
+  }
+  function solarToLunar(sy, sm, sd) {
+    var offset = gregorianToJDN(sy, sm, sd) - 2415051;
+    if (offset < 0) return null;
+    var y = 1900;
+    while (y <= 2100 && offset >= lunarYearDays(y)) { offset -= lunarYearDays(y); y++; }
+    if (y > 2100) return null;
+    var lm = lunarLeapMonth(y);
+    var isLeap = false, m = 1;
+    for (m = 1; m <= 12; m++) {
+      var days = lunarMonthDays(y, m);
+      if (offset < days) break;
+      offset -= days;
+      if (lm === m) {
+        var ld = lunarLeapDays(y);
+        if (offset < ld) { isLeap = true; break; }
+        offset -= ld;
+      }
+    }
+    return { y: y, m: m, d: offset + 1, isLeap: isLeap };
+  }
+  function solarMonthDays(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+
+  /* ---------- Ten Gods · Twelve Stages (internal keys remain Korean) ---------- */
+  var GOD_GROUP = {
+    '비견': '비겁', '겁재': '비겁',
+    '식신': '식상', '상관': '식상',
+    '편재': '재성', '정재': '재성',
+    '편관': '관성', '정관': '관성',
+    '편인': '인성', '정인': '인성'
+  };
+  var GOD_HANJA = {
+    '비견': '比肩', '겁재': '劫財', '식신': '食神', '상관': '傷官', '편재': '偏財',
+    '정재': '正財', '편관': '偏官', '정관': '正官', '편인': '偏印', '정인': '正印'
+  };
+  var GOD_EN = {
+    '비견': 'Friend', '겁재': 'Rob Wealth', '식신': 'Eating God', '상관': 'Hurting Officer',
+    '편재': 'Indirect Wealth', '정재': 'Direct Wealth', '편관': 'Seven Killings', '정관': 'Direct Officer',
+    '편인': 'Indirect Resource', '정인': 'Direct Resource'
+  };
+  var GROUP_EN = { '비겁': 'Peers', '식상': 'Output', '재성': 'Wealth', '관성': 'Officer', '인성': 'Resource' };
+  function godLabel(g) { return GOD_EN[g] ? (GOD_EN[g] + ' (' + GOD_HANJA[g] + ')') : g; }
+  function godShort(g) { return GOD_EN[g] || g; }
+  function groupLabel(g) { return SIPSIN_INFO[g] ? (GROUP_EN[g] + ' (' + SIPSIN_INFO[g].hanja + ')') : g; }
+  var SIPSIN_ORDER = ['비겁', '식상', '재성', '관성', '인성'];
+  var SIPSIN_INFO = {
+    '비겁': { hanja: '比劫', keyword: 'Self · Peers · Competition', desc: 'You have a clear sense of self and the drive to move shoulder to shoulder with others. Keep competition and spending in check.', weak: 'Practice standing your ground and holding your own view. Keep supportive peers close and look after your energy.' },
+    '식상': { hanja: '食傷', keyword: 'Expression · Talent · Activity', desc: 'You have a real gift for creating and giving, and you shine in planning, creative work and sales. Softening your words a little makes it even better.', weak: 'Deliberately make room for expression and action. Your luck opens when you put your talents out into the world.' },
+    '재성': { hanja: '財星', keyword: 'Money · Practicality · Results', desc: 'You have good practical sense and a sharp eye for results, money and opportunity, and you turn what you take on into something real.', weak: 'Practice looking after money and practical matters. Writing your budget and goals down in numbers is the shortest way to help your luck.' },
+    '관성': { hanja: '官星', keyword: 'Responsibility · Discipline · Career', desc: 'Responsibility and discipline come naturally, so you earn trust in organisations and public roles. A good structure for honor and position.', weak: 'Rules and duties may weigh lightly or feel heavy. Writing down promises and deadlines and keeping them builds trust.' },
+    '인성': { hanja: '印星', keyword: 'Learning · Support · Rest', desc: 'Learning and the help of elders follow you, and your deep thinking gives you unusual insight. You are closely tied to documents, credentials and study.', weak: 'Your power to rest and refill may be weak. Keep learning, rest and mentors close, and do not carry everything alone.' }
+  };
+  function tenGod(dayStem, otherStem) {
+    var de = GAN_ELEM[dayStem], oe = GAN_ELEM[otherStem];
+    var same = GAN_YIN[dayStem] === GAN_YIN[otherStem];
+    if (de === oe) return same ? '비견' : '겁재';
+    if ((de + 1) % 5 === oe) return same ? '식신' : '상관';
+    if ((de + 2) % 5 === oe) return same ? '편재' : '정재';
+    if ((de + 3) % 5 === oe) return same ? '편관' : '정관';
+    return same ? '편인' : '정인';
+  }
+  function groupOf(god) { return GOD_GROUP[god]; }
+  var WONSUNG = ['장생', '목욕', '관대', '건록', '제왕', '쇠', '병', '사', '묘', '절', '태', '양'];
+  var WONSUNG_HANJA = ['長生', '沐浴', '冠帶', '建祿', '帝旺', '衰', '病', '死', '墓', '絕', '胎', '養'];
+  var WONSUNG_EN = {
+    '장생': 'Birth', '목욕': 'Bath', '관대': 'Cap & Hat', '건록': 'Prosperity', '제왕': 'Peak', '쇠': 'Decline',
+    '병': 'Sickness', '사': 'Death', '묘': 'Tomb', '절': 'Cutoff', '태': 'Conception', '양': 'Nourish'
+  };
+  var WONSUNG_START = [11, 6, 2, 9, 2, 9, 5, 0, 8, 3];
+  function wonsungOf(dayStem, branch) {
+    var start = WONSUNG_START[dayStem];
+    var dir = GAN_YIN[dayStem] === 0 ? 1 : -1;
+    var idx = ((((branch - start) * dir) % 12) + 12) % 12;
+    return WONSUNG[idx];
+  }
+  function wonsungLabel(w) { return WONSUNG_EN[w] ? (WONSUNG_EN[w] + ' (' + WONSUNG_HANJA[WONSUNG.indexOf(w)] + ')') : w; }
+
+  /* ---------- branch relations ---------- */
+  function pairKey(a, b) { return (a < b ? a : b) + '-' + (a < b ? b : a); }
+  var SET_LIUHE = ['0-1', '2-11', '3-10', '4-9', '5-8', '6-7'];
+  var SET_CHONG = ['0-6', '1-7', '2-8', '3-9', '4-10', '5-11'];
+  var SET_XING = ['2-5', '5-8', '2-8', '1-10', '7-10', '1-7', '0-3', '4-4', '6-6', '9-9', '11-11'];
+  var SET_HAI = ['0-7', '1-6', '2-5', '3-4', '8-11', '9-10'];
+  var SANHE = [[8, 0, 4], [2, 6, 10], [5, 9, 1], [11, 3, 7]];
+  function relBetween(a, b) {
+    if (a === b) return '복음';
+    var k = pairKey(a, b);
+    if (SET_CHONG.indexOf(k) >= 0) return '충';
+    if (SET_XING.indexOf(k) >= 0) return '형';
+    if (SET_HAI.indexOf(k) >= 0) return '해';
+    if (SET_LIUHE.indexOf(k) >= 0) return '육합';
+    for (var i = 0; i < SANHE.length; i++) {
+      if (SANHE[i].indexOf(a) >= 0 && SANHE[i].indexOf(b) >= 0) return '삼합';
+    }
+    return null;
+  }
+  var REL_EN = { '육합': 'Six Harmony', '삼합': 'Three Harmony', '충': 'Clash', '형': 'Punishment', '해': 'Harm', '복음': 'Duplication' };
+  var REL_SCORE = { '육합': 6, '삼합': 4, '충': -8, '형': -4, '해': -2, '복음': 1 };
+  var REL_SENTENCE = {
+    '육합': 'Forms a Six Harmony with your Day Branch — bonds and cooperation flow smoothly.',
+    '삼합': 'Forms a Three Harmony with your Day Branch — people who share your aim gather strength.',
+    '충': 'A Clash with your Day Branch — movement, change and mood swings come easily. Leave some margin in your plans.',
+    '형': 'A Punishment with your Day Branch — with those closest to you, choose your words with care.',
+    '해': 'A Harm with your Day Branch — resentments can quietly build up; clear them up right away.',
+    '복음': 'The same character as your Day Branch arrives — a good time to look inward and tidy things calmly.'
+  };
+  function relationScan(natalBranches, branchIdx) {
+    var out = { score: 0, dayRel: null, dayScore: 0, all: [] };
+    for (var i = 0; i < natalBranches.length; i++) {
+      var nb = natalBranches[i];
+      if (nb == null) continue;
+      var r = relBetween(branchIdx, nb);
+      if (!r) continue;
+      var w = i === 2 ? 1 : 0.55;
+      out.all.push({ rel: r, idx: i });
+      out.score += REL_SCORE[r] * w;
+      if (i === 2) { out.dayRel = r; out.dayScore = REL_SCORE[r]; }
+    }
+    out.score = clamp(out.score, -15, 13);
+    return out;
+  }
+
+  /* ---------- Ten Gods interpretive data ---------- */
+  var TEN_GODS = {
+    '비견': { hanja: '比肩', group: '비겁', meaning: 'the energy of standing shoulder to shoulder with others',
+      day: 'Your own energy is clear today — move at your own pace and trust your judgment.',
+      wealth: 'Money can get tangled with peers and competition. Split bills and track your spending.',
+      love: 'Honesty works, but stubbornness does not. Hear the other person out first.',
+      work: 'A good day to focus on your own tasks. In joint work, divide roles clearly.',
+      year: 'A year when independence and self-direction grow. Set your own standards rather than leaning on teamwork, and watch competition and spending.',
+      daeun: 'A 10-year cycle of building yourself and competing alongside others — independence, peers and self-respect grow.' },
+    '겁재': { hanja: '劫財', group: '비겁', meaning: 'the energy of competition that takes a share of what is yours',
+      day: 'Energy runs high, but spending and rivalry follow — check your wallet once more.',
+      wealth: 'Unexpected expenses, guarantees or partnership matters may come up. Hold off on big money.',
+      love: 'Do not let jealousy or pride spark a fight — pause a beat before you speak.',
+      work: 'Competition heats up today. Agree on how results will be shared before you begin.',
+      year: 'A year of competition and volatility. Gather skills rather than moving large sums, and avoid partnerships and loan guarantees.',
+      daeun: 'A 10-year cycle of change and rivalry — guard your spending and partnerships, and build your skills.' },
+    '식신': { hanja: '食神', group: '식상', meaning: 'the energy of eating, giving and unfolding talent',
+      day: 'Luck follows eating, enjoying and making things — start something you love.',
+      wealth: 'Steady activity turns into income. Just keep an eye on dining and café spending.',
+      love: 'An easygoing charm shines today. Say how you feel over a good meal.',
+      work: 'Ideas flow well in planning, creative work and content.',
+      year: 'A year when expression and activity come alive. New skills, hobbies and content are likely to bear fruit.',
+      daeun: 'A 10-year cycle when talent and expression blossom — blessings come from making and giving.' },
+    '상관': { hanja: '傷官', group: '식상', meaning: 'the energy of inventive, bold expression',
+      day: 'Ideas and expression come alive — just soften words that are too blunt.',
+      wealth: 'Your talent can turn into money, but impulse spending rises too. Write a list before you buy.',
+      love: 'Witty conversation opens hearts today. Be careful not to sound like you are nagging.',
+      work: 'A day when rule-breaking proposals land. Keep your tone gentle with seniors.',
+      year: 'A year of inventive ideas and bold moves. Polish your words and documents so they do not cause gossip.',
+      daeun: 'A 10-year cycle of originality and challenge — your expression shines, but clashes with authority come easily.' },
+    '편재': { hanja: '偏財', group: '재성', meaning: 'the energy of unexpected money that widens your field',
+      day: 'Connections and opportunities widen today — unexpected income may come, so watch your spending too.',
+      wealth: 'A big chance is visible, but spreading yourself too wide also widens the leaks. Set limits and fixed prices.',
+      love: 'Popularity follows you today. Rather than casual encounters, focus on the one your heart is set on.',
+      work: 'Sales, meetings and networking work in your favor today. Keep appointments light and records thorough.',
+      year: 'A year when opportunities and connections broaden. Doors open for business, investment and career moves, but avoid overexpansion.',
+      daeun: 'A 10-year cycle when money and opportunity move on a large scale — business, investment and networks expand.' },
+    '정재': { hanja: '正財', group: '재성', meaning: 'the energy of steady work that builds what is yours',
+      day: 'Diligent effort is rewarded properly today — good for saving, settling accounts and contracts.',
+      wealth: 'Stable money like salary or regular income comes in well. Checking fixed costs makes it accumulate faster.',
+      love: 'Sincerity and responsibility look attractive today. A good day to talk about the future.',
+      work: 'Finish what you take on and trust builds. Double-check documents and numbers.',
+      year: 'A year when stable income and savings build up. Realistic planning and diligence are your greatest strengths.',
+      daeun: 'A 10-year cycle of steadily saving and keeping — steady income and practical results.' },
+    '편관': { hanja: '偏官', group: '관성', meaning: 'the energy that tempers you and makes you stronger',
+      day: 'Pressure and surprises sharpen your energy today — set priorities and solve things one at a time.',
+      wealth: 'Watch leaks like fees, fines and repair bills. Keeping is more important than earning today.',
+      love: 'Mood swings come easily. Honest conversation beats playing games.',
+      work: 'A stronger sense of responsibility and drive arrive today — avoid heavy drinking or after-work events that go too far.',
+      year: 'A year of pressure and change. As responsibility grows, take care of your health and mind too.',
+      daeun: 'A 10-year cycle of pushing through pressure and change — responsibility, challenge and career shifts arrive.' },
+    '정관': { hanja: '正官', group: '관성', meaning: 'the energy of honor, responsibility and upright order',
+      day: 'Keep rules and courtesy and good news follows — especially good for official matters.',
+      wealth: 'Fair reward follows today. Luck is good for contracts, documents and exams.',
+      love: 'A day when serious relationships gain strength. Good connections show up through introductions and formal settings.',
+      work: 'A good day for reports, presentations and interviews. Manners earn the trust of seniors.',
+      year: 'A year when position, credentials and honor rise. Keeping rules and trust brings promotions and passing results.',
+      daeun: 'A 10-year cycle when honor and position rise — organisations, credentials and trust take firmer root.' },
+    '편인': { hanja: '偏印', group: '인성', meaning: 'the energy of unusual intuition and deep immersion',
+      day: 'Intuition and inspiration flash today — look for answers from angles others do not see.',
+      wealth: 'Too much thinking can delay decisions. Beware impulse buys and investing on information alone.',
+      love: 'You may need time to yourself. Do not imagine slights — ask.',
+      work: 'A good day to focus deeply — just check schedules and deadlines carefully.',
+      year: 'A good year to immerse yourself in study, research or credentials. Thoughts multiply, so make sure to act too.',
+      daeun: 'A 10-year cycle of going deep — study, research and inspiration are strong, though the mind gets busy.' },
+    '정인': { hanja: '正印', group: '인성', meaning: 'the energy of protection, learning and the help of elders',
+      day: 'Help from around you and good news follow today — good for learning, documents and contracts.',
+      wealth: 'Documents, contracts and consultations bring good results. Ask a senior for advice before big spending.',
+      love: 'Warm care works today. A good day to reach out to an old connection.',
+      work: 'A good day to learn or teach — a mentor\'s advice becomes the thread that unlocks things.',
+      year: 'A year when mentors and learning follow you. Drafting, exams and contracts go well and elders\' help can be expected.',
+      daeun: 'A 10-year cycle of learning and protection — a stable stretch with blessings from mentors, documents and credentials.' }
+  };
+
+  /* ---------- Day Master personality data ---------- */
+  var STEM_PROFILE = [
+    { image: 'Tall tree', title: 'Jia Wood (甲木) — The Tall Tree', desc: 'A great tree pushing straight up through the earth toward the sky. Once a goal is set you drive toward it with leadership and a strong sense of duty to your word. You can be stubborn once set on something — practice bending with the wind now and then.', keys: ['Drive', 'Duty', 'Persistence'] },
+    { image: 'Flowers and vines', title: 'Yi Wood (乙木) — The Flexible Vine', desc: 'Like ivy or a flowering herb, you take root anywhere. You read people\'s hearts with delicacy and adapt to the mood around you. Soft on the outside, you have a tenacity inside that does not break easily.', keys: ['Flexibility', 'Delicacy', 'Tenacity'] },
+    { image: 'Noon sun', title: 'Bing Fire (丙火) — The Noon Sun', desc: 'The sun that lights up the whole world. Bright, candid and full of warmth, you warm everyone around you. Your drive and leadership are strong, but hurry or emotion can make you miss what matters.', keys: ['Passion', 'Candor', 'Leadership'] },
+    { image: 'Candle and stars', title: 'Ding Fire (丁火) — The Candle in the Dark', desc: 'A warm, delicate flame like a candle late at night. You have deep insight and care for the textures of people, and once your heart is given you stay a long time. You tend to overthink and worry quietly on your own.', keys: ['Insight', 'Care', 'Devotion'] },
+    { image: 'Great mountain', title: 'Wu Earth (戊土) — The Steady Mountain', desc: 'Like a mountain and broad earth, you are tolerant, trustworthy and someone others lean on. Calm and steady, though once your mind is made up you can seem immovable.', keys: ['Tolerance', 'Trust', 'Stability'] },
+    { image: 'Fertile field', title: 'Ji Earth (己土) — The Fertile Field', desc: 'A rich field that grows grain. Practical, thrifty and good at taking care of things, you are quiet outside but quick to calculate inside and do not show your hand easily.', keys: ['Practicality', 'Thrift', 'Care'] },
+    { image: 'Tempered steel', title: 'Geng Metal (庚金) — The Tempered Blade', desc: 'Steel forged in fire. Decisive and loyal — once you trust someone, you go all the way. Direct and driven, though your words can cut like a blade, so polish them before they land.', keys: ['Decisiveness', 'Loyalty', 'Directness'] },
+    { image: 'Shining jewel', title: 'Xin Metal (辛金) — The Shining Jewel', desc: 'A refined, sharp metal like a cut gem. You have a strong aesthetic sense and perfectionism, never letting a small flaw pass. Proud, you may quietly nurse a hurt for a long time.', keys: ['Refinement', 'Perfectionism', 'Pride'] },
+    { image: 'Great ocean', title: 'Ren Water (壬水) — The Great Ocean', desc: 'A great river and sea that flows without obstruction. Wise and ambitious, you read situations well and adapt easily. You do not fear change, but because you can flow anywhere, keeping your centre matters.', keys: ['Wisdom', 'Ambition', 'Adaptability'] },
+    { image: 'Dew and gentle rain', title: 'Gui Water (癸水) — The Morning Dew', desc: 'Dew and soft rain soaking deep into the ground. Sensitive and intuitive, quick to notice how others feel. Gentle on the surface, you think a lot and need time alone to sort things out.', keys: ['Sensitivity', 'Intuition', 'Gentleness'] }
+  ];
+  var BRANCH_IMAGE = ['midnight waves', 'winter earth', 'spring forest', 'a tree in full bloom', 'misty damp soil', 'early summer sunlight', 'midday sun', 'autumn-hastening earth', 'frosted metal', 'an autumn jewel', 'quiet earth', 'great winter waters'];
+  var BRANCH_GONG = ['seat of wisdom and flexibility', 'seat of quietly built trust', 'seat of reaching growth', 'seat of delicacy and feeling', 'seat of change and insight', 'seat of expression and passion', 'seat of vitality and art', 'seat of warmth and home', 'seat of decision and wit', 'seat of refinement and completion', 'seat of loyalty and guardianship', 'seat of embrace and ease'];
+
+  /* ---------- Tarot: 22 Major Arcana ---------- */
+  var TAROT_POS = [
+    { key: 'past', name: 'Past', hanja: '過去', sub: 'The flow behind you — the seed of this story' },
+    { key: 'present', name: 'Present', hanja: '現在', sub: 'Where you stand right now' },
+    { key: 'advice', name: 'Advice', hanja: '助言', sub: 'The attitude to take today' }
+  ];
+  var TAROT_DECK = [
+    { n: 0, roman: '0', name: 'The Fool', up: 'A card that invites you to begin anew with a light step. The road opens from a brave first step rather than a perfect plan.', rev: 'Warns of setting off unprepared or making a reckless choice. Pause a beat and check your footing.', kwUp: ['New beginning', 'Freedom', 'Adventure'], kwRev: ['Recklessness', 'Hesitation'], tipUp: 'Take one small first step today, even if it is tiny.', tipRev: 'Look once more before you rush.' },
+    { n: 1, roman: 'I', name: 'The Magician', up: 'The power to turn intention into reality using every tool you have. Move your hands first today and good results follow.', rev: 'The talent is there, but things may get scattered or stay talk-only. Focus on one thing.', kwUp: ['Focus', 'Action', 'Talent'], kwRev: ['Scattered', 'Overpromising'], tipUp: 'Put one of your talents to use today, right away.', tipRev: 'Pick just one of the things you have started and finish it.' },
+    { n: 2, roman: 'II', name: 'The High Priestess', up: 'A card of intuition that reads the truth beneath the surface. Answers appear when you listen quietly and wait.', rev: 'You may be missing an important fact or ignoring your inner voice. Do not rush — check again.', kwUp: ['Intuition', 'Silence', 'Mystery'], kwRev: ['Misunderstanding', 'Hesitation'], tipUp: 'The answer is already inside you. Listen quietly and wait.', tipRev: 'Do not guess at facts you have not verified.' },
+    { n: 3, roman: 'III', name: 'The Empress', up: 'A day full of abundance, care and creativity. Good ideas grow in comfort.', rev: 'Watch for overspending or too much interference. You need to look after yourself first.', kwUp: ['Abundance', 'Care', 'Creation'], kwRev: ['Overspending', 'Interference'], tipUp: 'Look after yourself and those close to you first, and share something good to eat.', tipRev: 'Go a little easy on your wallet and your heart today.' },
+    { n: 4, roman: 'IV', name: 'The Emperor', up: 'A card of building a foundation through order and responsibility. Set principles and a plan and your work becomes solid.', rev: 'Inflexibility or stubbornness may push people away. Look at relationships before rules.', kwUp: ['Order', 'Responsibility', 'Authority'], kwRev: ['Stubbornness', 'Control'], tipUp: 'Setting a principle and an order for today\'s tasks makes you steady.', tipRev: 'Do not insist on your own way only — yield once.' },
+    { n: 5, roman: 'V', name: 'The Hierophant', up: 'A card of tradition, learning and trustworthy advice. Look for the thread in the words of a senior or mentor.', rev: 'Established frameworks may feel stifling. Time to remake convention in your own way.', kwUp: ['Learning', 'Tradition', 'Advice'], kwRev: ['Fixed ideas', 'Feeling boxed in'], tipUp: 'Ask a senior or expert for their advice directly.', tipRev: 'Even an old rule is worth asking once why it exists.' },
+    { n: 6, roman: 'VI', name: 'The Lovers', up: 'A card of choosing where your heart points. Relationships and communication warm up, and honesty becomes your strength.', rev: 'You may be postponing a choice or pulled in two directions. Be honest about what really draws you.', kwUp: ['Choice', 'Love', 'Connection'], kwRev: ['Indecision', 'Crossed wires'], tipUp: 'Take one honest step toward what your heart leans to.', tipRev: 'If a choice has been waiting, settle it today.' },
+    { n: 7, roman: 'VII', name: 'The Chariot', up: 'The drive to take the reins of two minds and move forward. Once the goal is set, momentum builds.', rev: 'The direction is divided and energy is leaking. Slow down and line up the direction first.', kwUp: ['Drive', 'Victory', 'Goal'], kwRev: ['Lost direction', 'Stalling'], tipUp: 'Choose one goal and pick up speed.', tipRev: 'Slow down and check that you are heading the right way.' },
+    { n: 8, roman: 'VIII', name: 'Strength', up: 'Inner courage that tames a wild force with gentleness. A card where patience wins.', rev: 'You tire easily or get swept by emotions. Rather than forcing yourself, take a short rest.', kwUp: ['Courage', 'Patience', 'Self-control'], kwRev: ['Weariness', 'Mood swings'], tipUp: 'Gently, patiently — endure once more and you can win.', tipRev: 'Do not force it; take a short rest today.' },
+    { n: 9, roman: 'IX', name: 'The Hermit', up: 'A card that lights its own path alone with a lantern. Answers deepen when you quietly sort things out and look back.', rev: 'Isolation may drag on or thoughts may spin too much. Open up to one person.', kwUp: ['Reflection', 'Wisdom', 'Tidying up'], kwRev: ['Isolation', 'Overthinking'], tipUp: 'Quiet time alone shows you the answer.', tipRev: 'If you have closed your heart, tell one person you trust.' },
+    { n: 10, roman: 'X', name: 'Wheel of Fortune', up: 'A card of turning points as the wheel comes round again. Unexpected chances arrive — do not miss the flow.', rev: 'The flow pauses or feels repetitive for a moment. Change one thing you can change.', kwUp: ['Turning point', 'Opportunity', 'Flow'], kwRev: ['Stagnation', 'Repeating'], tipUp: 'Do not miss a chance that comes round — hop on lightly.', tipRev: 'For a problem that repeats, change one small habit first.' },
+    { n: 11, roman: 'XI', name: 'Justice', up: 'Fairness, balance and clear cause and effect. See the facts as they are and things resolve cleanly.', rev: 'Judgment tilts to one side or a decision is being put off. Do not dodge responsibility — set it right.', kwUp: ['Fairness', 'Balance', 'Decision'], kwRev: ['Bias', 'Postponing'], tipUp: 'Separate fact from feeling and judge fairly.', tipRev: 'Face the decision and responsibility you have been putting off today.' },
+    { n: 12, roman: 'XII', name: 'The Hanged Man', up: 'Wisdom that appears only when you look at things upside down. Pause and see from another angle and the answer comes.', rev: 'You may be clinging on for nothing or sacrificing for nothing. Put down what needs to be let go.', kwUp: ['New perspective', 'Pause', 'Wisdom'], kwRev: ['Attachment', 'Wasted sacrifice'], tipUp: 'Step back and look from the other side — the answer shows.', tipRev: 'Set down one thing you cannot let go of.' },
+    { n: 13, roman: 'XIII', name: 'Death', up: 'An ending that opens a new beginning. Clear out an old habit or relationship and the path opens.', rev: 'You cannot accept the change and stay where you are. Start with a small clearing.', kwUp: ['Ending', 'Rebirth', 'Clearing'], kwRev: ['Resistance', 'Standing still'], tipUp: 'Clear out one old habit today and begin again.', tipRev: 'Do not fear the change; start with one small clearing.' },
+    { n: 14, roman: 'XIV', name: 'Temperance', up: 'A card of balance and harmony, like pouring water between two cups. Move slowly and in measure and things go well.', rev: 'A day when you lean too far or overdo it. Cut back on heavy commitments and spending.', kwUp: ['Balance', 'Harmony', 'Moderation'], kwRev: ['Excess', 'Imbalance'], tipUp: 'Slowly, in measure — keep the balance and things flow.', tipRev: 'Cut just one excessive commitment or purchase.' },
+    { n: 15, roman: 'XV', name: 'The Devil', up: 'A card that shines a light on sweet temptation and attachment. Deep satisfaction comes from choosing the right path over the easy one.', rev: 'A card of chains beginning to loosen. You can step out of the habit or relationship that bound you.', kwUp: ['Temptation', 'Attachment', 'Desire'], kwRev: ['Release', 'Awakening'], tipUp: 'Choose what is right for you over the easy temptation.', tipRev: 'A day when the courage to break free of a binding habit arrives.' },
+    { n: 16, roman: 'XVI', name: 'The Tower', up: 'A card where sudden change brings down an old frame. Shocking at first, yet it becomes a firmer foundation.', rev: 'A flow where you avoid a big shock. Check ahead and quietly repair, and you stay safe.', kwUp: ['Sudden change', 'Upheaval', 'Awakening'], kwRev: ['Averted crisis', 'Inspection'], tipUp: 'Even if an unexpected change comes, the ground you build on gets firmer.', tipRev: 'Check ahead and repair quietly, and you come through the crisis.' },
+    { n: 17, roman: 'XVII', name: 'The Star', up: 'A healing card like starlight — hope shines through. Write down your dream and today you move a step closer.', rev: 'A moment when your heart is tired and hope dims. Build up a small expectation again.', kwUp: ['Hope', 'Healing', 'Inspiration'], kwRev: ['Discouragement', 'Doubt'], tipUp: 'Write down one small hope and take one step toward it.', tipRev: 'Soothe your tired heart first, then set a small hope again.' },
+    { n: 18, roman: 'XVIII', name: 'The Moon', up: 'A card of uncertainty and imagination, like moonlight in fog. Trust your intuition over appearances — but always verify.', rev: 'A card of fog lifting and misunderstandings clearing. Check facts rather than rumours.', kwUp: ['Uncertainty', 'Imagination', 'Intuition'], kwRev: ['Fog lifting', 'Truth'], tipUp: 'Trust your intuition over appearances, but be sure to verify the facts.', tipRev: 'The fog is lifting — check things directly rather than by rumour.' },
+    { n: 19, roman: 'XIX', name: 'The Sun', up: 'The brightest sunlight — a card of achievement and joy. Step forward with confidence and people cheer you on.', rev: 'Expectations may miss or your energy may dip a little. Taste a small success first.', kwUp: ['Achievement', 'Joy', 'Vitality'], kwRev: ['Missed expectation', 'Low energy'], tipUp: 'Step out with confidence — people will cheer you on.', tipRev: 'Rather than big expectations, taste a small success and your energy returns.' },
+    { n: 20, roman: 'XX', name: 'Judgement', up: 'A card of awakening — rising again at the sound of the trumpet. A good day to restart something postponed.', rev: 'You may blame yourself for the past or waver at others\' judgment. Trust who you are right now.', kwUp: ['Awakening', 'Restart', 'Calling'], kwRev: ['Self-blame', 'Hesitation'], tipUp: 'A good day to take out a postponed task and start again.', tipRev: 'Trust yourself now more than others\' judgment.' },
+    { n: 21, roman: 'XXI', name: 'The World', up: 'A card of a journey completed. What needed doing is finished and you turn to the next chapter.', rev: 'A little remains to finish or it feels incomplete. Fill in the last piece.', kwUp: ['Completion', 'Achievement', 'Journey'], kwRev: ['Unfinished', 'Wrapping up'], tipUp: 'Wrap up this part of the journey and prepare for the next chapter.', tipRev: 'Fill in the last remaining piece today.' }
+  ];
+
+  /* ---------- core calculation: build the pillars ---------- */
+  function computePillarsCore(sy, sm, sd, hour, hourKnown, jasi, corrMin, tzMin) {
+    if (typeof tzMin !== 'number' || isNaN(tzMin)) tzMin = 540;
+    var clockUtcMs = Date.UTC(sy, sm - 1, sd, hourKnown ? hour : 12, 0, 0) - tzMin * 60000;
+    var adjUtcMs = clockUtcMs + (hourKnown ? corrMin * 60000 : 0);
+    var local = new Date(adjUtcMs + tzMin * 60000);
+    var ay = local.getUTCFullYear(), am = local.getUTCMonth() + 1, ad = local.getUTCDate(), ah = local.getUTCHours(), amin = local.getUTCMinutes();
+
+    var all = getTermsAround(ay);
+    var prev = null, next = null;
+    for (var i = 0; i < all.length; i++) {
+      var t = all[i];
+      if (t.ms <= adjUtcMs) prev = t;
+      else if (!next) { next = t; break; }
+    }
+    var ipchun = getTerms(ay)[1]; // [0]=Minor Cold, [1]=Start of Spring
+    var sYear = adjUtcMs < ipchun.ms ? ay - 1 : ay;
+    var yStem = (((sYear - 4) % 10) + 10) % 10;
+    var yBranch = (((sYear - 4) % 12) + 12) % 12;
+
+    var mBranchIdx = prev.idx;                    // 0=Yin month ... 11=Chou month
+    var mBranch = (mBranchIdx + 2) % 12;
+    var mStem = ((yStem % 5) * 2 + 2 + mBranchIdx) % 10;
+
+    var jdn = gregorianToJDN(ay, am, ad);
+    var isJa = hourKnown && ah === 23;
+    var dayShift = (isJa && jasi !== 'ya') ? 1 : 0;
+    var dayIdx = (dayIndexFromJDN(jdn) + dayShift) % 60;
+    var dStem = dayIdx % 10, dBranch = dayIdx % 12;
+
+    var hBranch = null, hStem = null;
+    if (hourKnown) {
+      hBranch = Math.floor(((ah + 1) % 24) / 2);
+      var baseStem = dStem;
+      if (isJa && jasi === 'ya') baseStem = (dStem + 1) % 10; // Late Zi: hour stem follows next day's Day Master
+      hStem = ((baseStem % 5) * 2 + hBranch) % 10;
+    }
+
+    return {
+      adjUtcMs: adjUtcMs, ay: ay, am: am, ad: ad, ah: ah, amin: amin,
+      prev: prev, next: next, sYear: sYear,
+      yStem: yStem, yBranch: yBranch, mStem: mStem, mBranch: mBranch,
+      dStem: dStem, dBranch: dBranch, dayIdx: dayIdx,
+      hStem: hStem, hBranch: hBranch, isJa: isJa, dayShift: dayShift,
+      pillars: {
+        year: { stem: yStem, branch: yBranch },
+        month: { stem: mStem, branch: mBranch },
+        day: { stem: dStem, branch: dBranch },
+        hour: hourKnown ? { stem: hStem, branch: hBranch } : null
+      }
+    };
+  }
+
+  function tzString(ms, tzMin) {
+    if (typeof tzMin !== 'number' || isNaN(tzMin)) tzMin = 540;
+    var d = new Date(ms + tzMin * 60000);
+    return d.getUTCFullYear() + '.' + pad2(d.getUTCMonth() + 1) + '.' + pad2(d.getUTCDate()) + ' ' + pad2(d.getUTCHours()) + ':' + pad2(d.getUTCMinutes());
+  }
+  function kstString(ms) { return tzString(ms, 540); }
+
+  // "Today" follows the visitor's device date (the day cycle is read from the local calendar date).
+  function getToday() {
+    var now = new Date();
+    var y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
+    var wk = WEEK_EN[now.getDay()];
+    return { y: y, m: m, d: d, weekday: wk, dateStr: y + '-' + pad2(m) + '-' + pad2(d) + ' (' + wk + ')' };
+  }
+  function getKstToday() { return getToday(); }
+
+  function dateGanji(y, m, d) {
+    var core = computePillarsCore(y, m, d, 12, true, 'jo', 0, 540);
+    var dayIdx = dayIndexFromJDN(gregorianToJDN(y, m, d));
+    return {
+      yearGanji: GAN[core.yStem] + ZHI[core.yBranch],
+      monthGanji: GAN[core.mStem] + ZHI[core.mBranch],
+      dayGanji: ganjiOf60(dayIdx),
+      dayStem: dayIdx % 10, dayBranch: dayIdx % 12, dayIdx: dayIdx
+    };
+  }
+
+  /* ---------- scoring the flow of fortune ---------- */
+  function tierOf(s) {
+    if (s >= 85) return { label: 'Great Fortune (大吉)', short: 'Great Fortune', cls: 'tier-high' };
+    if (s >= 75) return { label: 'Good Fortune (吉)', short: 'Good Fortune', cls: 'tier-high' };
+    if (s >= 65) return { label: 'Moderate Luck (中吉)', short: 'Moderate Luck', cls: 'tier-mid' };
+    if (s >= 55) return { label: 'Balanced (平穩)', short: 'Balanced', cls: 'tier-mid' };
+    if (s >= 45) return { label: 'Care Needed (小心)', short: 'Care Needed', cls: 'tier-low' };
+    return { label: 'Caution (注意)', short: 'Caution', cls: 'tier-low' };
+  }
+  var FLOW_ADJ = {
+    overall: { '비겁': 2, '식상': 7, '재성': 6, '관성': 1, '인성': 6 },
+    wealth: { '비겁': -6, '식상': 5, '재성': 9, '관성': 1, '인성': -4 },
+    career: { '비겁': 1, '식상': 2, '재성': 3, '관성': 9, '인성': 6 }
+  };
+  function loveAdj(group, gender) {
+    var m = { '비겁': -3, '식상': 4, '재성': gender === 'M' ? 8 : 2, '관성': gender === 'F' ? 8 : 2, '인성': 1 };
+    return m[group];
+  }
+  function evalFlow(natal, stemIdx, branchIdx, salt) {
+    var ds = natal.dayStem;
+    var stemGod = tenGod(ds, stemIdx);
+    var branchGod = tenGod(ds, ZHI_HIDDEN[branchIdx][0]);
+    var gS = groupOf(stemGod), gB = groupOf(branchGod);
+    var overall = 60 + FLOW_ADJ.overall[gS] + FLOW_ADJ.overall[gB] * 0.55;
+    var wealth = 60 + FLOW_ADJ.wealth[gS] + FLOW_ADJ.wealth[gB] * 0.55;
+    var career = 60 + FLOW_ADJ.career[gS] + FLOW_ADJ.career[gB] * 0.55;
+    var love = 60 + loveAdj(gS, natal.gender) + loveAdj(gB, natal.gender) * 0.55;
+
+    var se = GAN_ELEM[stemIdx], be = ZHI_ELEM[branchIdx];
+    var elemScore = 0;
+    if (se === natal.useful) elemScore += 3; else if (se === natal.over) elemScore -= 2.5;
+    if (be === natal.useful) elemScore += 6; else if (be === natal.over) elemScore -= 5;
+    overall += elemScore; wealth += elemScore * 0.4; career += elemScore * 0.5; love += elemScore * 0.3;
+
+    var rs = relationScan(natal.branches, branchIdx);
+    overall += rs.score; love += rs.dayScore * 1.3; career += rs.score * 0.35; wealth += rs.score * 0.25;
+
+    var base = stemIdx * 17 + branchIdx * 29 + ds * 11 + natal.dayBranch * 7 + (salt || 0) * 3;
+    overall += (hash32(base) % 9) - 4;
+    wealth += (hash32(base + 101) % 11) - 5;
+    career += (hash32(base + 211) % 11) - 5;
+    love += (hash32(base + 307) % 11) - 5;
+
+    overall = clamp(Math.round(overall), 32, 98);
+    wealth = clamp(Math.round(wealth), 30, 97);
+    career = clamp(Math.round(career), 30, 97);
+    love = clamp(Math.round(love), 30, 97);
+
+    return {
+      stem: stemIdx, branch: branchIdx, stemGod: stemGod, branchGod: branchGod,
+      group: gS, ganji: GAN[stemIdx] + ZHI[branchIdx],
+      wonsung: wonsungOf(ds, branchIdx),
+      overall: overall, wealth: wealth, career: career, love: love,
+      tier: tierOf(overall), rel: rs, elemScore: elemScore
+    };
+  }
+
+  /* ---------- luck cycles (daeun) ---------- */
+  function computeDaeun(core, gender, birthUtcMs, birthYearForDisplay, hourKnown) {
+    var yStem = core.yStem;
+    var yangYear = GAN_YIN[yStem] === 0;
+    var forward = (yangYear && gender === 'M') || (!yangYear && gender === 'F');
+    var refMs = birthUtcMs;
+    var diffDays = forward ? (core.next.ms - refMs) / 86400000 : (refMs - core.prev.ms) / 86400000;
+    if (!(diffDays > 0)) diffDays = 0;
+    var suRaw = diffDays / 3;
+    var su = Math.max(1, Math.round(suRaw));
+    var monthIdx60 = index60FromStemBranch(core.mStem, core.mBranch);
+    var firstStartMs = refMs + suRaw * 365.2422 * 86400000;
+    var firstYear = new Date(firstStartMs + 9 * 3600000).getUTCFullYear();
+    var nowMs = Date.now();
+    var items = [];
+    var currentK = 0;
+    for (var k = 1; k <= 8; k++) {
+      var idx = ((monthIdx60 + (forward ? k : -k)) % 60 + 60) % 60;
+      var s = idx % 10, b = idx % 12;
+      var startMs = firstStartMs + (k - 1) * 10 * 365.2422 * 86400000;
+      var endMs = firstStartMs + k * 10 * 365.2422 * 86400000;
+      var isNow = nowMs >= startMs && nowMs < endMs;
+      if (isNow) currentK = k;
+      items.push({
+        k: k, stem: s, branch: b, ganji: GAN[s] + ZHI[b],
+        stemGod: tenGod(core.dStem, s), branchGod: tenGod(core.dStem, ZHI_HIDDEN[b][0]),
+        wonsung: wonsungOf(core.dStem, b),
+        ageStart: su + 10 * (k - 1), ageEnd: su + 10 * k - 1,
+        yearStart: firstYear + 10 * (k - 1), yearEnd: firstYear + 10 * k - 1,
+        isNow: isNow, isPast: nowMs >= endMs
+      });
+    }
+    var beforeFirst = nowMs < firstStartMs;
+    return {
+      forward: forward, dirLabel: forward ? 'Forward' : 'Reverse', su: su, suRaw: suRaw,
+      startMs: firstStartMs, firstYear: firstYear, items: items,
+      currentK: currentK, beforeFirst: beforeFirst,
+      hourKnown: !!hourKnown
+    };
+  }
+
+  function elemLabel(i) { return ELEM_KO[i] + ' (' + ELEM_HANJA[i] + ')'; }
+
+  /* ---------- full chart calculation ---------- */
+  function computeSaju(inp) {
+    var gender = inp.gender === 'F' ? 'F' : 'M';
+    var cal = inp.cal === 'lunar' ? 'lunar' : 'solar';
+    var year = parseInt(inp.year, 10), month = parseInt(inp.month, 10), day = parseInt(inp.day, 10);
+    if (!year || !month || !day) return { ok: false, error: 'Please select your full birth date.' };
+    if (year < 1900 || year > 2100) return { ok: false, error: 'Please choose a birth year between 1900 and 2100.' };
+
+    var sy = year, sm = month, sd = day;
+    var lunarOut = null;
+    if (cal === 'lunar') {
+      var leap = !!inp.lunarLeap;
+      var conv = lunarToSolar(year, month, day, leap);
+      if (!conv) return { ok: false, error: 'That lunar date could not be found. Please check the month, day and leap-month setting.' };
+      lunarOut = { y: year, m: month, d: day, isLeap: leap };
+      sy = conv.y; sm = conv.m; sd = conv.d;
+    }
+    if (sd > solarMonthDays(sy, sm)) return { ok: false, error: 'Please check the date again.' };
+
+    var hourKnown = inp.hour !== null && inp.hour !== undefined && inp.hour !== '' && !isNaN(parseInt(inp.hour, 10));
+    var hour = hourKnown ? parseInt(inp.hour, 10) : null;
+    if (hourKnown && (hour < 0 || hour > 23)) return { ok: false, error: 'Please choose the birth hour again.' };
+    var jasi = inp.jasi === 'ya' ? 'ya' : 'jo';
+    var regionCode = inp.region && REGIONS[inp.region] ? inp.region : 'none';
+    var regionObj = REGIONS[regionCode];
+    var tzParsed = (inp.tzMin !== undefined && inp.tzMin !== null && inp.tzMin !== '' && !isNaN(parseFloat(inp.tzMin))) ? parseFloat(inp.tzMin) : null;
+    var tzMin = tzParsed !== null ? clamp(Math.round(tzParsed), -720, 840) : (regionObj.tzMin !== null && regionObj.tzMin !== undefined ? regionObj.tzMin : 540);
+    var corrMin = 0;
+    if (hourKnown && regionObj.lon !== null && regionObj.lon !== undefined) {
+      var clockUtc = Date.UTC(sy, sm - 1, sd, hour, 0, 0) - tzMin * 60000;
+      corrMin = 4 * (regionObj.lon - tzMin / 4) + equationOfTimeMin(clockUtc);
+    }
+
+    var core = computePillarsCore(sy, sm, sd, hour, hourKnown, jasi, corrMin, tzMin);
+    var pillars = core.pillars;
+    var dayStem = core.dStem, dayBranch = core.dBranch;
+
+    // pillar list (Year · Month · Day · Hour)
+    var list = [
+      { key: 'year', label: 'Year', p: pillars.year },
+      { key: 'month', label: 'Month', p: pillars.month },
+      { key: 'day', label: 'Day', p: pillars.day },
+      { key: 'hour', label: 'Hour', p: pillars.hour }
+    ].map(function (it) {
+      if (!it.p) return { key: it.key, label: it.label, empty: true };
+      var s = it.p.stem, b = it.p.branch;
+      return {
+        key: it.key, label: it.label,
+        stem: s, branch: b,
+        stemGod: it.key === 'day' ? 'Day Master' : godShort(tenGod(dayStem, s)),
+        stemGodKey: it.key === 'day' ? null : tenGod(dayStem, s),
+        branchGod: tenGod(dayStem, ZHI_HIDDEN[b][0]),
+        wonsung: wonsungOf(dayStem, b),
+        hidden: ZHI_HIDDEN[b].map(function (x) { return GAN[x]; }).join('')
+      };
+    });
+
+    // element counts
+    var counts = [0, 0, 0, 0, 0];
+    var branches = [];
+    [pillars.year, pillars.month, pillars.day, pillars.hour].forEach(function (p) {
+      if (!p) return;
+      counts[GAN_ELEM[p.stem]]++;
+      counts[ZHI_ELEM[p.branch]]++;
+      branches.push(p.branch);
+    });
+    // branches: [year, month, day, hour?] — day branch index is 2
+    var totalChars = counts[0] + counts[1] + counts[2] + counts[3] + counts[4];
+
+    // ten-god tally (Day Master itself excluded)
+    var sipsinCounts = { '비겁': 0, '식상': 0, '재성': 0, '관성': 0, '인성': 0 };
+    [pillars.year, pillars.month, pillars.hour].forEach(function (p) {
+      if (!p) return;
+      sipsinCounts[groupOf(tenGod(dayStem, p.stem))]++;
+    });
+    branches.forEach(function (b) {
+      sipsinCounts[groupOf(tenGod(dayStem, ZHI_HIDDEN[b][0]))]++;
+    });
+    var sipStrong = SIPSIN_ORDER[0], sipWeak = SIPSIN_ORDER[0];
+    SIPSIN_ORDER.forEach(function (g) {
+      if (sipsinCounts[g] > sipsinCounts[sipStrong]) sipStrong = g;
+      if (sipsinCounts[g] < sipsinCounts[sipWeak]) sipWeak = g;
+    });
+
+    // Day Master strength (simple weighting)
+    var de = GAN_ELEM[dayStem];
+    var supportW = 0, totalW = 0;
+    function addWeight(elem, w) {
+      totalW += w;
+      if (elem === de || elem === (de + 4) % 5) supportW += w;
+    }
+    addWeight(GAN_ELEM[pillars.year.stem], 1);
+    addWeight(ZHI_ELEM[pillars.year.branch], 1);
+    addWeight(GAN_ELEM[pillars.month.stem], 1);
+    addWeight(ZHI_ELEM[pillars.month.branch], 2); // month command
+    addWeight(GAN_ELEM[pillars.day.stem], 1);
+    addWeight(ZHI_ELEM[pillars.day.branch], 1);
+    if (pillars.hour) {
+      addWeight(GAN_ELEM[pillars.hour.stem], 1);
+      addWeight(ZHI_ELEM[pillars.hour.branch], 1);
+    }
+    var ratio = totalW > 0 ? supportW / totalW : 0.5;
+    var pct = Math.round(ratio * 100);
+    var strengthLabel = pct >= 55 ? 'Strong' : (pct <= 42 ? 'Weak' : 'Balanced');
+    var strengthNote = strengthLabel === 'Strong'
+      ? 'Your energy is solid and you have the drive to push things forward on your own. Just watch that stubbornness does not wear out those around you — practice sharing and giving.'
+      : (strengthLabel === 'Weak'
+        ? 'You draw well on the help and environment around you. Rather than holding everything alone, keep people, learning and rest close and your strength grows.'
+        : 'You are balanced without leaning to one side. Your gift is adjusting flexibly between strength and softness as situations change.');
+
+    // useful element (simple reference): weak -> Resource or Peer element with lower count; else Officer/Output/Wealth with lower count
+    var cands = strengthLabel === 'Weak' ? [(de + 4) % 5, de] : [(de + 3) % 5, (de + 1) % 5, (de + 2) % 5];
+    var useful = cands[0];
+    for (var ci = 0; ci < cands.length; ci++) {
+      if (counts[cands[ci]] < counts[useful]) useful = cands[ci];
+    }
+    var over = 0;
+    for (var ei = 1; ei < 5; ei++) { if (counts[ei] > counts[over]) over = ei; }
+    var weakestCount = Math.min.apply(null, counts);
+    var weakEls = [];
+    for (var wj = 0; wj < 5; wj++) { if (counts[wj] === weakestCount) weakEls.push(wj); }
+
+    var weakest = 0;
+    for (var wi = 1; wi < 5; wi++) { if (counts[wi] < counts[weakest]) weakest = wi; }
+
+    // day pillar image
+    var jujuTitle = GAN[dayStem] + ZHI[dayBranch] + ' Day Pillar — ' + STEM_PROFILE[dayStem].image + ' over ' + BRANCH_IMAGE[dayBranch];
+    var jujuDesc = 'You are born with ' + STEM_PROFILE[dayStem].image + ' (' + GAN[dayStem] + ') as your Day Master and ' + ZHI[dayBranch] + ' (' + ZHI_ROM[dayBranch] + ' ' + ELEM_KO[ZHI_ELEM[dayBranch]] + ') as your Day Branch. The Day Branch — the spouse palace — is the ' + BRANCH_GONG[dayBranch] + ', so ' + BRANCH_IMAGE[dayBranch] + ' colors your closest relationships and daily rhythm.';
+
+    // luck cycles
+    var daeun = computeDaeun(core, gender, core.adjUtcMs, sy, hourKnown);
+
+    // today's fortune
+    var today = getToday();
+    var tInf = dateGanji(today.y, today.m, today.d);
+    var natal = {
+      dayStem: dayStem, dayBranch: dayBranch, gender: gender,
+      branches: branches, useful: useful, over: over
+    };
+    var todayEv = evalFlow(natal, tInf.dayStem, tInf.dayBranch, 700 + tInf.dayIdx);
+    var todayInfo = TEN_GODS[todayEv.stemGod];
+    var todayRelNote = '';
+    if (todayEv.rel.dayRel && REL_SENTENCE[todayEv.rel.dayRel]) {
+      todayRelNote = REL_SENTENCE[todayEv.rel.dayRel];
+    } else {
+      todayRelNote = 'There is no special clash or harmony with your Day Branch — a calm, even flow today.';
+    }
+    var todayElemNote = '';
+    if (GAN_ELEM[tInf.dayStem] === useful || ZHI_ELEM[tInf.dayBranch] === useful) {
+      todayElemNote = 'Today the ' + elemLabel(useful) + ' element you need flows in, so the day runs more smoothly.';
+    } else if (GAN_ELEM[tInf.dayStem] === over || ZHI_ELEM[tInf.dayBranch] === over) {
+      todayElemNote = 'Today ' + elemLabel(over) + ' is added, so things can tip to one side. Take time to let off steam calmly.';
+    }
+    var todayLuckyEl = useful;
+    var li = ELEM_INFO[todayLuckyEl];
+    var todayAdvice = todayInfo.day + ' ' + todayRelNote;
+    var todayTier = tierOf(todayEv.overall);
+    var todayObj = {
+      dateStr: today.dateStr, weekday: today.weekday,
+      ganji: tInf.dayGanji, ganjiRom: GAN_ROM[tInf.dayStem] + '-' + ZHI_ROM[tInf.dayBranch],
+      stem: tInf.dayStem, branch: tInf.dayBranch,
+      stemGod: todayEv.stemGod, branchGod: todayEv.branchGod, wonsung: todayEv.wonsung,
+      wonsungHanja: WONSUNG_HANJA[WONSUNG.indexOf(todayEv.wonsung)],
+      overall: todayEv.overall, wealth: todayEv.wealth, career: todayEv.career, love: todayEv.love,
+      tier: todayTier, rel: todayEv.rel,
+      info: todayInfo, relNote: todayRelNote, elemNote: todayElemNote,
+      advice: todayAdvice,
+      lucky: {
+        elem: todayLuckyEl, ko: li.ko, hanja: li.hanja, colorName: li.colorName, hex: li.hex,
+        num: li.num, dir: li.dir, time: li.time, item: li.item, habit: li.habit
+      }
+    };
+
+    // annual outlook 2026 · 2027
+    var sewoonYears = [2026, 2027].map(function (yy) {
+      var ys = (((yy - 4) % 10) + 10) % 10, yb = (((yy - 4) % 12) + 12) % 12;
+      var ev = evalFlow(natal, ys, yb, yy);
+      var yInfo = TEN_GODS[ev.stemGod];
+      var relNote = '';
+      if (ev.rel.dayRel && REL_SENTENCE[ev.rel.dayRel]) relNote = 'This year: ' + REL_SENTENCE[ev.rel.dayRel];
+      else relNote = 'This year: no special clash or harmony with your Day Branch — a smooth, even flow.';
+      var elemNote = '';
+      if (GAN_ELEM[ys] === useful || ZHI_ELEM[yb] === useful) elemNote = ' The ' + elemLabel(useful) + ' element you need comes in, making the year easier.';
+      else if (GAN_ELEM[ys] === over || ZHI_ELEM[yb] === over) elemNote = ' Excess ' + elemLabel(over) + ' is added, so rest that helps you spread your energy evenly is needed.';
+      return {
+        year: yy, stem: ys, branch: yb, ganji: GAN[ys] + ZHI[yb],
+        ko: ELEM_KO[GAN_ELEM[ys]] + ' ' + ZHI_ANIMAL[yb] + ' year',
+        stemGod: ev.stemGod, branchGod: ev.branchGod, wonsung: ev.wonsung,
+        overall: ev.overall, wealth: ev.wealth, career: ev.career, love: ev.love, tier: ev.tier,
+        info: yInfo, relNote: relNote, elemNote: elemNote, rel: ev.rel
+      };
+    });
+
+    // 2027 monthly flow (from Start of Spring 2027 to January 2028)
+    var months2027 = [];
+    for (var mi = 0; mi < 12; mi++) {
+      var mSt = ((3 % 5) * 2 + 2 + mi) % 10; // 2027 丁未 year, Yin month = 壬寅
+      var mBr = (mi + 2) % 12;
+      var mev = evalFlow(natal, mSt, mBr, 202700 + mi);
+      var monNum = ((1 + mi) % 12) + 1;
+      var monYear = monNum === 1 ? 2028 : 2027;
+      months2027.push({
+        mi: mi, label: MONTH_SHORT[monNum - 1],
+        full: MONTH_EN[monNum - 1] + ' ' + monYear,
+        stem: mSt, branch: mBr, ganji: GAN[mSt] + ZHI[mBr],
+        overall: mev.overall, wealth: mev.wealth, career: mev.career, love: mev.love
+      });
+    }
+    function topMonths(arr, key, desc, n) {
+      var c = arr.slice().sort(function (a, b) { return desc ? (b[key] - a[key]) : (a[key] - b[key]); });
+      return c.slice(0, n).sort(function (a, b) { return a.mi - b.mi; });
+    }
+    var bestOverall = topMonths(months2027, 'overall', true, 2);
+    var worstOverall = topMonths(months2027, 'overall', false, 2);
+    var monthPicks = {};
+    ['wealth', 'career', 'love'].forEach(function (k) {
+      monthPicks[k] = { best: topMonths(months2027, k, true, 2), worst: topMonths(months2027, k, false, 2) };
+    });
+
+    var y2027 = sewoonYears[1];
+    function catNow(cat, score) {
+      var hi = score >= 72, mid = score >= 56;
+      if (cat === 'wealth') {
+        return hi ? 'The inflow looks good. Turn opportunities into a savings or investing plan and the year leaves something behind.'
+          : (mid ? 'A steady flow. Rather than chasing more income, plugging leaks in spending makes the year solid.'
+            : 'A year where keeping wins. Avoid big investments, guarantees and impulse buys, and build an emergency fund first.');
+      }
+      if (cat === 'career') {
+        return hi ? 'Promotion, career moves and credentials get a boost. A good year to push on the challenges you have prepared for.'
+          : (mid ? 'Your usual diligence accumulates. Finishing what you take on carefully leaves trust behind.'
+            : 'A year of change and pressure. Build your skills rather than making a rash move, and watch for slips in documents and words.');
+      }
+      return hi ? 'The door to connection and relationship opens. Step toward the person who draws your heart with honesty.'
+        : (mid ? 'Calm but stable. Keep tending the close connections you have.'
+          : 'Mood swings and misunderstandings come easily. Choose honest conversation and breathing room over playing games.');
+    }
+    var adviceTips = {
+      wealth: 'In the months when income flows in, set a savings or investing plan; in the months spending leaks, check fixed costs first.',
+      career: 'Schedule career moves, contracts and exams for the strong months, and be extra careful with documents and words in the caution months.',
+      love: 'Make new connections or confessions in the opportunity months, and ease relationship conflict with honest talks in the caution months.'
+    };
+    var advice = {};
+    ['wealth', 'career', 'love'].forEach(function (k) {
+      advice[k] = {
+        now: catNow(k, y2027[k]),
+        best: monthPicks[k].best.map(function (m) { return m.full; }).join(' · '),
+        worst: monthPicks[k].worst.map(function (m) { return m.full; }).join(' · '),
+        tip: adviceTips[k]
+      };
+    });
+
+    var calc = {
+      ok: true,
+      input: { gender: gender, cal: cal, year: year, month: month, day: day, lunarLeap: !!inp.lunarLeap, hour: hour, hourKnown: hourKnown, jasi: jasi, region: regionCode, tzMin: tzMin },
+      solar: { y: sy, m: sm, d: sd },
+      lunar: lunarOut || solarToLunar(sy, sm, sd),
+      lunarInput: lunarOut,
+      hour: hour, hourKnown: hourKnown, jasi: jasi,
+      region: regionObj, regionCode: regionCode, corrMin: corrMin,
+      tzMin: tzMin, tzLabel: fmtTz(tzMin),
+      adj: { y: core.ay, m: core.am, d: core.ad, h: core.ah, min: core.amin },
+      prevTerm: { name: core.prev.name, en: core.prev.en, hanja: core.prev.hanja, kst: tzString(core.prev.ms, tzMin), ms: core.prev.ms },
+      nextTerm: { name: core.next.name, en: core.next.en, hanja: core.next.hanja, kst: tzString(core.next.ms, tzMin), ms: core.next.ms },
+      pillars: pillars,
+      chartList: list,
+      dayStem: dayStem, dayBranch: dayBranch, dayIdx: core.dayIdx,
+      dayGanji: ganjiOf60(core.dayIdx),
+      counts: counts, totalChars: totalChars, elemPct: counts.map(function (c) { return Math.round(c / totalChars * 100); }),
+      strongest: over, weakest: weakest, weakEls: weakEls, weakestCount: weakestCount, useful: useful, over: over,
+      strength: { ratio: ratio, pct: pct, label: strengthLabel, note: strengthNote },
+      sipsin: { counts: sipsinCounts, strong: sipStrong, weak: sipWeak },
+      profile: {
+        stem: STEM_PROFILE[dayStem],
+        jujuTitle: jujuTitle, jujuDesc: jujuDesc,
+        branchGong: BRANCH_GONG[dayBranch]
+      },
+      today: todayObj,
+      daeun: daeun,
+      sewoon: {
+        years: sewoonYears, months2027: months2027,
+        bestOverall: bestOverall, worstOverall: worstOverall, monthPicks: monthPicks
+      },
+      advice: advice,
+      solarTermNote: 'Month pillar follows the ' + core.prev.en + ' (' + core.prev.hanja + ') term entry (' + tzString(core.prev.ms, tzMin) + ' ' + fmtTz(tzMin) + ')',
+      natal: natal,
+      tzNote: fmtTz(tzMin),
+      animal: 'Year of the ' + ZHI_ANIMAL[pillars.year.branch]
+    };
+    calc.shareText = buildShareText(calc);
+    return calc;
+  }
+
+  function buildShareText(c) {
+    var p = c.pillars;
+    function gz(x) { return GAN[x.stem] + ZHI[x.branch]; }
+    var lines = [];
+    lines.push('【Unsecheop — My Four Pillars (Saju / BaZi)】');
+    lines.push('As of ' + c.today.dateStr);
+    lines.push('');
+    lines.push('Four Pillars  Year ' + gz(p.year) + ' · Month ' + gz(p.month) + ' · Day ' + gz(p.day) + (p.hour ? ' · Hour ' + gz(p.hour) : ' · Hour unknown (6 characters)'));
+    lines.push('Five Elements  Wood ' + c.counts[0] + ' · Fire ' + c.counts[1] + ' · Earth ' + c.counts[2] + ' · Metal ' + c.counts[3] + ' · Water ' + c.counts[4]);
+    lines.push('Day Master  ' + c.profile.stem.title);
+    lines.push('Balance  ' + c.strength.label + ' (' + c.strength.pct + '%) · Useful element ' + elemLabel(c.useful));
+    lines.push('Ten Gods  ' + SIPSIN_ORDER.map(function (g) { return GROUP_EN[g] + ' ' + c.sipsin.counts[g]; }).join(' · '));
+    lines.push('');
+    lines.push('【Today\'s Fortune】 ' + c.today.dateStr + ' · ' + c.today.ganji + ' (' + c.today.ganjiRom + ') day · ' + godShort(c.today.stemGod));
+    lines.push('Overall ' + c.today.overall + ' pts (' + c.today.tier.label + ') · Wealth ' + c.today.wealth + ' · Love ' + c.today.love + ' · Career ' + c.today.career);
+    lines.push('Lucky color ' + c.today.lucky.colorName + ' / Number ' + c.today.lucky.num + ' / Direction ' + c.today.lucky.dir + ' / Hours ' + c.today.lucky.time);
+    lines.push('Today\'s word: ' + c.today.advice);
+    lines.push('');
+    lines.push('10-Year Luck Cycles (' + c.daeun.dirLabel + ' · starts at age ' + c.daeun.su + '): ' + c.daeun.items.map(function (it) { return it.ganji + ' (age ' + it.ageStart + '+)'; }).join(' → '));
+    var y26 = c.sewoon.years[0], y27 = c.sewoon.years[1];
+    lines.push('2026 ' + y26.ganji + ' ' + y26.overall + ' pts (' + y26.tier.label + ') · 2027 ' + y27.ganji + ' ' + y27.overall + ' pts (' + y27.tier.label + ')');
+    lines.push('2027 opportunities — Wealth: ' + c.advice.wealth.best + ' / Career: ' + c.advice.career.best + ' / Love: ' + c.advice.love.best);
+    lines.push('');
+    lines.push('Unsecheop · Classical Saju (Four Pillars) reading');
+    return lines.join('\n');
+  }
+
+  /* ---------- tarot ---------- */
+  function drawTarot() {
+    var idx = [];
+    for (var i = 0; i < 22; i++) idx.push(i);
+    for (var j = idx.length - 1; j > 0; j--) {
+      var r = Math.floor(Math.random() * (j + 1));
+      var tmp = idx[j]; idx[j] = idx[r]; idx[r] = tmp;
+    }
+    var out = [];
+    for (var k = 0; k < 3; k++) out.push({ pos: k, card: idx[k], reversed: Math.random() < 0.5 });
+    return out;
+  }
+  function tarotShareText(draw) {
+    var lines = ['【Unsecheop — Daily 3-Card Tarot】', getToday().dateStr, ''];
+    draw.forEach(function (d) {
+      var pos = TAROT_POS[d.pos], card = TAROT_DECK[d.card];
+      lines.push('[' + pos.name + '] ' + card.roman + ' ' + card.name + ' — ' + (d.reversed ? 'Reversed' : 'Upright'));
+      lines.push('  ' + (d.reversed ? card.rev : card.up));
+      lines.push('  ☞ ' + (d.reversed ? card.tipRev : card.tipUp));
+    });
+    var a = draw[2], c = TAROT_DECK[a.card];
+    lines.push('');
+    lines.push('One line: ' + (a.reversed ? c.tipRev : c.tipUp));
+    lines.push('Unsecheop · Daily Tarot');
+    return lines.join('\n');
+  }
+
+  /* ============================================================
+     HTML renderers
+     ============================================================ */
+  function stars(score) {
+    var n = Math.max(1, Math.min(5, Math.round(score / 20)));
+    var s = '';
+    for (var i = 0; i < 5; i++) s += i < n ? '★' : '☆';
+    return s;
+  }
+  function renderPillar(it) {
+    if (it.empty) {
+      return '<div class="pillar is-empty" role="cell">' +
+        '<div class="pillar-label">Hour</div>' +
+        '<div class="empty-char" aria-hidden="true">時</div>' +
+        '<div class="empty-note">Birth hour<br>unknown</div>' +
+        '</div>';
+    }
+    var se = GAN_ELEM[it.stem], be = ZHI_ELEM[it.branch];
+    var hiddenStr = ZHI_HIDDEN[it.branch].map(function (x) { return GAN[x]; }).join(' ');
+    return '<div class="pillar' + (it.key === 'day' ? ' is-day' : '') + '" role="cell">' +
+      '<div class="pillar-label">' + it.label + (it.key === 'day' ? '<em>You</em>' : '') + '</div>' +
+      '<div class="pillar-top"><span class="sg">' + it.stemGod + '</span>' +
+      '<div class="char el' + se + '">' + GAN[it.stem] + '<small>' + GAN_ROM[it.stem] + ' ' + ELEM_KO[se] + '</small></div></div>' +
+      '<div class="pillar-bot"><span class="sg">' + godShort(it.branchGod) + '</span>' +
+      '<div class="char el' + be + '">' + ZHI[it.branch] + '<small>' + ZHI_ROM[it.branch] + ' ' + ELEM_KO[be] + '</small></div></div>' +
+      '<div class="hid"><b>Hidden</b> ' + hiddenStr + '</div>' +
+      '<div class="ws">' + (WONSUNG_EN[it.wonsung] || it.wonsung) + '</div>' +
+      '</div>';
+  }
+  function renderElemBars(counts, totalChars) {
+    var max = Math.max.apply(null, counts); if (max < 1) max = 1;
+    var html = '<div class="bars" role="img" aria-label="Five Elements distribution: ' + ELEM_KO.map(function (k, i) { return k + ' ' + counts[i]; }).join(', ') + '">';
+    for (var i = 0; i < 5; i++) {
+      var pctW = Math.round(counts[i] / max * 100);
+      var share = Math.round(counts[i] / totalChars * 100);
+      html += '<div class="bar-row">' +
+        '<span class="bar-name el' + i + '"><span class="h">' + ELEM_HANJA[i] + '</span><span class="k">' + ELEM_KO[i] + '</span></span>' +
+        '<div class="bar-track"><div class="bar-fill" style="width:' + pctW + '%;--c:var(--el-' + ['mok', 'hwa', 'to', 'geum', 'su'][i] + ')"></div></div>' +
+        '<span class="bar-val"><b>' + counts[i] + '</b> ' + share + '%</span>' +
+        '</div>';
+    }
+    html += '</div>';
+    return html;
+  }
+  function renderSipsinBars(sc) {
+    var order = SIPSIN_ORDER;
+    var max = 1;
+    order.forEach(function (g) { if (sc[g] > max) max = sc[g]; });
+    var colorVar = { '비겁': 'var(--ink-2)', '식상': 'var(--el-mok)', '재성': 'var(--el-to)', '관성': 'var(--el-hwa)', '인성': 'var(--el-su)' };
+    var html = '<div class="bars" role="img" aria-label="Ten Gods composition: ' + order.map(function (g) { return GROUP_EN[g] + ' ' + sc[g]; }).join(', ') + '">';
+    order.forEach(function (g) {
+      var pctW = Math.round(sc[g] / max * 100);
+      html += '<div class="bar-row">' +
+        '<span class="bar-name"><span class="h" style="font-size:13.5px">' + GROUP_EN[g] + '</span><span class="k">' + SIPSIN_INFO[g].keyword.split(' · ')[0] + '</span></span>' +
+        '<div class="bar-track"><div class="bar-fill" style="width:' + pctW + '%;--c:' + colorVar[g] + '"></div></div>' +
+        '<span class="bar-val"><b>' + sc[g] + '</b></span>' +
+        '</div>';
+    });
+    html += '</div>';
+    return html;
+  }
+  function renderDaeun(calc) {
+    var d = calc.daeun;
+    var items = d.items.map(function (it) {
+      return '<div class="daeun-item' + (it.isNow ? ' is-now' : '') + (it.isPast ? ' is-past' : '') + '">' +
+        (it.isNow ? '<em class="now-tag">Now</em>' : '') +
+        '<span class="d-age">' + it.ageStart + '–' + it.ageEnd + '</span>' +
+        '<strong class="d-gz">' + it.ganji + '</strong>' +
+        '<span class="d-sg">' + godShort(it.stemGod) + ' · ' + (WONSUNG_EN[it.wonsung] || it.wonsung) + '</span>' +
+        '<span class="d-year">' + it.yearStart + '–' + it.yearEnd + '</span>' +
+        '</div>';
+    }).join('');
+    var nowHtml = '';
+    if (d.beforeFirst) {
+      nowHtml = '<p class="daeun-title">You are still <b>before your first luck cycle</b></p>' +
+        '<p class="body">Your first cycle begins around ' + d.firstYear + ' (age ' + d.su + '). Until then, the energy of your natal chart is your foundation.</p>';
+    } else if (d.currentK === 0) {
+      var last = d.items[d.items.length - 1];
+      nowHtml = '<p class="daeun-title">Beyond the chart — you have passed the <b>' + last.ganji + ' cycle</b> (ages ' + last.ageStart + '–' + last.ageEnd + ')</p>' +
+        '<p class="body">The chart shows the first eight cycles (about 80 years). Read the present as a continuation of the tone of the last listed cycle.</p>';
+    } else {
+      var cur = d.items[d.currentK - 1] || d.items[0];
+      var info = TEN_GODS[cur.stemGod];
+      nowHtml = '<p class="daeun-title">You are in the <b>' + cur.ganji + ' luck cycle</b> (ages ' + cur.ageStart + '–' + cur.ageEnd + ' · ' + cur.yearStart + '–' + cur.yearEnd + ')</p>' +
+        '<p class="body">' + info.daeun + '</p>' +
+        '<p class="body small muted">Heavenly Stem ' + GAN[cur.stem] + ' (' + godShort(cur.stemGod) + ') · Earthly Branch ' + ZHI[cur.branch] + ' (' + godShort(cur.branchGod) + ') · Twelve Stages ' + wonsungLabel(cur.wonsung) + ' — a 10-year stretch of ' + info.meaning + '.</p>';
+    }
+    return '<article class="paper-card" id="card-daeun">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">運</span><h2>10-Year Luck Cycles</h2><span class="sec-rule"></span>' +
+      '<span class="sub-tag">' + d.dirLabel + ' · starts at age ' + d.su + (d.hourKnown ? '' : ' (hour unknown · noon basis)') + '</span></div>' +
+      '<div class="daeun-row" role="list" aria-label="10-year luck cycles">' + items + '</div>' +
+      '<div class="daeun-now">' + nowHtml + '</div>' +
+      '<p class="chart-note">Luck cycles start from the Month pillar and move ' + (d.forward ? 'forward (next stem-branch)' : 'in reverse (previous stem-branch)') + ', 10 years each. The starting age is the days between birth and the term entry ÷ 3 (3 days = 1 year).</p>' +
+      '</article>';
+  }
+  function renderSewoon(calc) {
+    var yHtml = calc.sewoon.years.map(function (yr) {
+      return '<div class="year-card' + (yr.year === 2027 ? ' is-next' : '') + '">' +
+        '<div class="year-top"><span class="year-num">' + yr.year + '</span><span class="year-gz">' + yr.ganji + '</span>' +
+        '<span class="year-name">' + yr.ko + ' · ' + godShort(yr.stemGod) + '</span>' +
+        '<span class="year-score">' + yr.overall + '<small>pts</small></span></div>' +
+        '<div class="year-tags"><span class="chip">' + godLabel(yr.stemGod) + '</span><span class="chip">' + wonsungLabel(yr.wonsung) + '</span><span class="chip">' + yr.tier.label + '</span></div>' +
+        '<p class="body">' + yr.info.year + '</p>' +
+        '<p class="body small muted">' + yr.relNote + yr.elemNote + '</p>' +
+        '<div class="year-cats"><span>Wealth <b>' + yr.wealth + '</b></span><span>Career <b>' + yr.career + '</b></span><span>Love <b>' + yr.love + '</b></span></div>' +
+        '</div>';
+    }).join('');
+    var barsHtml = calc.sewoon.months2027.map(function (m) {
+      var h = Math.max(8, Math.round((m.overall - 28) / (100 - 28) * 100));
+      var cls = m.overall >= 72 ? ' is-high' : (m.overall < 52 ? ' is-low' : '');
+      return '<div class="mcol' + cls + '" title="' + m.full + ' · ' + m.ganji + ' month · ' + m.overall + ' pts">' +
+        '<span class="mval">' + m.overall + '</span>' +
+        '<span class="mbar" style="height:' + h + '%"></span>' +
+        '<span class="mlabel">' + m.label + '</span>' +
+        '</div>';
+    }).join('');
+    var best = calc.sewoon.bestOverall.map(function (m) { return m.full; }).join(' · ');
+    var worst = calc.sewoon.worstOverall.map(function (m) { return m.full; }).join(' · ');
+    return '<article class="paper-card" id="card-sewoon">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">歲</span><h2>2026 · 2027 Annual Outlook</h2><span class="sec-rule"></span><span class="sub-tag">Yearly flow</span></div>' +
+      '<div class="year-grid">' + yHtml + '</div>' +
+      '<h3 class="sub-title">2027 Monthly Flow — Ding-Wei year, from Start of Spring</h3>' +
+      '<div class="month-chart" role="img" aria-label="Monthly fortune scores for 2027">' + barsHtml + '</div>' +
+      '<p class="month-note">Strongest months: <b>' + best + '</b> · Caution months: <b>' + worst + '</b></p>' +
+      '</article>';
+  }
+  function renderAdvice(calc) {
+    var items = [
+      { key: 'wealth', title: 'Wealth' },
+      { key: 'career', title: 'Career' },
+      { key: 'love', title: 'Love' }
+    ].map(function (it) {
+      var a = calc.advice[it.key];
+      return '<div class="advice-item">' +
+        '<h3><span class="dot"></span>' + it.title + '</h3>' +
+        '<p>' + a.now + '</p>' +
+        '<div class="kv"><span>Opportunity <b>' + a.best + '</b></span><span>Caution <b>' + a.worst + '</b></span></div>' +
+        '<p style="margin-top:7px">' + a.tip + '</p>' +
+        '</div>';
+    }).join('');
+    return '<article class="paper-card" id="card-advice">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">時</span><h2>Wealth · Career · Love Timing</h2><span class="sec-rule"></span></div>' +
+      '<p class="body" style="margin-bottom:10px">Timing guidance that layers the 2027 Ding-Wei year and its monthly energy over your chart. See how the year\'s energy sits on top of your current luck cycle.</p>' +
+      '<div class="advice-grid">' + items + '</div>' +
+      '</article>';
+  }
+  function renderPremium(calc) {
+    var seasonMap = { 2: 'spring', 3: 'spring', 4: 'spring', 5: 'summer', 6: 'summer', 7: 'summer', 8: 'autumn', 9: 'autumn', 10: 'autumn', 11: 'winter', 0: 'winter', 1: 'winter' };
+    var season = seasonMap[calc.pillars.month.branch] || '';
+    var curD = calc.daeun.items[calc.daeun.currentK ? calc.daeun.currentK - 1 : calc.daeun.items.length - 1];
+    var uEl = ELEM_INFO[calc.useful];
+    return '<article class="paper-card premium-card" id="card-premium">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">秘</span><h2>Premium In-Depth Report</h2><span class="sec-rule"></span>' +
+      '<span class="lock-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Locked</span></div>' +
+      '<p class="premium-title">The rest of the story in your eight characters</p>' +
+      '<p class="body">If the free reading is the first page of knowing yourself, the in-depth report layers the hidden stems, Twelve Stages and Day Master strength of your natal chart with your 10-year luck cycles and the best dates of 2027 month by month — a detailed reading of roughly 120 pages.</p>' +
+      '<div class="locked-wrap">' +
+      '<div class="blurred" aria-hidden="true">' +
+      '<p>The root of your ' + GAN[calc.dayStem] + ' ' + ELEM_KO[GAN_ELEM[calc.dayStem]] + ' Day Master reaches into the Month Branch ' + ZHI[calc.pillars.month.branch] + ', and among the hidden stems ' + ZHI_HIDDEN[calc.pillars.month.branch].map(function (x) { return GAN[x]; }).join('·') + ' the main stem is the one that supports your Day Master. Born with the energy of a ' + season + ' season, the key is finding balance through the ' + uEl.ko + ' (' + uEl.hanja + ') element…</p>' +
+      '<p>In your current luck cycle the Heavenly Stem is ' + godShort(curD.stemGod) + ' and the Earthly Branch arrives as ' + godShort(curD.branchGod) + ', a stretch in which the board of career and money moves together…</p>' +
+      '</div>' +
+      '<div class="locked-veil">Preview of the locked in-depth report</div>' +
+      '</div>' +
+      '<ul class="locked-chapters">' +
+      '<li><span>Part 1</span> Close reading of the natal chart — hidden stems · Twelve Stages · strength <em>20p</em></li>' +
+      '<li><span>Part 2</span> Useful element and favourable elements, with luck-boosting advice by area <em>16p</em></li>' +
+      '<li><span>Part 3</span> Full analysis of your 10-year luck cycles — turning points and seasons of life <em>18p</em></li>' +
+      '<li><span>Part 4</span> 2027 Ding-Wei monthly calendar of good days and caution days <em>30p</em></li>' +
+      '<li><span>Part 5</span> Practical timing guide for wealth, career and love <em>20p</em></li>' +
+      '<li><span>Part 6</span> Spouse palace, compatibility and answers to your questions <em>16p</em></li>' +
+      '</ul>' +
+      '<div class="price-row"><span class="price">$9.99<small>and up</small></span><span class="price-note">Example launch pricing · In-depth report $9.99 / 2027 Outlook $9.99 / Lifetime bundle $24.99</span></div>' +
+      '<button class="btn-primary" type="button" id="btn-premium">See what is inside the locked report</button>' +
+      '<div class="premium-detail" id="premium-detail" hidden>' +
+      '<p>This is the checkout and contact slot. Connect a payment link (Stripe, PayPal, Gumroad, Lemon Squeezy, etc.) to the <b>#paid-link</b> button below to start selling right away.</p>' +
+      '<p class="ph-note">Admin note: in index.html change the href of the data-placeholder="paid" element to the checkout link and replace this copy with the real details.</p>' +
+      '<a class="btn-ghost" id="paid-link" href="#" data-placeholder="paid">Checkout link coming soon — placeholder</a>' +
+      '</div>' +
+      '</article>';
+  }
+  function renderShareCard() {
+    return '<article class="paper-card" id="card-share">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">傳</span><h2>Share Your Reading</h2><span class="sec-rule"></span></div>' +
+      '<p class="body">Copy your chart and today\'s fortune as text, or save a result card image to keep or share.</p>' +
+      '<div class="share-row">' +
+      '<button class="btn-ghost" type="button" id="btn-copy-saju">Copy result text</button>' +
+      '<button class="btn-ghost" type="button" id="btn-save-card">Save card image (PNG)</button>' +
+      '</div>' +
+      '<div class="manual-copy" id="manual-copy" hidden></div>' +
+      '</article>';
+  }
+  function renderSaju(calc) {
+    var c = calc;
+    var p = c.pillars;
+    var hourFieldNote = c.hourKnown
+      ? ('Hour pillar uses the ' + (c.jasi === 'ya' ? 'Late Zi convention (23:00–24:00 stays on the same day)' : 'Standard Zi convention (the day changes at 23:00)') + '.')
+      : 'You did not enter a birth hour, so the Hour pillar is left blank and the reading uses the six characters.';
+    var corrSign = c.corrMin >= 0 ? '+' : '−';
+    var corrNote = (c.hourKnown && c.regionCode !== 'none')
+      ? (' · ' + c.region.name + ' true solar time ' + corrSign + Math.abs(c.corrMin).toFixed(0) + ' min correction')
+      : (c.regionCode === 'none' ? ' · no solar-time correction' : '');
+    var lunarStr = c.lunar ? (c.lunar.y + '-' + (c.lunar.isLeap ? 'L' : '') + pad2(c.lunar.m) + '-' + pad2(c.lunar.d)) : '';
+    var chartMeta = '<div class="chip-row chart-meta">' +
+      '<span class="chip">' + c.animal + '</span>' +
+      '<span class="chip">Solar ' + c.solar.y + '-' + pad2(c.solar.m) + '-' + pad2(c.solar.d) + (c.hourKnown ? ' ' + pad2(c.hour) + ':00' : '') + '</span>' +
+      '<span class="chip">Lunar ' + lunarStr + '</span>' +
+      '<span class="chip">' + c.tzLabel + '</span>' +
+      (c.hourKnown ? '<span class="chip">' + (c.jasi === 'ya' ? 'Late Zi hour' : 'Standard Zi hour') + '</span>' : '<span class="chip warn">Hour unknown · 6 characters</span>') +
+      (c.hourKnown && c.regionCode !== 'none' ? '<span class="chip">' + c.region.name + ' ' + corrSign + Math.abs(Math.round(c.corrMin)) + ' min</span>' : '') +
+      '</div>';
+
+    var chartCard = '<article class="paper-card" id="card-chart">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">命</span><h2>Your Four Pillars Chart</h2><span class="sec-rule"></span><span class="sub-tag">' + c.dayGanji + ' (' + GAN_ROM[c.dayStem] + '-' + ZHI_ROM[c.dayBranch] + ') day</span></div>' +
+      '<div class="chart" role="table" aria-label="Four Pillars chart — Year, Month, Day, ' + (c.hourKnown ? 'Hour' : 'Hour unknown') + '">' +
+      c.chartList.map(renderPillar).join('') +
+      '</div>' + chartMeta +
+      '<p class="chart-note">' + esc(c.solarTermNote) + '. ' + esc(hourFieldNote) + corrNote + ' · Month pillars follow the 24 solar terms; day pillars follow the 60-day cycle anchored to 2000-01-01 = 戊午 (Wu-Wu). Day and hour use your selected time zone (' + esc(c.tzLabel) + ').</p>' +
+      '</article>';
+
+    var strongEl = ELEM_INFO[c.strongest], weakEl = ELEM_INFO[c.weakest], usefulEl = ELEM_INFO[c.useful];
+    var weakNames = c.weakEls.map(function (i) { return ELEM_INFO[i].ko + ' (' + ELEM_INFO[i].hanja + ')'; }).join(' · ');
+    var elemCard = '<article class="paper-card" id="card-elem">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">衡</span><h2>Balance of the Five Elements</h2></div>' +
+      renderElemBars(c.counts, c.totalChars) +
+      '<p class="lead-line">Your strongest element is <b class="el' + c.strongest + '">' + strongEl.ko + ' (' + strongEl.hanja + ')</b> with ' + c.counts[c.strongest] + (c.weakEls.length > 1 ? ', and the lightest are <b>' + weakNames + '</b> with ' + c.weakestCount + ' each. ' : ', and the lightest is <b>' + weakNames + '</b> with ' + c.weakestCount + '. ') + 'The element that most needs support is <b class="el' + c.useful + '">' + usefulEl.ko + ' (' + usefulEl.hanja + ')</b> — ' + usefulEl.image + '.</p>' +
+      '</article>';
+
+    var sipInfo = SIPSIN_INFO[c.sipsin.strong], weakSip = SIPSIN_INFO[c.sipsin.weak];
+    var sipCard = '<article class="paper-card" id="card-sipsin">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">神</span><h2>Structure of the Ten Gods</h2></div>' +
+      renderSipsinBars(c.sipsin.counts) +
+      '<p class="lead-line"><b>' + groupLabel(c.sipsin.strong) + '</b> is the most common. ' + sipInfo.desc + '</p>' +
+      '<p class="lead-line"><b>' + groupLabel(c.sipsin.weak) + '</b> appears ' + c.sipsin.counts[c.sipsin.weak] + ' time' + (c.sipsin.counts[c.sipsin.weak] === 1 ? '' : 's') + ', the least. ' + weakSip.weak + '</p>' +
+      '</article>';
+
+    var stem = c.profile.stem;
+    var selfCard = '<article class="paper-card" id="card-self">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">我</span><h2>Who You Are — Day Master &amp; Day Pillar</h2><span class="sec-rule"></span><span class="sub-tag">' + GAN[c.dayStem] + ZHI[c.dayBranch] + ' · ' + c.dayGanji + ' Day Pillar</span></div>' +
+      '<p class="illu-title">' + stem.title + '</p>' +
+      '<p class="body">' + stem.desc + '</p>' +
+      '<div class="chip-row">' + stem.keys.map(function (k) { return '<span class="chip"><b>' + k + '</b></span>'; }).join('') + '</div>' +
+      '<div class="divider"></div>' +
+      '<p class="illu-title sm">' + c.profile.jujuTitle + '</p>' +
+      '<p class="body">' + c.profile.jujuDesc + '</p>' +
+      '<div class="gauge-wrap">' +
+      '<div class="gauge-labels"><span>Weak</span><span>Balanced</span><span>Strong</span></div>' +
+      '<div class="gauge" role="img" aria-label="Support for your Day Master ' + c.strength.pct + '%, ' + c.strength.label + '"><span class="gauge-mark" style="left:' + clamp(c.strength.pct, 2, 98) + '%"></span></div>' +
+      '<p class="gauge-caption">Support for your Day Master <b>' + c.strength.pct + '%</b> · <b>' + c.strength.label + '</b> — ' + c.strength.note + '</p>' +
+      '</div>' +
+      '<div class="lucky-grid" style="margin-top:12px">' +
+      '<div class="lucky-item"><span>Useful element (support)</span><b class="el' + c.useful + '">' + usefulEl.ko + ' (' + usefulEl.hanja + ')<small>' + usefulEl.image + '</small></b></div>' +
+      '<div class="lucky-item"><span>Supporting color · direction</span><b>' + usefulEl.colorName + '<small>' + usefulEl.dir + '</small></b></div>' +
+      '<div class="lucky-item"><span>Luck habit</span><b style="font-family:var(--font-sans);font-size:13.5px;font-weight:600;line-height:1.5">' + usefulEl.habit + '</b></div>' +
+      '<div class="lucky-item"><span>Excess element</span><b class="el' + c.over + '">' + ELEM_INFO[c.over].ko + ' (' + ELEM_INFO[c.over].hanja + ')<small>' + c.counts[c.over] + ' · to reduce</small></b></div>' +
+      '</div>' +
+      '</article>';
+
+    var t = c.today;
+    var todayCard = '<article class="paper-card today-card" id="card-today">' +
+      '<div class="sec-head"><span class="sec-mark" aria-hidden="true">今</span><h2>Today\'s Fortune</h2><span class="sec-rule"></span><span class="date-pill">' + t.dateStr + '</span></div>' +
+      '<p class="today-ganji">Today is a <b>' + t.ganji + ' (' + t.ganjiRom + ') day</b> — it brings <b>' + godLabel(t.stemGod) + '</b> to you, and the Twelve Stages position is <b>' + wonsungLabel(t.wonsung) + '</b>.</p>' +
+      '<div class="score-hero">' +
+      '<div class="score-num" aria-label="Today\'s overall score ' + t.overall + '"><span>' + t.overall + '</span><small>pts</small></div>' +
+      '<div class="score-side"><span class="tier ' + t.tier.cls + '">' + t.tier.label + ' ' + stars(t.overall) + '</span>' +
+      '<p>' + t.info.day + '</p></div>' +
+      '</div>' +
+      '<div class="cats">' +
+      '<div class="cat-row"><span>Wealth</span><div class="mini-track"><div class="mini-fill" style="width:' + t.wealth + '%"></div></div><b>' + t.wealth + '</b></div>' +
+      '<div class="cat-row"><span>Love</span><div class="mini-track"><div class="mini-fill" style="width:' + t.love + '%"></div></div><b>' + t.love + '</b></div>' +
+      '<div class="cat-row"><span>Career</span><div class="mini-track"><div class="mini-fill" style="width:' + t.career + '%"></div></div><b>' + t.career + '</b></div>' +
+      '</div>' +
+      '<ul class="cat-notes">' +
+      '<li><b>Wealth</b> ' + t.info.wealth + '</li>' +
+      '<li><b>Love</b> ' + t.info.love + '</li>' +
+      '<li><b>Work</b> ' + t.info.work + '</li>' +
+      (t.elemNote ? '<li><b>Energy</b> ' + t.elemNote + '</li>' : '') +
+      '</ul>' +
+      '<div class="advice-box"><h3>Today\'s word</h3><p>' + t.advice + '</p></div>' +
+      '<div class="lucky-grid">' +
+      '<div class="lucky-item"><span>Lucky color</span><b><i class="swatch" style="background:' + t.lucky.hex + '"></i>' + t.lucky.colorName + '</b></div>' +
+      '<div class="lucky-item"><span>Lucky number</span><b>' + t.lucky.num + '</b></div>' +
+      '<div class="lucky-item"><span>Lucky direction</span><b>' + t.lucky.dir + '</b></div>' +
+      '<div class="lucky-item"><span>Lucky hours</span><b>' + t.lucky.time + '</b></div>' +
+      '</div>' +
+      '<p class="chart-note">Today\'s score combines the ten gods of today\'s day pillar with its harmony or clash against your Day Branch and your balancing element — a reference index for the day.</p>' +
+      '</article>';
+
+    return [
+      chartCard,
+      '<div class="two-col">' + elemCard + sipCard + '</div>',
+      selfCard,
+      todayCard,
+      renderDaeun(c),
+      renderSewoon(c),
+      renderAdvice(c),
+      renderShareCard(),
+      renderPremium(c)
+    ].join('');
+  }
+
+  /* ---------- tarot renderers ---------- */
+  function renderTarotBoard(draw) {
+    return draw.map(function (d) {
+      var pos = TAROT_POS[d.pos], card = TAROT_DECK[d.card];
+      return '<div class="tarot-slot">' +
+        '<div class="pos-head"><span class="pos-ko">' + pos.name + '</span><span class="pos-hanja">' + pos.hanja + '</span></div>' +
+        '<button class="flip-card' + (d.reversed ? ' is-rev' : '') + '" type="button" data-pos="' + d.pos + '" aria-label="' + pos.name + ' position card — tap to flip">' +
+        '<span class="flip-inner">' +
+        '<span class="face back"><span class="back-mark"><span>運</span></span></span>' +
+        '<span class="face front">' +
+        '<span class="t-num">' + card.roman + '</span>' +
+        '<span class="t-art"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#g' + card.n + '"></use></svg></span>' +
+        '<span class="t-name">' + card.name + '</span>' +
+        '<span class="t-en">Major Arcana</span>' +
+        '<span class="t-orient">Reversed</span>' +
+        '</span>' +
+        '</span>' +
+        '</button>' +
+        '<p class="pos-sub">' + pos.sub + '</p>' +
+        '</div>';
+    }).join('');
+  }
+  function renderTarotReading(draw) {
+    var items = draw.map(function (d) {
+      var pos = TAROT_POS[d.pos], card = TAROT_DECK[d.card];
+      var rev = d.reversed;
+      var kw = rev ? card.kwRev : card.kwUp;
+      return '<div class="reading-item">' +
+        '<div class="r-pos">' + pos.name + '<small>' + pos.hanja + '</small></div>' +
+        '<div class="r-body">' +
+        '<h3>' + card.roman + ' ' + card.name + '<em>' + (rev ? 'Reversed' : 'Upright') + '</em></h3>' +
+        '<div class="r-kw">' + kw.map(function (k) { return '<span>' + k + '</span>'; }).join('') + '</div>' +
+        '<p>' + (rev ? card.rev : card.up) + '</p>' +
+        '<p class="r-tip">' + (rev ? card.tipRev : card.tipUp) + '</p>' +
+        '</div>' +
+        '</div>';
+    }).join('');
+    var a = draw[2], ac = TAROT_DECK[a.card];
+    var summary = '<b>' + TAROT_DECK[draw[0].card].name + '</b> in the Past position and <b>' + TAROT_DECK[draw[1].card].name + '</b> in the Present position light up where you stand. <b>' + ac.name + (a.reversed ? ' (Reversed)' : ' (Upright)') + '</b> in the Advice position says, as today\'s attitude: ' + (a.reversed ? ac.tipRev : ac.tipUp);
+    return items +
+      '<div class="tarot-summary"><h3>Today\'s Tarot in One Line</h3><p>' + summary + '</p></div>' +
+      '<div class="share-row" style="margin-top:12px">' +
+      '<button class="btn-ghost" type="button" id="btn-copy-tarot">Copy tarot reading</button>' +
+      '<button class="btn-ghost" type="button" id="tarot-reset2">Draw again</button>' +
+      '</div>' +
+      '<div class="manual-copy" id="manual-copy-tarot" hidden></div>';
+  }
+
+  /* ---------- public API ---------- */
+  var SJ = {
+    GAN: GAN, GAN_ROM: GAN_ROM, GAN_ELEM: GAN_ELEM, GAN_YIN: GAN_YIN,
+    ZHI: ZHI, ZHI_ROM: ZHI_ROM, ZHI_ELEM: ZHI_ELEM, ZHI_HIDDEN: ZHI_HIDDEN, ZHI_ANIMAL: ZHI_ANIMAL,
+    ELEM_KO: ELEM_KO, ELEM_HANJA: ELEM_HANJA, ELEM_INFO: ELEM_INFO,
+    REGIONS: REGIONS, REGION_ORDER: REGION_ORDER, MONTH_EN: MONTH_EN, MONTH_SHORT: MONTH_SHORT,
+    GOD_EN: GOD_EN, GROUP_EN: GROUP_EN, GOD_HANJA: GOD_HANJA, WONSUNG_EN: WONSUNG_EN, REL_EN: REL_EN,
+    godLabel: godLabel, godShort: godShort, groupLabel: groupLabel, wonsungLabel: wonsungLabel,
+    STEM_PROFILE: STEM_PROFILE, TEN_GODS: TEN_GODS, SIPSIN_INFO: SIPSIN_INFO, SIPSIN_ORDER: SIPSIN_ORDER,
+    TAROT_DECK: TAROT_DECK, TAROT_POS: TAROT_POS,
+    gregorianToJDN: gregorianToJDN, dayIndexFromJDN: dayIndexFromJDN,
+    getTerms: getTerms, getTermsAround: getTermsAround, findTermMs: findTermMs,
+    sunApparentLongitude: sunApparentLongitude, termDiff: termDiff,
+    lunarLeapMonth: lunarLeapMonth, lunarLeapDays: lunarLeapDays, lunarMonthDays: lunarMonthDays, lunarYearDays: lunarYearDays,
+    lunarToSolar: lunarToSolar, solarToLunar: solarToLunar, solarMonthDays: solarMonthDays,
+    tenGod: tenGod, wonsungOf: wonsungOf, relBetween: relBetween, relationScan: relationScan,
+    computePillarsCore: computePillarsCore, computeSaju: computeSaju, evalFlow: evalFlow, tierOf: tierOf,
+    dateGanji: dateGanji, getToday: getToday, getKstToday: getKstToday, kstString: kstString, tzString: tzString, fmtTz: fmtTz,
+    drawTarot: drawTarot, tarotShareText: tarotShareText,
+    renderSaju: renderSaju, renderTarotBoard: renderTarotBoard, renderTarotReading: renderTarotReading
+  };
+  global.SJ = SJ;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script>
+<script>
+/* ============================================================
+   Unsecheop (EN) · UI — form · tabs · tarot flip · copy/save · canvas card
+   ============================================================ */
+(function () {
+  'use strict';
+  var S = window.SJ;
+  if (!S) return;
+
+  function $(id) { return document.getElementById(id); }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+  function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
+
+  var STORE_KEY = 'unsecheop_en_v1_profile';
+  var EL_COLORS = ['#2c7652', '#bf3627', '#a6731c', '#79736a', '#1f3245'];
+
+  var state = { calc: null, tarot: null, flipped: [false, false, false] };
+  var toastTimer = null;
+
+  function toast(msg) {
+    var t = $('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2600);
+  }
+
+  /* ---------- localStorage (silently skipped if blocked) ---------- */
+  function storeGet() {
+    try { return window.localStorage.getItem(STORE_KEY); } catch (e) { return null; }
+  }
+  function storeSet(obj) {
+    try { window.localStorage.setItem(STORE_KEY, JSON.stringify(obj)); } catch (e) { /* skip if blocked */ }
+  }
+
+  /* ---------- today's date stamp ---------- */
+  function setTodayStamp() {
+    var t = S.getToday();
+    var inf = S.dateGanji(t.y, t.m, t.d);
+    var el = $('today-stamp');
+    if (el) el.innerHTML = '<b>' + t.dateStr + '</b><span>' + inf.yearGanji + ' year · ' + inf.monthGanji + ' month · ' + inf.dayGanji + ' day</span>';
+  }
+
+  /* ---------- select population ---------- */
+  function currentCal() {
+    var r = document.querySelector('input[name="cal"]:checked');
+    return r ? r.value : 'solar';
+  }
+  function populateYears() {
+    var cur = S.getToday().y;
+    var html = '<option value="">Birth year</option>';
+    for (var y = cur; y >= 1900; y--) html += '<option value="' + y + '">' + y + '</option>';
+    $('birth-year').innerHTML = html;
+  }
+  function rebuildMonths(preferVal) {
+    var cal = currentCal();
+    var y = parseInt($('birth-year').value, 10);
+    var sel = $('birth-month');
+    var prev = preferVal != null ? String(preferVal) : sel.value;
+    var html = '';
+    for (var m = 1; m <= 12; m++) {
+      html += '<option value="' + m + '">' + S.MONTH_EN[m - 1] + '</option>';
+      if (cal === 'lunar' && y && S.lunarLeapMonth(y) === m) {
+        html += '<option value="' + m + 'L">Leap ' + S.MONTH_EN[m - 1] + '</option>';
+      }
+    }
+    sel.innerHTML = html;
+    var found = false;
+    for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].value === prev) { found = true; break; } }
+    if (found) sel.value = prev; else sel.value = '1';
+    rebuildDays();
+  }
+  function rebuildDays(preferVal) {
+    var cal = currentCal();
+    var y = parseInt($('birth-year').value, 10);
+    var mv = $('birth-month').value;
+    var isLeap = /L$/.test(mv);
+    var m = parseInt(mv, 10) || 1;
+    var sel = $('birth-day');
+    var prev = preferVal != null ? parseInt(preferVal, 10) : parseInt(sel.value, 10);
+    var days = 31;
+    if (cal === 'lunar') {
+      if (y) days = isLeap ? (S.lunarLeapDays(y) || 29) : S.lunarMonthDays(y, m);
+      else days = isLeap ? 29 : 30;
+    } else {
+      if (y) days = S.solarMonthDays(y, m); else days = new Date(2000, m, 0).getDate();
+    }
+    var html = '';
+    for (var d = 1; d <= days; d++) html += '<option value="' + d + '">' + d + '</option>';
+    sel.innerHTML = html;
+    if (prev && prev <= days) sel.value = String(prev); else sel.value = '1';
+  }
+  function populateHour() {
+    var html = '<option value="">Hour unknown — read as 6 characters</option>';
+    for (var h = 0; h < 24; h++) {
+      var br = Math.floor(((h + 1) % 24) / 2);
+      var startH = br === 0 ? 23 : 2 * br - 1;
+      var endH = (startH + 2) % 24;
+      html += '<option value="' + h + '">' + pad2(h) + ':00 · ' + S.ZHI_ROM[br] + ' (' + S.ZHI_ANIMAL[br] + ') hour · ' + pad2(startH) + ':00–' + pad2(endH) + ':59</option>';
+    }
+    $('birth-hour').innerHTML = html;
+  }
+  function tzHint(tzMin) {
+    var hints = {
+      '-720': 'Baker Island', '-660': 'Samoa', '-600': 'Hawaii (HST)', '-570': 'Marquesas', '-540': 'Alaska (AKST)',
+      '-480': 'US Pacific (PST) · Vancouver', '-420': 'US Mountain (MST) · Denver', '-360': 'US Central (CST) · Chicago, Mexico City',
+      '-300': 'US Eastern (EST) · New York, Toronto, Lima', '-240': 'Atlantic (AST) · Santiago', '-210': 'Newfoundland',
+      '-180': 'São Paulo, Buenos Aires', '-120': 'South Georgia', '-60': 'Azores',
+      '0': 'UK, Portugal (GMT) · London', '60': 'Central Europe (CET) · Paris, Berlin, Lagos', '120': 'Eastern Europe (EET) · Cairo, Johannesburg',
+      '180': 'Moscow, Istanbul, Nairobi', '210': 'Tehran', '240': 'Dubai, Baku', '270': 'Kabul', '300': 'Karachi, Tashkent',
+      '330': 'India (IST) · Delhi, Mumbai', '345': 'Nepal', '360': 'Dhaka, Almaty', '390': 'Yangon', '420': 'Bangkok, Jakarta, Hanoi',
+      '480': 'China, Singapore, Hong Kong, Perth', '525': 'Eucla', '540': 'Korea, Japan (KST/JST) · Seoul, Tokyo',
+      '570': 'Adelaide, Darwin', '600': 'Sydney, Melbourne, Brisbane', '630': 'Lord Howe Island', '660': 'Solomon Islands',
+      '720': 'New Zealand · Auckland', '765': 'Chatham Islands', '780': 'Tonga, Samoa', '840': 'Line Islands'
+    };
+    var h = hints[String(tzMin)];
+    return S.fmtTz(tzMin) + (h ? ' — ' + h : '');
+  }
+  function populateTz() {
+    var html = '';
+    for (var t = -720; t <= 840; t += 30) {
+      html += '<option value="' + t + '">' + tzHint(t) + '</option>';
+    }
+    var sel = $('tz');
+    sel.innerHTML = html;
+    // default: the device's current UTC offset (rounded to 30 minutes)
+    var off = -new Date().getTimezoneOffset();
+    off = Math.round(off / 30) * 30;
+    off = clamp(off, -720, 840);
+    var found = false;
+    for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].value === String(off)) { found = true; break; } }
+    sel.value = found ? String(off) : '540';
+  }
+  function populateRegion() {
+    var order = S.REGION_ORDER;
+    var html = '';
+    for (var i = 0; i < order.length; i++) {
+      var k = order[i];
+      if (!S.REGIONS[k]) continue;
+      var r = S.REGIONS[k];
+      var label = r.name + (r.lon !== null && r.lon !== undefined ? ' (' + (r.lon >= 0 ? r.lon + '°E' : Math.abs(r.lon) + '°W') + ')' : '');
+      html += '<option value="' + k + '">' + label + '</option>';
+    }
+    var sel = $('region');
+    sel.innerHTML = html;
+    sel.value = 'none';
+  }
+  function syncTzFromRegion() {
+    var reg = S.REGIONS[$('region').value];
+    if (!reg || reg.tzMin === null || reg.tzMin === undefined) return;
+    var sel = $('tz');
+    var want = String(reg.tzMin);
+    for (var i = 0; i < sel.options.length; i++) {
+      if (sel.options[i].value === want) { sel.value = want; return; }
+    }
+  }
+
+  /* ---------- form read · errors ---------- */
+  function setError(msg, focusId) {
+    var el = $('form-error');
+    el.textContent = msg;
+    el.hidden = false;
+    if (focusId && $(focusId)) $(focusId).focus();
+  }
+  function clearError() { $('form-error').hidden = true; }
+
+  function readForm() {
+    var g = document.querySelector('input[name="gender"]:checked');
+    var c = document.querySelector('input[name="cal"]:checked');
+    var yv = $('birth-year').value;
+    if (!yv) return { error: 'Please select your birth year.', focus: 'birth-year' };
+    var mv = $('birth-month').value;
+    var dv = $('birth-day').value;
+    if (!mv || !dv) return { error: 'Please select your birth month and day.', focus: 'birth-month' };
+    var hv = $('birth-hour').value;
+    var tzv = $('tz') ? $('tz').value : '';
+    return {
+      gender: g ? g.value : 'M',
+      cal: c ? c.value : 'solar',
+      year: parseInt(yv, 10),
+      month: parseInt(mv, 10),
+      day: parseInt(dv, 10),
+      lunarLeap: (c ? c.value : 'solar') === 'lunar' && /L$/.test(mv),
+      hour: hv === '' ? null : parseInt(hv, 10),
+      jasi: $('jasi').value,
+      region: $('region').value,
+      tzMin: (tzv === '' || tzv === null) ? null : parseInt(tzv, 10)
+    };
+  }
+
+  function fillForm(p) {
+    var g = document.querySelector('input[name="gender"][value="' + (p.gender === 'F' ? 'F' : 'M') + '"]');
+    if (g) g.checked = true;
+    var c = document.querySelector('input[name="cal"][value="' + (p.cal === 'lunar' ? 'lunar' : 'solar') + '"]');
+    if (c) c.checked = true;
+    $('lunar-hint').hidden = (p.cal !== 'lunar');
+    $('birth-year').value = String(p.year);
+    rebuildMonths(p.lunarLeap ? (p.month + 'L') : String(p.month));
+    rebuildDays(p.day);
+    $('birth-hour').value = (p.hour === null || p.hour === undefined || isNaN(p.hour)) ? '' : String(p.hour);
+    if (p.jasi === 'ya' || p.jasi === 'jo') $('jasi').value = p.jasi;
+    if (p.region && S.REGIONS[p.region]) $('region').value = p.region;
+    if (p.tzMin !== null && p.tzMin !== undefined && $('tz')) {
+      var want = String(p.tzMin), sel = $('tz');
+      for (var i = 0; i < sel.options.length; i++) { if (sel.options[i].value === want) { sel.value = want; break; } }
+    }
+  }
+
+  /* ---------- result render ---------- */
+  function runCompute(profile, opts) {
+    opts = opts || {};
+    clearError();
+    var calc;
+    try { calc = S.computeSaju(profile); }
+    catch (e) {
+      setError('Something went wrong while calculating. Please try another birth date.');
+      return;
+    }
+    if (!calc || !calc.ok) { setError((calc && calc.error) || 'Please check your details and try again.'); return; }
+    state.calc = calc;
+    var resultEl = $('saju-result');
+    resultEl.innerHTML = S.renderSaju(calc);
+    resultEl.hidden = false;
+    $('saju-grid').classList.add('has-result');
+    bindResultEvents(calc);
+    var pd = $('partner-desc');
+    if (pd) {
+      var lk = calc.today.lucky;
+      pd.textContent = 'The element that supports you today is ' + lk.ko + ' (' + lk.hanja + ') — a matching lucky item is ' + lk.item + '. The space below is reserved for partner recommendations.';
+    }
+    if (opts.scroll) {
+      if (window.matchMedia && window.matchMedia('(max-width: 859px)').matches) {
+        try { resultEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e2) { resultEl.scrollIntoView(); }
+      }
+    }
+  }
+
+  function bindResultEvents(calc) {
+    var copyBtn = $('btn-copy-saju');
+    if (copyBtn) copyBtn.addEventListener('click', function () {
+      copyText(calc.shareText, 'Copied your reading', 'manual-copy');
+    });
+    var saveBtn = $('btn-save-card');
+    if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
+    var premBtn = $('btn-premium');
+    if (premBtn) premBtn.addEventListener('click', function () {
+      var det = $('premium-detail');
+      if (!det) return;
+      det.hidden = !det.hidden;
+      premBtn.textContent = det.hidden ? 'See what is inside the locked report' : 'Hide details';
+    });
+    var paid = $('paid-link');
+    if (paid) paid.addEventListener('click', function (e) {
+      if (paid.getAttribute('href') === '#' || paid.hasAttribute('data-placeholder')) {
+        e.preventDefault();
+        toast('Connect a checkout link here and payment will start from this spot.');
+      }
+    });
+  }
+
+  /* ---------- copy · share text ---------- */
+  function showCopyPanel(text, boxId) {
+    var box = boxId && $(boxId);
+    if (!box) return;
+    box.hidden = false;
+    box.innerHTML = '<p class="body small" style="margin-bottom:6px">Here is your text to copy. Press and hold to select all, then copy.</p>' +
+      '<pre class="copy-text" tabindex="0" aria-label="Text to copy"></pre>' +
+      '<div class="share-row" style="margin-top:8px"><button class="btn-ghost" type="button" data-select-all="1">Select all text</button></div>';
+    var pre = box.querySelector ? box.querySelector('pre') : null;
+    if (pre) pre.textContent = text;
+    var selBtn = box.querySelector ? box.querySelector('[data-select-all]') : null;
+    if (selBtn) selBtn.addEventListener('click', function () {
+      if (!pre) return;
+      try {
+        var range = document.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        toast('Selected all text — now copy it');
+      } catch (e) { /* where selection API is blocked, press and hold to select */ }
+    });
+  }
+  function tryLegacyCopy(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      try { ta.setSelectionRange(0, text.length); } catch (e) { /* noop */ }
+      var ok = document.execCommand('copy');
+      document.body.removeChild(ta);
+      return !!ok;
+    } catch (e2) { return false; }
+  }
+  function copyText(text, okMsg, boxId) {
+    showCopyPanel(text, boxId);
+    if (tryLegacyCopy(text)) toast(okMsg);
+    else toast('Press and hold the text below to copy it');
+  }
+
+  /* ---------- result card image (Canvas, 1080×1600 PNG) ---------- */
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+  function line(ctx, x1, y1, x2, y2, color, w) {
+    ctx.strokeStyle = color; ctx.lineWidth = w || 1;
+    ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+  }
+  function fitText(ctx, text, maxW) {
+    if (ctx.measureText(text).width <= maxW) return text;
+    var t = text;
+    while (t.length > 1 && ctx.measureText(t + '…').width > maxW) t = t.slice(0, -1);
+    return t + '…';
+  }
+  function wrapText(ctx, text, x, y, maxW, lineH, maxLines) {
+    var words = String(text).split(' ');
+    var lines = [], cur = '';
+    for (var i = 0; i < words.length; i++) {
+      var test = cur ? cur + ' ' + words[i] : words[i];
+      if (ctx.measureText(test).width > maxW && cur) {
+        lines.push(cur);
+        cur = words[i];
+        if (lines.length === maxLines) break;
+      } else {
+        cur = test;
+      }
+    }
+    if (lines.length < maxLines && cur) lines.push(cur);
+    var hadMore = lines.length === maxLines && (lines.join(' ').length < String(text).length);
+    for (var l = 0; l < lines.length; l++) {
+      var s = (l === lines.length - 1 && hadMore) ? fitText(ctx, lines[l] + '…', maxW) : lines[l];
+      ctx.fillText(s, x, y + l * lineH);
+    }
+    return lines.length;
+  }
+
+  function drawShareCard(c) {
+    var W = 540, H = 800, DPR = 2;
+    var cv = document.createElement('canvas');
+    cv.width = W * DPR; cv.height = H * DPR; // 1080 × 1600 PNG
+    var ctx = cv.getContext('2d');
+    if (!ctx) throw new Error('canvas unavailable');
+    ctx.scale(DPR, DPR);
+    var serif = '"Hahmlet","Nanum Myeongjo","Noto Serif KR","Georgia",serif';
+    var sans = 'Pretendard,"Apple SD Gothic Neo","Malgun Gothic","Segoe UI",sans-serif';
+
+    ctx.fillStyle = '#f4ecda'; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(120,95,50,0.05)'; ctx.lineWidth = 1;
+    for (var gy = 0; gy < H; gy += 5) { ctx.beginPath(); ctx.moveTo(0, gy + 0.5); ctx.lineTo(W, gy + 0.5); ctx.stroke(); }
+    ctx.strokeStyle = '#1c1a16'; ctx.lineWidth = 2.5; ctx.strokeRect(16, 16, W - 32, H - 32);
+    ctx.strokeStyle = '#b28a3c'; ctx.lineWidth = 1; ctx.strokeRect(24, 24, W - 48, H - 48);
+
+    // seal + title
+    ctx.fillStyle = '#b3372a'; roundRect(ctx, 40, 40, 46, 46, 5); ctx.fill();
+    ctx.fillStyle = '#fdf3df'; ctx.font = '700 26px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('運', 63, 64);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 30px ' + serif; ctx.fillText('Unsecheop', 100, 71);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText('FOUR PILLARS · DAILY FORTUNE', 101, 89);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(c.today.dateStr, W - 40, 62);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(c.today.ganji + ' day · ' + S.godShort(c.today.stemGod), W - 40, 81);
+    line(ctx, 40, 108, W - 40, 108, '#b28a3c', 1);
+
+    // four pillars chart
+    var x0 = 40, gap = 10, bw = (W - 80 - gap * 3) / 4, by = 122, bh = 200;
+    for (var i = 0; i < 4; i++) {
+      var it = c.chartList[i];
+      var bx = x0 + i * (bw + gap);
+      var isDay = it.key === 'day';
+      ctx.fillStyle = isDay ? '#fffaf0' : '#f7f0e0';
+      roundRect(ctx, bx, by, bw, bh, 4); ctx.fill();
+      ctx.strokeStyle = isDay ? '#b3372a' : '#9c8a63';
+      ctx.lineWidth = isDay ? 2 : 1.2;
+      roundRect(ctx, bx, by, bw, bh, 4); ctx.stroke();
+      var cx = bx + bw / 2;
+      ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+      ctx.fillStyle = '#766b58'; ctx.font = '600 11px ' + serif;
+      ctx.fillText(it.label, cx, by + 20);
+      if (isDay) {
+        ctx.fillStyle = '#b3372a'; roundRect(ctx, bx + bw - 28, by + 6, 22, 14, 2); ctx.fill();
+        ctx.fillStyle = '#fdf3df'; ctx.font = '700 9px ' + sans; ctx.fillText('You', bx + bw - 17, by + 16.5);
+      }
+      if (it.empty) {
+        ctx.fillStyle = '#a3987e'; ctx.font = '700 34px ' + serif;
+        ctx.fillText('時', cx, by + 100);
+        ctx.font = '500 10px ' + sans; ctx.fillText('Hour unknown', cx, by + 126);
+        continue;
+      }
+      var se = S.GAN_ELEM[it.stem], be = S.ZHI_ELEM[it.branch];
+      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
+      ctx.fillText(fitText(ctx, it.stemGod, bw - 8), cx, by + 40);
+      ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 44px ' + serif;
+      ctx.fillText(S.GAN[it.stem], cx, by + 86);
+      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
+      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 102);
+      line(ctx, bx + 12, by + 112, bx + bw - 12, by + 112, '#d6c8a5', 1);
+      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
+      ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 8), cx, by + 126);
+      ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 44px ' + serif;
+      ctx.fillText(S.ZHI[it.branch], cx, by + 170);
+      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
+      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 184);
+    }
+
+    // balance of the five elements
+    var ey = 352;
+    ctx.textAlign = 'left'; ctx.fillStyle = '#1c1a16'; ctx.font = '700 16px ' + serif;
+    ctx.fillText('Balance of the Five Elements', 40, ey);
+    var maxC = Math.max.apply(null, c.counts); if (maxC < 1) maxC = 1;
+    var colW = (W - 80) / 5;
+    for (var e = 0; e < 5; e++) {
+      var ex = 40 + e * colW;
+      ctx.fillStyle = EL_COLORS[e]; ctx.font = '700 13.5px ' + serif;
+      ctx.fillText(S.ELEM_HANJA[e] + ' ' + S.ELEM_KO[e], ex + 2, ey + 22);
+      ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 12px ' + sans;
+      ctx.fillText(String(c.counts[e]), ex + colW - 12, ey + 22);
+      ctx.textAlign = 'left';
+      ctx.fillStyle = '#e6dcc4'; roundRect(ctx, ex + 2, ey + 30, colW - 14, 8, 4); ctx.fill();
+      var fw = Math.round((colW - 14) * c.counts[e] / maxC);
+      if (fw > 0) { ctx.fillStyle = EL_COLORS[e]; roundRect(ctx, ex + 2, ey + 30, fw, 8, 4); ctx.fill(); }
+    }
+    var ui = S.ELEM_INFO[c.useful];
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 11.5px ' + sans;
+    ctx.fillText(fitText(ctx, 'Needs support: ' + ui.ko + ' (' + ui.hanja + ') · Color: ' + ui.colorName + ' · Direction: ' + ui.dir, W - 80), 40, ey + 60);
+
+    // Day Master
+    var sy0 = 444;
+    ctx.fillStyle = '#1c1a16'; ctx.font = '700 20px ' + serif;
+    ctx.fillText(fitText(ctx, c.profile.stem.title, W - 80), 40, sy0);
+    ctx.fillStyle = '#4b4436'; ctx.font = '500 12.5px ' + sans;
+    wrapText(ctx, c.profile.stem.desc, 40, sy0 + 24, W - 80, 18, 4);
+    line(ctx, 40, 546, W - 40, 546, '#cdbc95', 1);
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 12px ' + sans;
+    ctx.fillText(fitText(ctx, c.dayGanji + ' Day Pillar · ' + c.strength.label + ' ' + c.strength.pct + '% · Ten Gods: ' + S.GROUP_EN[c.sipsin.strong] + ' leads', W - 80), 40, 566);
+
+    // today's fortune box
+    var ty = 584, th = 108;
+    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 40, ty, W - 80, th, 4); ctx.fill();
+    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 40, ty, W - 80, th, 4); ctx.stroke();
+    ctx.fillStyle = '#b3372a'; ctx.textAlign = 'left'; ctx.font = '800 52px ' + serif;
+    ctx.fillText(String(c.today.overall), 58, ty + 68);
+    var numW = ctx.measureText(String(c.today.overall)).width;
+    ctx.font = '700 13px ' + serif; ctx.fillText('pts', 58 + numW + 4, ty + 68);
+    ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + sans;
+    ctx.fillText('TODAY\'S FORTUNE', 58, ty + 24);
+    ctx.fillStyle = '#b3372a'; ctx.font = '700 12.5px ' + serif;
+    ctx.fillText(fitText(ctx, c.today.tier.label, 170), 58, ty + 92);
+    var rx = 236;
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 12.5px ' + sans;
+    ctx.fillText('Wealth ' + c.today.wealth + ' · Love ' + c.today.love + ' · Career ' + c.today.career, rx, ty + 30);
+    ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
+    ctx.fillText(fitText(ctx, 'Color: ' + c.today.lucky.colorName + ' · No. ' + c.today.lucky.num, W - 56 - rx), rx, ty + 54);
+    ctx.fillText(fitText(ctx, 'Direction: ' + c.today.lucky.dir + ' · Hours: ' + c.today.lucky.time, W - 56 - rx), rx, ty + 76);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 11px ' + sans;
+    ctx.fillText(fitText(ctx, c.today.ganji + ' day · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 56 - rx), rx, ty + 96);
+
+    // footer
+    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 11.5px ' + serif;
+    ctx.fillText('Unsecheop — 24 Solar Terms · Four Pillars · Daily Fortune', W / 2, 730);
+    ctx.fillStyle = '#a3987e'; ctx.font = '500 10.5px ' + sans;
+    ctx.fillText('Your pocket Saju almanac · go4910-dev.github.io/unsecheop/en/', W / 2, 750);
+    return cv;
+  }
+
+  function saveShareCard(calc) {
+    var cv;
+    try { cv = drawShareCard(calc); }
+    catch (e) { toast('Could not create the image. Please use Copy result text instead.'); return; }
+    try {
+      var url = cv.toDataURL('image/png');
+      var a = document.createElement('a');
+      var stamp = calc.today.dateStr.replace(/[^0-9]/g, '').slice(0, 8);
+      a.href = url;
+      a.download = 'unsecheop_saju_card_' + (stamp || 'today') + '.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      toast('Saved your result card image');
+    } catch (e2) {
+      toast('Image download is blocked here. Please use Copy result text instead.');
+    }
+  }
+
+  /* ---------- tabs ---------- */
+  function selectTab(id) {
+    var isSaju = id === 'tab-saju';
+    var t1 = $('tab-saju'), t2 = $('tab-tarot');
+    t1.setAttribute('aria-selected', isSaju ? 'true' : 'false');
+    t2.setAttribute('aria-selected', isSaju ? 'false' : 'true');
+    t1.tabIndex = isSaju ? 0 : -1;
+    t2.tabIndex = isSaju ? -1 : 0;
+    $('panel-saju').hidden = !isSaju;
+    $('panel-tarot').hidden = isSaju;
+    if (!isSaju && !state.tarot) initTarot();
+  }
+  function bindTabs() {
+    $('tab-saju').addEventListener('click', function () { selectTab('tab-saju'); });
+    $('tab-tarot').addEventListener('click', function () { selectTab('tab-tarot'); });
+    var tabs = [$('tab-saju'), $('tab-tarot')];
+    tabs.forEach(function (t, i) {
+      t.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+          e.preventDefault();
+          var next = tabs[(i + 1) % 2];
+          next.focus();
+          selectTab(next.id);
+        }
+      });
+    });
+  }
+
+  /* ---------- tarot ---------- */
+  function initTarot() {
+    state.tarot = S.drawTarot();
+    state.flipped = [false, false, false];
+    var grid = $('tarot-grid');
+    grid.innerHTML = S.renderTarotBoard(state.tarot);
+    var reading = $('tarot-reading');
+    reading.hidden = true; reading.innerHTML = '';
+    $('tarot-status').textContent = 'Tap each of the three cards in turn to turn it over.';
+    var cards = grid.querySelectorAll('.flip-card');
+    Array.prototype.forEach.call(cards, function (btn) {
+      btn.addEventListener('click', function () { flipCard(btn); });
+    });
+  }
+  function flipCard(btn) {
+    var pos = parseInt(btn.getAttribute('data-pos'), 10);
+    if (state.flipped[pos]) return;
+    state.flipped[pos] = true;
+    var d = state.tarot[pos];
+    var card = S.TAROT_DECK[d.card];
+    btn.classList.add('is-flipped');
+    btn.setAttribute('aria-label', S.TAROT_POS[pos].name + ' position — ' + card.name + (d.reversed ? ' reversed' : ' upright'));
+    var left = 0;
+    for (var i = 0; i < 3; i++) if (!state.flipped[i]) left++;
+    if (left > 0) {
+      $('tarot-status').textContent = card.name + (d.reversed ? ' (Reversed)' : '') + ' revealed. ' + left + ' card' + (left > 1 ? 's' : '') + ' to go.';
+    } else {
+      $('tarot-status').textContent = 'All three cards are open. Read your interpretation below.';
+      var reading = $('tarot-reading');
+      reading.innerHTML = S.renderTarotReading(state.tarot);
+      reading.hidden = false;
+      bindTarotReadingEvents();
+    }
+  }
+  function bindTarotReadingEvents() {
+    var copyBtn = $('btn-copy-tarot');
+    if (copyBtn) copyBtn.addEventListener('click', function () {
+      copyText(S.tarotShareText(state.tarot), 'Copied your tarot reading', 'manual-copy-tarot');
+    });
+    var r2 = $('tarot-reset2');
+    if (r2) r2.addEventListener('click', function () {
+      initTarot();
+      try { $('tarot-grid').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { /* noop */ }
+    });
+  }
+
+  /* ---------- init ---------- */
+  function init() {
+    setTodayStamp();
+    populateYears();
+    populateTz();
+    populateHour();
+    populateRegion();
+    rebuildMonths();
+    bindTabs();
+
+    document.querySelectorAll('input[name="cal"]').forEach(function (r) {
+      r.addEventListener('change', function () {
+        $('lunar-hint').hidden = currentCal() !== 'lunar';
+        rebuildMonths();
+      });
+    });
+    $('birth-year').addEventListener('change', function () {
+      if (currentCal() === 'lunar') rebuildMonths(); else rebuildDays();
+    });
+    $('birth-month').addEventListener('change', function () { rebuildDays(); });
+    if ($('region')) $('region').addEventListener('change', function () { syncTzFromRegion(); });
+
+    $('saju-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      clearError();
+      var p = readForm();
+      if (p.error) { setError(p.error, p.focus); return; }
+      runCompute(p, { scroll: true });
+      storeSet(p);
+    });
+
+    $('tarot-reset').addEventListener('click', function () { initTarot(); });
+
+    // restore saved profile → calculate automatically
+    var raw = storeGet();
+    if (raw) {
+      try {
+        var p = JSON.parse(raw);
+        if (p && p.year && p.month && p.day) {
+          fillForm(p);
+          runCompute(p, { scroll: false });
+        }
+      } catch (e) { /* ignore broken saved value */ }
+    }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
+</script>
+</body>
+</html>
