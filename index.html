@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2ead8">
 <meta name="google-site-verification" content="RcR70e_PpkFnzyLnb-7BFhhNzWBHXSZPsYjaaTpaWak" />
+<meta name="google-adsense-account" content="ca-pub-9706636371252464">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9706636371252464" crossorigin="anonymous"></script>
 <meta name="description" content="정통 만세력 기반 무료 사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로. 생년월일시 입력으로 4주8자, 오행, 10년 대운, 월별 운세까지 한눈에 확인하세요.">
 <meta name="keywords" content="무료 사주, 만세력, 오늘의 운세, 2027 신년운세, 무료 타로, 사주팔자, 운세첩">
 <link rel="canonical" href="https://go4910-dev.github.io/unsecheop/">
@@ -807,9 +809,14 @@ select option{ color:#1c1a16; background:#faf5e8; }
          Google AdSense 광고 단위(<ins class="adsbygoogle"> + 스크립트) 또는
          다른 광고 네트워크 코드를 아래 <aside id="ad-slot-bottom"> 안에 붙여 넣어 주세요.
          ============================================================ -->
-    <aside class="ad-slot" id="ad-slot-bottom" data-slot="ad" aria-label="광고 영역">
+    <aside class="ad-slot" id="ad-slot-bottom" data-slot="ad" aria-label="광고 영역" hidden>
       <span class="slot-tag">AD</span>
-      <p class="slot-hint">하단 광고 슬롯 자리 — Google AdSense 코드를 이 영역에 붙여 넣으세요.</p>
+      <!-- Google AdSense 광고 단위 자리:
+           사이트 승인 후 애드센스 → 광고 → 광고 단위별에서 디스플레이 광고 단위를 만들어
+           data-ad-slot 값을 아래 ins에 넣고 hidden 속성을 지우면 이 영역에 광고가 게재됩니다.
+           페이지 전체 스크립트는 <head>에 이미 포함되어 있습니다. -->
+      <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-9706636371252464" data-ad-format="auto" data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </aside>
   </main>
 
