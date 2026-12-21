@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://go4910-dev.github.io/unsecheop/sitemap.xml
