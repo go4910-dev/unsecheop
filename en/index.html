@@ -685,7 +685,15 @@ select option{ color:#1c1a16; background:#faf5e8; }
 @media (prefers-reduced-motion: reduce){
   *, *::before, *::after{ transition-duration:.01ms !important; animation-duration:.01ms !important; scroll-behavior:auto !important; }
 }
-/* ---------- English typography & language switch ---------- */
+/* ---------- English typography, layout tuning & language switch ---------- */
+.sec-head h2{ font-size:19px; flex:1 1 auto; min-width:0; overflow-wrap:break-word; letter-spacing:.01em; }
+.two-col .sec-head h2{ font-size:16.5px; letter-spacing:0; }
+#card-sipsin .bar-row{ grid-template-columns:92px minmax(0,1fr) 40px; }
+#card-sipsin .bar-name{ flex-direction:column; align-items:flex-start; gap:0; line-height:1.2; }
+#card-sipsin .bar-name .h{ font-size:12.5px !important; }
+#card-sipsin .bar-name .k{ font-size:10.5px; }
+.cat-row > span{ font-size:12px; }
+.year-name{ line-height:1.35; }
 .brand-name{ letter-spacing:.05em; }
 .brand-sub{ letter-spacing:.18em; }
 .masthead-tools{ display:flex; justify-content:flex-end; margin-top:6px; }
@@ -2125,6 +2133,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
   function renderPremium(calc) {
     var seasonMap = { 2: 'spring', 3: 'spring', 4: 'spring', 5: 'summer', 6: 'summer', 7: 'summer', 8: 'autumn', 9: 'autumn', 10: 'autumn', 11: 'winter', 0: 'winter', 1: 'winter' };
     var season = seasonMap[calc.pillars.month.branch] || '';
+    var seasonArticle = season === 'autumn' ? 'an ' : 'a ';
     var curD = calc.daeun.items[calc.daeun.currentK ? calc.daeun.currentK - 1 : calc.daeun.items.length - 1];
     var uEl = ELEM_INFO[calc.useful];
     return '<article class="paper-card premium-card" id="card-premium">' +
@@ -2134,7 +2143,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<p class="body">If the free reading is the first page of knowing yourself, the in-depth report layers the hidden stems, Twelve Stages and Day Master strength of your natal chart with your 10-year luck cycles and the best dates of 2027 month by month — a detailed reading of roughly 120 pages.</p>' +
       '<div class="locked-wrap">' +
       '<div class="blurred" aria-hidden="true">' +
-      '<p>The root of your ' + GAN[calc.dayStem] + ' ' + ELEM_KO[GAN_ELEM[calc.dayStem]] + ' Day Master reaches into the Month Branch ' + ZHI[calc.pillars.month.branch] + ', and among the hidden stems ' + ZHI_HIDDEN[calc.pillars.month.branch].map(function (x) { return GAN[x]; }).join('·') + ' the main stem is the one that supports your Day Master. Born with the energy of a ' + season + ' season, the key is finding balance through the ' + uEl.ko + ' (' + uEl.hanja + ') element…</p>' +
+      '<p>The root of your ' + GAN[calc.dayStem] + ' ' + ELEM_KO[GAN_ELEM[calc.dayStem]] + ' Day Master reaches into the Month Branch ' + ZHI[calc.pillars.month.branch] + ', and among the hidden stems ' + ZHI_HIDDEN[calc.pillars.month.branch].map(function (x) { return GAN[x]; }).join('·') + ' the main stem is the one that supports your Day Master. Born with the energy of ' + seasonArticle + season + ' season, the key is finding balance through the ' + uEl.ko + ' (' + uEl.hanja + ') element…</p>' +
       '<p>In your current luck cycle the Heavenly Stem is ' + godShort(curD.stemGod) + ' and the Earthly Branch arrives as ' + godShort(curD.branchGod) + ', a stretch in which the board of career and money moves together…</p>' +
       '</div>' +
       '<div class="locked-veil">Preview of the locked in-depth report</div>' +
@@ -2447,7 +2456,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
     for (var h = 0; h < 24; h++) {
       var br = Math.floor(((h + 1) % 24) / 2);
       var startH = br === 0 ? 23 : 2 * br - 1;
-      var endH = (startH + 2) % 24;
+      var endH = (startH + 1) % 24;
       html += '<option value="' + h + '">' + pad2(h) + ':00 · ' + S.ZHI_ROM[br] + ' (' + S.ZHI_ANIMAL[br] + ') hour · ' + pad2(startH) + ':00–' + pad2(endH) + ':59</option>';
     }
     $('birth-hour').innerHTML = html;
