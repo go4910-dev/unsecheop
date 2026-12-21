@@ -2827,7 +2827,8 @@ select option{ color:#1c1a16; background:#faf5e8; }
     ctx.fillText('Wealth ' + c.today.wealth + ' · Love ' + c.today.love + ' · Career ' + c.today.career, rx, ty + 30);
     ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
     ctx.fillText(fitText(ctx, 'Color: ' + c.today.lucky.colorName + ' · No. ' + c.today.lucky.num, W - 56 - rx), rx, ty + 54);
-    ctx.fillText(fitText(ctx, 'Direction: ' + c.today.lucky.dir + ' · Hours: ' + c.today.lucky.time, W - 56 - rx), rx, ty + 76);
+    var luckyRange = String(c.today.lucky.time).replace(/^[^(]*\(/, '').replace(/\)$/, '');
+    ctx.fillText(fitText(ctx, 'Direction: ' + c.today.lucky.dir + ' · Hours: ' + luckyRange, W - 56 - rx), rx, ty + 76);
     ctx.fillStyle = '#766b58'; ctx.font = '500 11px ' + sans;
     ctx.fillText(fitText(ctx, c.today.ganji + ' day · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 56 - rx), rx, ty + 96);
 
