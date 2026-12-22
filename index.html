@@ -25,6 +25,57 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
+<meta name="p:domain_verify" content="4f93b7e1bdefe201c938c30ce1fd7d72"/>
+<meta property="og:image" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<meta property="og:image:secure_url" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="운세첩 — 무료 사주팔자, 오늘의 운세, 3장 타로">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="운세첩 — 사주팔자 · 오늘의 운세 · 타로">
+<meta name="twitter:description" content="정통 만세력 기반 무료 사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로. 생년월일시 입력으로 4주8자, 오행, 10년 대운, 월별 운세까지 한눈에 확인하세요.">
+<meta name="twitter:image" content="https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "운세첩",
+  "alternateName": "Unsecheop",
+  "url": "https://go4910-dev.github.io/unsecheop/",
+  "description": "정통 만세력 기반 무료 사주팔자 · 오늘의 운세 · 2027 신년운세 · 3장 타로. 생년월일시 입력으로 4주8자, 오행, 10년 대운, 월별 운세까지 한눈에 확인하세요.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript. Works in modern browsers.",
+  "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh-TW"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "KRW"
+  },
+  "image": "https://go4910-dev.github.io/unsecheop/og/og_ko_1200x630.png",
+  "featureList": [
+    "사주팔자 8글자 명식(년주·월주·일주·시주, 지장간·십이운성)",
+    "오행의 균형과 십신 구성",
+    "10년 대운과 2026·2027 세운",
+    "2027 정미년 월별 흐름",
+    "오늘의 운세(총운·재물·연애·직장)",
+    "타로 3장",
+    "1080×1600 결과 카드 이미지 저장",
+    "회원가입 없음. 입력 정보는 기기 안에만 저장"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "운세첩"
+  }
+}
+</script>
 <title>운세첩 — 사주팔자 · 오늘의 운세 · 타로</title>
 <style>
 /* ============================================================
@@ -820,18 +871,15 @@ select option{ color:#1c1a16; background:#faf5e8; }
     <!-- ================= 수익화 자리 (결과 하단 공통) ================= -->
     <section class="paper-card money-card" id="partner-card" aria-labelledby="partner-title">
       <div class="sec-head"><span class="sec-mark" aria-hidden="true">緣</span><h2 id="partner-title">오늘의 행운 아이템</h2></div>
-      <p class="partner-desc" id="partner-desc">사주를 보면 오늘 나를 돕는 기운에 맞는 행운 아이템을 골라 드릴 수 있어요. 아래 영역은 제휴 추천 상품이 들어갈 자리입니다.</p>
+      <p class="partner-desc" id="partner-desc">사주를 보면 오늘 나를 돕는 기운에 맞는 행운 아이템을 골라 드릴 수 있어요. 오늘의 기운에 맞는 색과 아이템으로 하루를 시작해 보세요.</p>
       <!-- ============================================================
            [수익화 슬롯 1 · 오늘의 행운 아이템 / 제휴 추천 배너 자리]
            쿠팡파트너스 · 링크프라이스 · 애드픽 등의 상품 배너나 링크 코드를
            아래 <div id="partner-slot"> 안에 그대로 붙여 넣어 주세요.
            예) <a href="https://link.coupang.com/a/XXXX" target="_blank" rel="noopener sponsored">…</a>
            ============================================================ -->
-      <div id="partner-slot" class="slot-box" data-slot="partner">
-        <span class="slot-tag">제휴 추천 배너 자리</span>
-        <p class="slot-hint">이 영역에 쿠팡파트너스 등 제휴 상품 배너·링크를 붙여 넣으면 됩니다.</p>
-        <div class="slot-rows" aria-hidden="true"><span></span><span></span><span></span></div>
-      </div>
+      <!-- [제휴 추천 배너 자리] 쿠팡파트너스 등 제휴 승인 후 이 자리에 배너·링크를 넣고 hidden을 지우세요. -->
+      <div id="partner-slot" class="slot-box" data-slot="partner" hidden></div>
     </section>
 
     <!-- ============================================================
@@ -2057,6 +2105,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<p class="body">내 명식과 오늘의 운세를 텍스트로 복사하거나, 저장·공유하고 싶은 결과 카드 이미지로 간직해 보세요.</p>' +
       '<div class="share-row">' +
       '<button class="btn-ghost" type="button" id="btn-copy-saju">결과 텍스트 복사</button>' +
+      '<button class="btn-ghost" type="button" id="btn-share-saju">결과 공유하기</button>' +
       '<button class="btn-ghost" type="button" id="btn-save-card">결과 카드 이미지 저장</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy" hidden></div>' +
@@ -2341,7 +2390,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
     for (var h = 0; h < 24; h++) {
       var br = Math.floor(((h + 1) % 24) / 2);
       var startH = br === 0 ? 23 : 2 * br - 1;
-      var endH = (startH + 2) % 24;
+      var endH = (startH + 1) % 24;
       html += '<option value="' + h + '">' + h + '시 · ' + ZHI_KO[br] + '시 (' + pad2(startH) + ':00~' + pad2(endH) + ':59)</option>';
     }
     $('birth-hour').innerHTML = html;
@@ -2423,7 +2472,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var pd = $('partner-desc');
     if (pd) {
       var lk = calc.today.lucky;
-      pd.textContent = '오늘 나를 돕는 ' + lk.ko + '(' + lk.hanja + ') 기운에 맞는 행운 아이템은 ' + lk.item + '이에요. 아래 영역은 제휴 추천 상품이 들어갈 자리입니다.';
+      pd.textContent = '오늘 나를 돕는 ' + lk.ko + '(' + lk.hanja + ') 기운에 맞는 행운 아이템은 ' + lk.item + '이에요. 오늘의 기운을 곁들여 보세요.';
     }
     if (opts.scroll) {
       if (window.matchMedia && window.matchMedia('(max-width: 859px)').matches) {
@@ -2436,6 +2485,21 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var copyBtn = $('btn-copy-saju');
     if (copyBtn) copyBtn.addEventListener('click', function () {
       copyText(calc.shareText, '사주 결과를 복사했어요', 'manual-copy');
+    });
+    var shareBtn = $('btn-share-saju');
+    if (shareBtn) shareBtn.addEventListener('click', function () {
+      var shareUrl = 'https://go4910-dev.github.io/unsecheop/';
+      var shareText = calc.shareText + '\n' + shareUrl;
+      var useNative = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
+      if (useNative) {
+        try {
+          navigator.share({ title: '운세첩 — 나의 사주 명식', text: calc.shareText, url: shareUrl }).catch(function () {});
+        } catch (e) {
+          copyText(shareText, '결과를 복사했어요 — 붙여넣어 공유해 보세요', 'manual-copy');
+        }
+      } else {
+        copyText(shareText, '결과를 복사했어요 — 붙여넣어 공유해 보세요', 'manual-copy');
+      }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });

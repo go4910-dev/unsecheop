@@ -25,6 +25,57 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:locale:alternate" content="ja_JP">
+<meta name="p:domain_verify" content="4f93b7e1bdefe201c938c30ce1fd7d72"/>
+<meta property="og:image" content="https://go4910-dev.github.io/unsecheop/og/og_zh_tw_1200x630.png">
+<meta property="og:image:secure_url" content="https://go4910-dev.github.io/unsecheop/og/og_zh_tw_1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Unsecheop — 免費八字算命・每日塔羅占卜・2027 流年運勢">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Unsecheop — 免費八字算命・每日塔羅占卜・2027 流年運勢">
+<meta name="twitter:description" content="以正統四柱八字排盤解讀日主、五行、今日運勢、十年大運與 2026–2027 運勢，外加每日三張塔羅占卜。">
+<meta name="twitter:image" content="https://go4910-dev.github.io/unsecheop/og/og_zh_tw_1200x630.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Unsecheop",
+  "alternateName": "Unsecheop",
+  "url": "https://go4910-dev.github.io/unsecheop/zh-tw/",
+  "description": "以正統四柱八字排盤解讀日主、五行、今日運勢、十年大運與 2026–2027 運勢，外加每日三張塔羅占卜。",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript. Works in modern browsers.",
+  "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh-TW"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TWD"
+  },
+  "image": "https://go4910-dev.github.io/unsecheop/og/og_zh_tw_1200x630.png",
+  "featureList": [
+    "四柱八字命盤（年柱、月柱、日柱、時柱）",
+    "五行平衡與十神",
+    "十年大運與 2026、2027 流年",
+    "2027 丁未年逐月流勢",
+    "今日運勢（總運、財運、愛情、事業）",
+    "3 張塔羅占卜",
+    "1080×1600 結果卡片儲存",
+    "免註冊，資料只留在裝置上"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Unsecheop"
+  }
+}
+</script>
 <title>Unsecheop — 免費八字算命・每日塔羅占卜・2027 流年運勢</title>
 <style>
 /* ============================================================
@@ -855,14 +906,11 @@ select option{ color:#1c1a16; background:#faf5e8; }
     <!-- ================= 收益版位：幸運物 ================= -->
     <section class="paper-card money-card" id="partner-card" aria-labelledby="partner-title">
       <div class="sec-head"><span class="sec-mark" aria-hidden="true">緣</span><h2 id="partner-title">今日幸運物</h2></div>
-      <p class="partner-desc" id="partner-desc">排出命盤後，就能為你挑選符合今日支持五行的幸運物。下方空間為合作夥伴推薦位。</p>
+      <p class="partner-desc" id="partner-desc">排出命盤後，就能為你挑選符合今日支持五行的幸運物。用今日五行相應的顏色與小物開始一天吧。</p>
       <!-- [收益版位1 · 幸運物 / 聯盟行銷橫幅]
            把聯盟行銷商品橫幅或連結（例如 Amazon 聯盟）貼進下方的 <div id="partner-slot">。 -->
-      <div id="partner-slot" class="slot-box" data-slot="partner">
-        <span class="slot-tag">合作夥伴位</span>
-        <p class="slot-hint">這裡可放入聯盟行銷商品橫幅或連結（例如 Amazon 聯盟）。</p>
-        <div class="slot-rows" aria-hidden="true"><span></span><span></span><span></span></div>
-      </div>
+      <!-- [제휴 추천 배너 자리] 쿠팡파트너스 등 제휴 승인 후 이 자리에 배너·링크를 넣고 hidden을 지우세요. -->
+      <div id="partner-slot" class="slot-box" data-slot="partner" hidden></div>
     </section>
 
     <!-- [收益版位2 · 底部廣告位]
@@ -2187,6 +2235,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<p class="body">把命盤與今日運勢複製成文字，或儲存結果卡片圖片收藏與分享。</p>' +
       '<div class="share-row">' +
       '<button class="btn-ghost" type="button" id="btn-copy-saju">複製結果文字</button>' +
+      '<button class="btn-ghost" type="button" id="btn-share-saju">分享結果</button>' +
       '<button class="btn-ghost" type="button" id="btn-save-card">儲存卡片圖片（PNG）</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy" hidden></div>' +
@@ -2603,7 +2652,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var pd = $('partner-desc');
     if (pd) {
       var lk = calc.today.lucky;
-      pd.textContent = '今天支持你的五行是' + lk.ko + ' — 相應的幸運物是' + lk.item + '。下方空間為合作夥伴推薦位。';
+      pd.textContent = '今天支持你的五行是' + lk.ko + ' — 相應的幸運物是' + lk.item + '。把今天的五行帶進日常吧。';
     }
     if (opts.scroll) {
       if (window.matchMedia && window.matchMedia('(max-width: 859px)').matches) {
@@ -2616,6 +2665,21 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var copyBtn = $('btn-copy-saju');
     if (copyBtn) copyBtn.addEventListener('click', function () {
       copyText(calc.shareText, '已複製你的解讀', 'manual-copy');
+    });
+    var shareBtn = $('btn-share-saju');
+    if (shareBtn) shareBtn.addEventListener('click', function () {
+      var shareUrl = 'https://go4910-dev.github.io/unsecheop/zh-tw/';
+      var shareText = calc.shareText + '\n' + shareUrl;
+      var useNative = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
+      if (useNative) {
+        try {
+          navigator.share({ title: 'Unsecheop — 我的四柱八字命盤', text: calc.shareText, url: shareUrl }).catch(function () {});
+        } catch (e) {
+          copyText(shareText, '已複製結果與連結 — 貼上即可分享', 'manual-copy');
+        }
+      } else {
+        copyText(shareText, '已複製結果與連結 — 貼上即可分享', 'manual-copy');
+      }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });

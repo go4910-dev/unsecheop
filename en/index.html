@@ -25,6 +25,57 @@
 <meta property="og:locale:alternate" content="ko_KR">
 <meta property="og:locale:alternate" content="ja_JP">
 <meta property="og:locale:alternate" content="zh_TW">
+<meta name="p:domain_verify" content="4f93b7e1bdefe201c938c30ce1fd7d72"/>
+<meta property="og:image" content="https://go4910-dev.github.io/unsecheop/og/og_en_1200x630.png">
+<meta property="og:image:secure_url" content="https://go4910-dev.github.io/unsecheop/og/og_en_1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Unsecheop — Free Four Pillars chart, daily fortune and 3-card tarot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
+<meta name="twitter:description" content="Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles, 2026–2027 outlook — plus a daily 3-card tarot reading.">
+<meta name="twitter:image" content="https://go4910-dev.github.io/unsecheop/og/og_en_1200x630.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Unsecheop",
+  "alternateName": "Unsecheop",
+  "url": "https://go4910-dev.github.io/unsecheop/en/",
+  "description": "Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles, 2026–2027 outlook — plus a daily 3-card tarot reading.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": "Any (web browser)",
+  "browserRequirements": "Requires JavaScript. Works in modern browsers.",
+  "inLanguage": [
+    "ko",
+    "en",
+    "ja",
+    "zh-TW"
+  ],
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "image": "https://go4910-dev.github.io/unsecheop/og/og_en_1200x630.png",
+  "featureList": [
+    "Four Pillars (Saju) chart with hidden stems and Twelve Stages",
+    "Five Elements balance and Ten Gods structure",
+    "10-year luck cycles, 2026 and 2027 annual outlook",
+    "2027 Ding-Wei month-by-month flow",
+    "Daily fortune (overall, wealth, love, career)",
+    "3-card tarot reading",
+    "1080×1600 shareable result card",
+    "No sign-up — data stays on your device"
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "Unsecheop"
+  }
+}
+</script>
 <title>Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune</title>
 <style>
 /* ============================================================
@@ -848,14 +899,11 @@ select option{ color:#1c1a16; background:#faf5e8; }
     <!-- ================= Monetisation slot: lucky item ================= -->
     <section class="paper-card money-card" id="partner-card" aria-labelledby="partner-title">
       <div class="sec-head"><span class="sec-mark" aria-hidden="true">緣</span><h2 id="partner-title">Today's Lucky Item</h2></div>
-      <p class="partner-desc" id="partner-desc">Once you cast your chart, we can pick a lucky item that matches the element supporting you today. The area below is reserved for partner recommendations.</p>
+      <p class="partner-desc" id="partner-desc">Once you cast your chart, we can pick a lucky item that matches the element supporting you today. Try a color or item from today’s element to start your day.</p>
       <!-- [Monetisation slot 1 · lucky item / affiliate banner]
            Paste an affiliate product banner or link (e.g. Amazon Associates) into <div id="partner-slot"> below. -->
-      <div id="partner-slot" class="slot-box" data-slot="partner">
-        <span class="slot-tag">PARTNER SPOT</span>
-        <p class="slot-hint">Paste an affiliate product banner or link here (e.g., Amazon Associates).</p>
-        <div class="slot-rows" aria-hidden="true"><span></span><span></span><span></span></div>
-      </div>
+      <!-- [제휴 추천 배너 자리] 쿠팡파트너스 등 제휴 승인 후 이 자리에 배너·링크를 넣고 hidden을 지우세요. -->
+      <div id="partner-slot" class="slot-box" data-slot="partner" hidden></div>
     </section>
 
     <!-- [Monetisation slot 2 · bottom ad slot]
@@ -2182,6 +2230,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<p class="body">Copy your chart and today\'s fortune as text, or save a result card image to keep or share.</p>' +
       '<div class="share-row">' +
       '<button class="btn-ghost" type="button" id="btn-copy-saju">Copy result text</button>' +
+      '<button class="btn-ghost" type="button" id="btn-share-saju">Share result</button>' +
       '<button class="btn-ghost" type="button" id="btn-save-card">Save card image (PNG)</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy" hidden></div>' +
@@ -2598,7 +2647,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var pd = $('partner-desc');
     if (pd) {
       var lk = calc.today.lucky;
-      pd.textContent = 'The element that supports you today is ' + lk.ko + ' (' + lk.hanja + ') — a matching lucky item is ' + lk.item + '. The space below is reserved for partner recommendations.';
+      pd.textContent = 'The element that supports you today is ' + lk.ko + ' (' + lk.hanja + ') — a matching lucky item is ' + lk.item + '. Bring today’s element into your day.';
     }
     if (opts.scroll) {
       if (window.matchMedia && window.matchMedia('(max-width: 859px)').matches) {
@@ -2611,6 +2660,21 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var copyBtn = $('btn-copy-saju');
     if (copyBtn) copyBtn.addEventListener('click', function () {
       copyText(calc.shareText, 'Copied your reading', 'manual-copy');
+    });
+    var shareBtn = $('btn-share-saju');
+    if (shareBtn) shareBtn.addEventListener('click', function () {
+      var shareUrl = 'https://go4910-dev.github.io/unsecheop/en/';
+      var shareText = calc.shareText + '\n' + shareUrl;
+      var useNative = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
+      if (useNative) {
+        try {
+          navigator.share({ title: 'Unsecheop — My Four Pillars chart', text: calc.shareText, url: shareUrl }).catch(function () {});
+        } catch (e) {
+          copyText(shareText, 'Copied your reading with the link — paste it to share', 'manual-copy');
+        }
+      } else {
+        copyText(shareText, 'Copied your reading with the link — paste it to share', 'manual-copy');
+      }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
