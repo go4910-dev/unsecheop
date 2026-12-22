@@ -805,6 +805,120 @@ select option{ color:#1c1a16; background:#faf5e8; }
   .brand-name{ font-size:21px; }
   .today-stamp{ display:none; }
 }
+
+/* ============================================================
+   2026-12-23 v2 — 2027 한눈에 히어로 · 62쪽 가이드 미리보기 · 무료/유료 표
+   ============================================================ */
+.hero-card{ padding:18px 16px 16px; background:linear-gradient(135deg, var(--paper-3), var(--paper) 60%, var(--paper-2)); border-color:var(--gold); overflow:hidden; }
+.hero-card::after{ content:""; position:absolute; right:-34px; top:-34px; width:170px; height:170px; border-radius:50%; background:radial-gradient(circle at 35% 35%, rgba(179,55,42,.10), transparent 70%); pointer-events:none; }
+.hero-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:12px; }
+.hero-head-text{ min-width:0; }
+.hero-kicker{ font-size:11px; font-weight:700; letter-spacing:.12em; color:var(--red); margin:0 0 4px; }
+.hero-title{ font-family:var(--font-serif); font-size:23px; line-height:1.35; letter-spacing:.01em; }
+.hero-sum{ margin-top:6px; font-size:13.5px; line-height:1.7; color:var(--ink-2); }
+.hero-seal{ flex:0 0 auto; width:54px; height:54px; display:grid; place-items:center; align-content:center; border-radius:50%; border:1.5px solid var(--gold); background:var(--paper-3); box-shadow:inset 0 0 0 1px var(--gold-soft); }
+.hero-seal span{ font-family:var(--font-serif); font-size:24px; font-weight:800; color:var(--red); line-height:1; }
+.hero-seal small{ display:block; font-size:9.5px; color:var(--muted); margin-top:1px; line-height:1.1; text-align:center; }
+.hero-badge-label{ margin:10px 0 4px; font-size:10.5px; font-weight:700; letter-spacing:.1em; color:var(--muted); }
+.hero-badges{ display:flex; flex-wrap:wrap; gap:6px; }
+.kw-badge{ display:inline-flex; align-items:center; padding:3px 9px; border-radius:999px; border:1px solid var(--line-strong); background:var(--paper-3); font-size:11.5px; font-weight:700; color:var(--ink-2); line-height:1.5; }
+.kw-badge.kw-year{ background:var(--ink); color:var(--paper-3); border-color:var(--ink); }
+.kw-badge.kw-el{ border-color:var(--gold); color:var(--gold-text); }
+.hero-mid{ display:grid; grid-template-columns:140px minmax(0,1fr); gap:10px; align-items:center; margin-top:10px; }
+.hero-radar{ margin:0; }
+.radar-svg{ width:100%; height:auto; display:block; }
+.radar-lab{ font-family:var(--font-sans); font-size:11px; font-weight:700; }
+.hero-radar figcaption{ text-align:center; font-size:10.5px; color:var(--muted); margin-top:-2px; }
+.hero-stats{ display:grid; gap:6px; }
+.hero-stat{ display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:baseline; column-gap:8px; padding:6px 10px; border:1px solid var(--line); border-radius:3px; background:var(--paper-3); }
+.hero-stat span{ font-size:11.5px; color:var(--muted); grid-column:1 / 2; }
+.hero-stat b{ font-family:var(--font-serif); font-size:22px; line-height:1; color:var(--ink); grid-column:2 / 3; grid-row:1 / span 2; align-self:center; }
+.hero-stat b small{ font-size:11px; font-weight:600; color:var(--muted); margin-left:1px; }
+.hero-stat em{ font-style:normal; font-size:11px; font-weight:700; grid-column:1 / 2; }
+.hero-months{ display:grid; gap:7px; margin-top:12px; }
+@media (min-width: 480px){ .hero-months{ grid-template-columns:1fr 1fr; } }
+.hm{ padding:9px 12px; border-radius:3px; border:1px solid var(--line); background:var(--paper-3); }
+.hm span{ display:block; font-size:10.5px; font-weight:700; letter-spacing:.06em; margin-bottom:2px; }
+.hm b{ font-family:var(--font-serif); font-size:14px; line-height:1.4; }
+.hm-best{ border-left:3px solid var(--el-mok); } .hm-best span{ color:var(--el-mok); }
+.hm-worst{ border-left:3px solid var(--red); } .hm-worst span{ color:var(--red); }
+.hero-teaser{ margin:11px 0 0; font-size:12.5px; line-height:1.65; color:var(--ink-2); }
+.hero-teaser b{ color:var(--ink); }
+.hero-cta{ width:100%; margin-top:10px; min-height:46px; }
+
+body.modal-open{ overflow:hidden; }
+.preview-cta{ margin:12px 0 4px; }
+.btn-preview-guide{ width:100%; min-height:50px; display:flex; align-items:center; justify-content:center; gap:8px; flex-wrap:wrap; font-weight:700; border-color:var(--gold); background:var(--paper-3); color:var(--ink); }
+.btn-preview-guide .pv-tag{ font-size:10px; font-weight:800; letter-spacing:.04em; color:#fdf3df; background:var(--red); border-radius:999px; padding:2px 7px; }
+.pv-hint{ margin:6px 0 0; font-size:11.5px; line-height:1.6; color:var(--muted); text-align:center; }
+
+.free-paid{ width:100%; border-collapse:collapse; margin:2px 0 12px; font-size:12px; line-height:1.55; }
+.free-paid caption{ caption-side:bottom; }
+.free-paid th{ background:var(--ink); color:var(--paper-3); font-weight:700; padding:6px 8px; text-align:left; font-size:11.5px; }
+.free-paid th:last-child{ background:var(--red); }
+.free-paid td{ border-bottom:1px solid var(--line); padding:6px 8px; vertical-align:top; color:var(--ink-2); }
+.free-paid td:last-child{ color:var(--ink); font-weight:600; }
+.fp-caption{ font-size:11px; color:var(--muted); padding-top:5px; text-align:left; }
+
+.guide-modal{ position:fixed; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; padding:12px; }
+.guide-modal-backdrop{ position:absolute; inset:0; background:rgba(20,16,10,.62); }
+.guide-modal-panel{ position:relative; width:min(680px, 100%); max-height:min(88vh, 920px); display:flex; flex-direction:column; background:var(--paper); border:1px solid var(--gold); border-radius:4px; box-shadow:0 30px 70px -20px rgba(0,0,0,.6); overflow:hidden; }
+.gm-head{ display:flex; align-items:flex-start; justify-content:space-between; gap:10px; padding:14px 16px 10px; border-bottom:1px solid var(--line); background:var(--paper-3); }
+.gm-kicker{ font-size:10.5px; font-weight:700; letter-spacing:.1em; color:var(--red); margin:0 0 3px; }
+.gm-head h2{ font-family:var(--font-serif); font-size:17px; line-height:1.4; margin:0; letter-spacing:.01em; }
+.gm-close{ flex:0 0 auto; width:38px; height:38px; border-radius:50%; border:1px solid var(--line-strong); background:var(--paper); font-size:22px; line-height:1; color:var(--ink-2); }
+.gm-body{ overflow-y:auto; -webkit-overflow-scrolling:touch; padding:14px 16px 8px; display:grid; gap:14px; }
+.gm-page{ position:relative; background:var(--paper-3); border:1px solid var(--line-strong); border-radius:2px; padding:14px 14px 16px; box-shadow:0 8px 18px -14px rgba(48,34,10,.5); }
+.gm-page::before{ content:""; position:absolute; inset:4px; border:1px solid var(--gold-soft); opacity:.6; pointer-events:none; }
+.gm-page > *{ position:relative; }
+.gm-page-meta{ display:flex; justify-content:space-between; gap:8px; font-size:10.5px; font-weight:700; letter-spacing:.04em; color:var(--red); margin-bottom:6px; }
+.gm-page h3{ font-family:var(--font-serif); font-size:16.5px; line-height:1.45; margin:0 0 8px; }
+.gm-page h4{ font-family:var(--font-serif); font-size:13.5px; margin:10px 0 5px; color:var(--ink); }
+.gm-page p{ font-size:13px; line-height:1.78; color:var(--ink-2); }
+.gm-page .gm-summary{ font-family:var(--font-serif); font-size:14.5px; font-weight:700; line-height:1.6; color:var(--ink); margin-bottom:6px; }
+.gm-more{ font-size:11.5px !important; color:var(--muted) !important; margin-top:6px; }
+.gm-tips{ list-style:none; display:grid; gap:4px; }
+.gm-tips li{ position:relative; padding-left:20px; font-size:12.5px; line-height:1.65; color:var(--ink-2); }
+.gm-tips li::before{ content:"✓"; position:absolute; left:1px; top:0; font-weight:800; color:var(--red); font-size:11.5px; }
+.gm-monthkeys{ display:grid; grid-template-columns:1fr; gap:3px; }
+.gm-monthkeys span{ display:flex; gap:6px; font-size:11.5px; line-height:1.55; color:var(--ink-2); }
+.gm-monthkeys b{ flex:0 0 30px; color:var(--red); font-weight:700; }
+.gm-month{ border-top:1px dashed var(--line); padding-top:8px; margin-top:8px; }
+.gm-month-head{ display:flex; flex-wrap:wrap; gap:6px; align-items:baseline; margin-bottom:3px; }
+.gm-month-head b{ font-family:var(--font-serif); font-size:13px; color:var(--red); }
+.gm-month-head span{ font-size:12px; font-weight:700; color:var(--ink); }
+.gm-do-avoid{ display:grid; gap:5px; margin-top:6px; }
+.gm-do, .gm-avoid{ font-size:11.5px; line-height:1.55; padding:6px 8px; border-radius:2px; color:var(--ink-2); }
+.gm-do{ background:rgba(44,118,82,.09); }
+.gm-avoid{ background:rgba(179,55,42,.08); }
+.gm-do em, .gm-avoid em{ display:block; font-style:normal; font-size:10px; font-weight:800; letter-spacing:.06em; margin-bottom:1px; }
+.gm-do em{ color:var(--el-mok); } .gm-avoid em{ color:var(--red); }
+.gm-toc li{ display:flex; gap:8px; align-items:baseline; padding:6px 0; border-bottom:1px dotted var(--line); font-size:12px; }
+.gm-toc li span:first-child{ flex:0 0 auto; color:var(--red); font-weight:700; min-width:40px; }
+.gm-toc-name{ flex:1; color:var(--ink-2); }
+.gm-toc em{ font-style:normal; font-weight:700; color:var(--ink); white-space:nowrap; }
+.gm-fine{ font-size:10.5px; line-height:1.6; color:var(--muted); }
+.gm-foot{ padding:10px 16px calc(12px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); background:var(--paper-3); display:grid; gap:8px; }
+.gm-price{ display:flex; flex-wrap:wrap; gap:8px; align-items:baseline; }
+.gm-price .price{ font-family:var(--font-serif); font-size:22px; font-weight:800; color:var(--red); }
+.gm-price .price small{ font-size:12px; }
+.gm-price .price-note{ font-size:11px; color:var(--muted); }
+.gm-foot .btn-primary, .gm-foot .btn-ghost{ width:100%; min-height:46px; }
+
+@media (min-width: 520px){
+  .hero-mid{ grid-template-columns:190px minmax(0,1fr); gap:16px; }
+  .gm-monthkeys{ grid-template-columns:1fr 1fr; column-gap:12px; }
+  .gm-do-avoid{ grid-template-columns:1fr 1fr; gap:10px; }
+}
+@media (max-width: 420px){
+  .guide-modal{ padding:0; align-items:flex-end; }
+  .guide-modal-panel{ max-height:92vh; border-radius:12px 12px 0 0; }
+  .hero-title{ font-size:20px; }
+  .hero-mid{ grid-template-columns:126px minmax(0,1fr); }
+  .radar-lab{ font-size:18px; }
+  .hero-stat b{ font-size:19px; }
+  .gm-head h2{ font-size:15.5px; }
+}
 </style>
 </head>
 <body>
@@ -997,6 +1111,13 @@ select option{ color:#1c1a16; background:#faf5e8; }
    ============================================================ */
 (function (global) {
   'use strict';
+
+  /* ===== 2026-12-23 v2 data: 2027 한눈에 · 62쪽 가이드 미리보기 ===== */
+  var ELEM_SHORT = ["木", "火", "土", "金", "水"];
+  var YEAR_KEYWORDS = {"비견": "主体・独立", "겁재": "競争・出費注意", "식신": "表現・実り", "상관": "挑戦・表現", "편재": "チャンス・拡大", "정재": "安定・貯蓄", "편관": "試練→成長", "정관": "名誉・責任", "편인": "集中・洞察", "정인": "学び・ご縁"};
+  var GUIDE_SAMPLE = {"toc": [["はじめに", "本書の使い方・日主の調べ方", 3], ["第1部", "2027年 丁未（ひのとひつじ）総論", 4], ["第2部", "十干別 2027年の流れ（10日主）", 7], ["第3部", "2027年 月別コアカレンダー", 28], ["第4部", "五行バランス実践法", 31], ["第5部", "22枚タロット深読みワークブック", 38], ["付録", "2027年一枚まとめ・記録ノート・案内", 61]], "part1": {"h": "Ding-Wei: the 43rd year of the sixty-year cycle", "p": "2027 is Ding-Wei (丁未) — the heavenly stem Ding (yin fire) meeting the earthly branch Wei (yin earth). It is the 43rd year of the sixty-year cycle; the previous Ding-Wei year was 1967 and the next is 2087. In Saju, the year does not begin on January 1: the Ding-Wei energy starts around Li Chun (立春, the start of spring) on February 4, 2027 and runs until early February 2028.", "page": 4}, "part3page": 28, "months": [{"pillar": "Ren-Yin · Feb 4 – Mar 5", "title": "Water and wood begin", "desc": "The year opens with Li Chun. Ren Water feeds Yin Wood: a good time for plans, learning, and planting seeds. Write the year's intentions in three sentences.", "do": "Set yearly goals, start study, make new contacts, morning walks", "avoid": "Hasty conclusions, overspending, carrying winter inertia"}, {"pillar": "Ding-Wei · Jul 7 – Aug 7", "title": "Fu-Yin month: harvest and dryness", "desc": "The month pillar repeats the year pillar. Prepared work can come to fruition, but moods, stagnation, and dryness are more likely. Pause before big decisions.", "do": "Finish and publish work, health check-up, hydration and sleep, review second-half plans", "avoid": "Impulsive contracts, moving, marriage, investments, unmanaged anger"}], "dm": {"甲": {"s": "才能を外に出して実りに変える年 — 傷官が正財を生み、言葉と企画が成果につながります。", "p": "For Jia Wood, 2027 is a 'Hurting Officer generates Wealth' year. The year stem Ding is Hurting Officer; Wei's main qi Ji is Direct Wealth. Like a tall tree flowering and then bearing fruit, the expertise, ideas, and plans you have cultivated can come out into the open, and income and reputation follow. Wei also holds Ding (Hurting Officer) and Yi (Rob Wealth), so your output may involve peers, juniors, and competition.", "t": ["Choose one piece of work to publish in spring (Mar–May) in advance", "Put quotes, contracts, and amounts in writing the same day", "When angry, answer 24 hours later"], "m": ["Tidy ideas and plans; quietly build strength", "Learning, documents, and helpful advice arrive", "Widen opportunity with peers; agree on shares", "Competition sharpens your planning and talent", "Peak expression — watch your words and content", "Results and income land; check the contract", "Busy outward activity; money and duty arrive together", "Steady income, recognition, and advancement", "Pressure and spending grow; avoid risky investment", "Official papers, credentials, and procedure help you", "Rest and study to recharge", "Year-end closing and next year's design"]}, "乙": {"s": "積み重ねが収入になる年 — 食神が偏財を生み、やわらかな実践がお金と機会に変わります。", "p": "For Yi Wood, 2027 is an 'Eating God generates Wealth' year: Ding is Eating God and Wei's main qi Ji is Indirect Wealth. A flower or vine grows flexibly with the season and bears fruit — Yi's sensitivity, warmth, and practical touch turn directly into income. Yi hidden in Wei points to shares to be divided with peers; Indirect Wealth suggests side income, projects, and new sources beyond a salary.", "t": ["Start one side-income experiment in May–July", "Track income and expenses once a week", "Bring warm color, flowers, and sunlight into daily life"], "m": ["Mentors advise and peers help you start", "Inspiration, study, and precious alone time grow", "Balance competition and collaboration; set shares", "Your voice and ideas come into view", "Active expression; a good month to present work", "Practice turns into income; watch spending", "Stable position and rules; salary and contracts", "Opportunity with pressure; stay planned", "Responsibility, recognition, and signed agreements", "Turn pressure into learning and advice", "Rest, study, and inner substance", "Sketch next year and keep the substance"]}, "丙": {"s": "光を分かち合い、熱くなりすぎない年 — 劫財と傷官が巡り、競争・表現・出費を調えます。", "p": "For Bing Fire, 2027 brings Ding as Rob Wealth and Wei's Ji as Hurting Officer. The sun meets another fire: passion doubles, and the energy flows out through Earth as visible output. Peers, rivals, and collaborators make themselves known, and the urge to speak and show things your way grows.", "t": ["Document roles and shares for partnerships", "Treat water, sleep, and rest as appointments in May–July", "Cut late-night events and use morning sunlight"], "m": ["Outside pressure meets new learning", "Official position, recognition, and papers", "Ideas turn into finished output", "Learning and peer support; vitality rises", "Peak energy — watch rivalry and spending", "Expression shows; beware overheating", "Work converts into money", "Expertise and income; check the contract", "Activity and spending both grow", "Responsibility, rules, and a turn to stability", "Rest and tidy up; don't overdo it", "Wrap up and prepare for next year"]}, "丁": {"s": "自分の光を磨いて名を残す年 — 比肩・食神で主体性と創作が育ちます。", "p": "For Ding Fire, 2027 is a Friend (Ding) and Eating God (Wei's Ji) year. Another flame sits beside you: self-direction, pride, and peer awareness sharpen, while Eating God shapes that light into calm, finished work. A candle lights the room with its own flame and, melting, fills the vessel (Earth).", "t": ["Build one signature that carries your name or style", "Agree on money and roles with peers in writing", "Work in the morning instead of at night; cut caffeine and alcohol"], "m": ["Official opportunity, papers, and helpful people", "Inspiration under pressure; guard your mind", "Learning and expression meet", "Inspiration and rivalry arrive; pace yourself", "Flame highest — watch spending and fatigue", "Your name shows; publish the work", "Words and skill turn into income", "Skill and side income; records matter", "Steady income and expression together", "Opportunity, responsibility, and contracts", "Official decisions and energy management", "Wrap up and prepare for next year"]}, "戊": {"s": "土台を固め、仲間と築く年 — 正印・劫財で学びと人が財産になります。", "p": "For Wu Earth, 2027 is Ding as Direct Resource and Wei's Ji as Rob Wealth. As firelight warms the mountain, study, documents, credentials, and senior support put down roots — and people, siblings, and peers gather on that ground to build together. Earth grows thick: trust and stability increase, but too much earth can mean stubbornness, stagnation, and silence.", "t": ["Make one qualification or course your first goal of the year", "Review partnerships, loans, and guarantees in writing before signing", "Drink water daily and walk or do cardio for 30 minutes"], "m": ["Outward activity, spending, and responsibility grow", "Steady income and official recognition", "Collaborate with peers under pressure", "Learning, recognition, and helpful documents", "Learning and support; watch overheating", "Build the base; share fairly with peers", "Make finished work with peers", "Rivalry and expression; manage emotions", "Activity and creation; manage spending", "Flexible words and opportunity", "Wealth opens; contracts and budgets", "Year-end closing and preparation"]}, "己": {"s": "自分の畑を耕し腕を磨く年 — 偏印・比肩で独学と自分の分野が伸びます。", "p": "For Ji Earth, 2027 is Ding as Indirect Resource and Wei's Ji as Friend. Sunlight falls on rich soil and the crop ripens. Indirect Resource is the drive to dig into what no one teaches you; Friend is the independence that makes it yours. A good year for a job change, starting something, deepening expertise, or studying for credentials.", "t": ["Choose one qualification or course to finish this year", "Create your own price list and standards", "After 30 minutes of thinking alone, ask someone"], "m": ["Steady work, income, and rules take shape", "Opportunity and pressure; don't overreach", "Responsibility and peers; sort out roles", "Turn pressure into learning", "Study, credentials, and support", "Focus on your field; avoid isolation", "Collaborate and express; watch spending", "Show your output and expertise", "Rivalry and expression; steady your emotions", "Skill turns into income", "Money and deals; keep records", "Closing and next year's plan"]}, "庚": {"s": "原石が鍛えられて居場所を得る年 — 正官・正印の官印相生、公式な評価と昇進の気運。", "p": "For Geng Metal, 2027 is Ding as Direct Officer and Wei's Ji as Direct Resource — Officer produces Resource, which supports the Day Master. The forge fire tempers the metal and the earth holds it. Good for exams, promotion, credentials, public service, and recognition within organizations; responsible positions may come. Yi (Direct Wealth) hidden in Wei hints at unseen results and expected reward.", "t": ["Plan exams, credentials, or promotion attempts for Feb–May", "Follow rules but put reports and agreements in writing", "Quit smoking, practice breathing, and drink water for lungs and skin"], "m": ["Ideas and side income open up", "Talent earns income", "Opportunity and documents; avoid greed", "Results and responsibility; contracts", "Busy official work; manage energy", "Promotion, credentials, and recognition", "Outside advice and peer support", "Credentials, papers, and competition", "Show your capability; avoid going it alone", "Make work with peers; watch spending", "Expression, works, and presentation", "Wrap up and design next year"]}, "辛": {"s": "精密さが磨かれて値打ちを得る年 — 偏官・偏印の殺印相生、危機を実力に変えます。", "p": "For Xin Metal, 2027 is Ding as Indirect Officer and Wei's Ji as Indirect Resource — 'Killings produce Resource.' A jewel is tempered in fire and its brilliance is set in earth. Outside pressure and exacting standards actually sharpen your skill and raise your credentials and expertise. Yi (Indirect Wealth) hidden in Wei is an unspoken opportunity or side income.", "t": ["Break big pressure into small goals and finish one at a time", "Invest time and money in a craft or credential course", "Turn screens off an hour before bed; breathe and stretch"], "m": ["Talent and income; mind your words", "Opportunity and side income; keep records", "Steady income and learning together", "Opportunity, responsibility, and contracts", "Official work and rivalry; avoid overwork", "Turn pressure into skill; steady sensitivity", "Support and credentials; balance rivalry", "Show your expertise", "Peers and papers; watch spending", "Expression, works, and collaboration", "Ideas and presentations; rest needed", "Tidy up and prepare for next year"]}, "壬": {"s": "大河が陽の光と出会い実を結ぶ年 — 正財・正官の財官双美、丁壬の合で人を通じて機会が来ます。", "p": "For Ren Water, 2027 pairs Ding (Direct Wealth) with Wei's Ji (Direct Officer) — wealth and office together. Moreover, Ren and Ding combine (丁壬合): as the sea holds sunlight and gleams on its surface, money and position arrive through people, bonds, and contracts. Yi (Hurting Officer) hidden in Wei says words, ideas, and expression are the tools of that process.", "t": ["Review contract terms for three days before deciding", "Talk finances and goals with your partner this year", "Protect Water energy with sleep, hydration, and warm baths"], "m": ["Peers, ideas, and the year's start", "Rivalry and expression; mind your words", "Planning and responsibility together", "Talent and income; avoid greed", "Wealth opens wide; manage spending", "Opportunity for contracts, promotion, marriage", "Turn duty and pressure into learning", "Official recognition and credentials", "Advice and planning; do not hurry", "Support, peers, and recovery", "Drive peaks; watch overwork and rivalry", "Closing and next year's design"]}, "癸": {"s": "露が土を潤し花を咲かせる年 — 偏財・偏官で機会と責任が共に来て、食神がそれを調えます。", "p": "For Gui Water, 2027 brings Ding as Indirect Wealth and Wei's Ji as Indirect Officer. As gentle rain moistens dry soil and wakes the seed, unexpected opportunities, side income, and movement appear together with pressure and change. Yi (Eating God) hidden in Wei is the way to handle them: through expression and skill.", "t": ["Pick at most three new opportunities and focus", "Set automatic savings and a budget to stop leaks", "Meditate 10 minutes daily and warm your body with warm water"], "m": ["Peers and expression; watch spending", "Your own voice and talent grow", "Skill and responsibility arrive together", "Steady income and skill on display", "Wealth is active; watch spending", "Opportunity and responsibility at once", "Official recognition and credentials", "Turn pressure into craft and expertise", "Support, papers, and promotion", "Advice and rivalry; manage energy", "Drive and rivalry peak; avoid overwork", "Wrap up and prepare for next year"]}}};
+  var L10N = {"brandName": "Unsecheop", "cardSub": "四柱推命 · 今日の運勢", "heroTitle": "2027年 一目まとめ", "heroKicker": "日", "kwLabel": "2027 キーワード", "bestLabel": "追い風の月", "worstLabel": "守りたい月", "stat2027": "2027年 総運", "statToday": "今日の運勢", "statSupport": "日主を助ける気", "pts": "点", "radarTitle": "五行バランス", "cardRadar": "五行のバランス", "teaser": "無料の命式で「いつ」はわかります。<b>その月に何を動かし、何を守るか</b>は、62ページガイドの十二か月表と月別カレンダーが教えてくれます。", "ctaHero": "その月に何をするか見る →", "badgeBalance": "補う ", "pvBtn": "62ページガイドの実物3ページを試し読み", "pvBtnTag": "無料", "pvHint": "目次だけでなく本文そのまま — 第1部総論・あなたの日主の章・第3部の月別カレンダー。", "pvKicker": "2027 In-Depth Guide · 62ページPDF · 試し読み", "pvTitle": "買う前に、実物の本文3ページを読んでください", "pvClose": "プレビューを閉じる", "pvPart1": "第1部 · 2027年 丁未の総論", "pvPart1More": "…続く本文は第1部3ページに収録されています。", "pvPart2": "第2部 · あなたの日主の章", "pvMyDm": "日主の章を試し読み", "pvTips": "2027年の実践3つ", "pvMonthKeys": "十二か月の一行ガイド（立春から）", "pvPart3": "第3部 · 2027年 月別コアカレンダー", "pvCalTitle": "月別カレンダー実物見本 — 2か月分", "pvDo": "して良いこと", "pvAvoid": "避けたいこと", "pvCalMore": "残り10か月分の「して良いこと・避けたいこと」も第3部にすべて収録。", "pvTocTitle": "全体の目次とページ数", "pvPriceNote": "2027 In-Depth Guide · 62ページPDF · 英語版＋韓国語版 · 即時ダウンロード", "priceHtml": "¥780<small>（約$4.99）</small>", "pvBuy": "62ページガイドを購入 — $4.99", "pvClose2": "閉じて無料鑑定に戻る", "pvNote": "以下は英語版ガイド（62ページ）の実本文からの抜粋です。ガイド本編は英語版＋韓国語版でお届けします。日主の総評・最初の段落・実践3つ・十二か月キーも本文そのままです。", "fpFree": "無料鑑定", "fpPaid": "62ページガイド", "fpRows": [["2027年の大きな流れ・月別スコア", "十二か月の通変星表＋毎月の「して良いこと・避けたいこと」"], ["日主の一行性質", "あなたの日主の章 — 総評・強弱別の助言・実践3つ"], ["五行の数・補う五行", "不足する五行の7日・30日実践プラン"], ["今日のタロット3枚", "22枚タロットワークブック・スプレッド3種"]], "fpCaption": "まず無料鑑定でよく見て、もっと深く知りたいときだけ。", "mLabels": ["2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月", "1月"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "Unsecheop — 二十四節気・四柱推命・今日の運勢", "cardFooter2": "あなたの日主は？ 無料で見る → go4910-dev.github.io/unsecheop/ja/", "cardTagline": "いつも手元に置く、あなたの四柱帖 · Unsecheop", "cYou": "本人", "cHourUnknown": "時刻不明", "cTodayLabel": "今日の運勢", "cWealth": "財運", "cLove": "恋愛", "cCareer": "仕事", "cColor": "ラッキーカラー", "cNum": "数字", "cDir": "方位", "cTime": "時間", "cSupport": "補う五行", "upLabel": "正位置", "revLabel": "逆位置", "tarotSaveBtn": "タロットカード画像を保存", "tarotCardSub": "今日のタロット3枚", "tarotReading": "今日のタロット一言", "tarotHint": "心の中の問いをひとつ思い浮かべ、過去・現在・助言の三枚として読んでみてください。", "tarotFooter1": "Unsecheop — 今日のタロット3枚", "tarotFooter2": "今日のタロットを引く → go4910-dev.github.io/unsecheop/ja/", "tarotDisclaimer": "参考・娯楽用のコンテンツです", "tarotSaved": "タロットカード画像を保存しました", "tarotSaveFail": "画像を作れませんでした。テキストコピーをご利用ください", "tarotSaveBlocked": "画像の保存がブロックされています。テキストコピーをご利用ください"};
+  /* ===== 2026-12-23 v2 data end ===== */
 
   /* ---------- small helpers ---------- */
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
@@ -2258,6 +2379,11 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<li><span>第5部</span> 22枚タロット深読みワークブック — 大アルカナ・3種のスプレッド <em>23p</em></li>' +
       '<li><span>付録</span> 2027年一枚まとめ・タロット記録ノート <em>2p</em></li>' +
       '</ul>' +
+      '<div class="preview-cta">' +
+      '<button class="btn-ghost btn-preview-guide" type="button" id="btn-preview-guide">' +
+      esc(L10N.pvBtn) + '<span class="pv-tag">' + esc(L10N.pvBtnTag) + '</span></button>' +
+      '<p class="pv-hint">' + esc(L10N.pvHint) + '</p>' +
+      '</div>' +
       '<ul class="premium-benefits">' +
       '<li><b>' + dm + 'の章</b> — 2027年の総評、強弱に応じた助言、実行3つ、十二か月の十神表</li>' +
       '<li><b>月別コアカレンダー</b> — 立春から十二か月、毎月「して良いこと・避けたいこと」</li>' +
@@ -2270,13 +2396,183 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<p class="premium-fit"><b>こんな方には向きません。</b> 1対1の鑑定や、未来を断定する言葉を求める方。追加の開運グッズや高額な案内はありません。</p>' +
       '<button class="btn-primary" type="button" id="btn-premium">有料レポートの中身を見る</button>' +
       '<div class="premium-detail" id="premium-detail" hidden>' +
+      freePaidTable() +
       '<p>62ページのPDF「2027 Four Pillars & Tarot In-Depth Guide」に、日主別の2027年月別の流れ、五行バランスの実践法、22枚のタロットワークブックを収録しています。ご購入後すぐにダウンロードできます。まずは第2部の<b>' + dm + 'の章</b>を開き、十二か月表を第3部の月別カレンダーと並べてお使いください。</p>' +
       '<p class="ph-note">英語版（62ページ）に、韓国語版の完全版PDFをボーナスとして同梱しています。</p>' +
       '<a class="btn-ghost" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">2027 In-Depth Guide PDF を購入 — $4.99</a>' +
       '<p class="pd-fine">デジタル商品ですので、ダウンロード後の単純な返品はお受けできません。ファイルが開けない場合は購入レシートに返信してください。すぐに対応します。</p>' +
       '<p class="pd-note">四柱推命とタロットは自己理解と計画のための参考であり、未来を断定するものではありません。医療・法律・金銭の判断の根拠にはしないでください。</p>' +
       '</div>' +
+      '</article>' + renderGuidePreview(calc);
+  }
+
+  /* ============================================================
+     2026-12-23 v2 — 2027 한눈에 히어로 · 62쪽 가이드 미리보기
+     ============================================================ */
+  function yearBadges(calc) {
+    var y = calc.sewoon.years[1];
+    var out = [];
+    out.push('2027 ' + y.ganji);
+    var ks = YEAR_KEYWORDS[y.stemGod] || '';
+    if (ks) out.push(ks);
+    var kb = YEAR_KEYWORDS[y.branchGod] || '';
+    if (kb && kb !== ks) out.push(kb);
+    if (y.tier && y.tier.short) out.push(y.tier.short);
+    out.push(L10N.badgeBalance + ELEM_SHORT[calc.useful]);
+    return out;
+  }
+  function elemRadarSvg(counts) {
+    var maxC = Math.max.apply(null, counts); if (maxC < 1) maxC = 1;
+    var cx = 130, cy = 100, R = 62;
+    var ang = [-90, -18, 54, 126, 198];
+    function ptAt(i, r) {
+      var a = ang[i] * Math.PI / 180;
+      return [Math.round((cx + r * Math.cos(a)) * 10) / 10, Math.round((cy + r * Math.sin(a)) * 10) / 10];
+    }
+    function polyStr(scale) {
+      var arr = [];
+      for (var i = 0; i < 5; i++) { var q = ptAt(i, R * scale); arr.push(q[0] + ',' + q[1]); }
+      return arr.join(' ');
+    }
+    var aria = L10N.radarTitle + ' — ' + ELEM_SHORT.map(function (k, i) { return k + ' ' + counts[i]; }).join(', ');
+    var h = '<svg class="radar-svg" viewBox="0 0 260 190" role="img" aria-label="' + esc(aria) + '">';
+    [0.33, 0.66, 1].forEach(function (sc) {
+      h += '<polygon points="' + polyStr(sc) + '" fill="none" stroke="var(--line-strong)" stroke-width="' + (sc === 1 ? '1' : '0.7') + '" opacity="' + (sc === 1 ? '0.85' : '0.45') + '"/>';
+    });
+    for (var i = 0; i < 5; i++) {
+      var e = ptAt(i, R);
+      h += '<line x1="' + cx + '" y1="' + cy + '" x2="' + e[0] + '" y2="' + e[1] + '" stroke="var(--line)" stroke-width="0.8"/>';
+    }
+    var dp = [];
+    for (var k = 0; k < 5; k++) {
+      var q = ptAt(k, R * Math.max(0.14, counts[k] / maxC));
+      dp.push(q[0] + ',' + q[1]);
+    }
+    h += '<polygon points="' + dp.join(' ') + '" fill="rgba(179,55,42,0.18)" stroke="var(--red)" stroke-width="2" stroke-linejoin="round"/>';
+    for (var k2 = 0; k2 < 5; k2++) {
+      var q2 = ptAt(k2, R * Math.max(0.14, counts[k2] / maxC));
+      h += '<circle cx="' + q2[0] + '" cy="' + q2[1] + '" r="3" fill="var(--red)"/>';
+    }
+    var labs = [[130, 24], [224, 72], [186, 172], [74, 172], [36, 72]];
+    for (var j = 0; j < 5; j++) {
+      h += '<text x="' + labs[j][0] + '" y="' + labs[j][1] + '" text-anchor="middle" class="radar-lab el' + j + '">' + esc(ELEM_SHORT[j]) + ' ' + counts[j] + '</text>';
+    }
+    h += '</svg>';
+    return h;
+  }
+  function renderHero(calc) {
+    var c = calc;
+    var stem = c.profile.stem;
+    var y27 = c.sewoon.years[1];
+    var gs = GUIDE_SAMPLE.dm[GAN[c.dayStem]];
+    var sum = gs && gs.s ? gs.s : '';
+    var best = c.sewoon.bestOverall.map(function (m) { return m.full; }).join(' · ');
+    var worst = c.sewoon.worstOverall.map(function (m) { return m.full; }).join(' · ');
+    var bArr = yearBadges(c);
+    var badges = '';
+    for (var i = 0; i < bArr.length; i++) {
+      var cls = 'kw-badge';
+      if (i === 0) cls += ' kw-year';
+      if (i === bArr.length - 1) cls += ' kw-el';
+      badges += '<span class="' + cls + '">' + esc(bArr[i]) + '</span>';
+    }
+    return '<article class="paper-card hero-card" id="card-hero">' +
+      '<div class="hero-head">' +
+        '<div class="hero-head-text">' +
+          '<p class="hero-kicker">' + esc(L10N.heroTitle) + ' · ' + c.dayGanji + esc(L10N.heroKicker) + '</p>' +
+          '<h2 class="hero-title">' + esc(stem.title) + '</h2>' +
+          (sum ? '<p class="hero-sum">' + esc(sum) + '</p>' : '') +
+        '</div>' +
+        '<div class="hero-seal" aria-hidden="true"><span>' + GAN[c.dayStem] + '</span><small>' + esc(ELEM_SHORT[GAN_ELEM[c.dayStem]]) + '</small></div>' +
+      '</div>' +
+      '<p class="hero-badge-label">' + esc(L10N.kwLabel) + '</p>' +
+      '<div class="hero-badges">' + badges + '</div>' +
+      '<div class="hero-mid">' +
+        '<figure class="hero-radar">' + elemRadarSvg(c.counts) + '<figcaption>' + esc(L10N.radarTitle) + '</figcaption></figure>' +
+        '<div class="hero-stats">' +
+          '<div class="hero-stat"><span>' + esc(L10N.stat2027) + '</span><b>' + y27.overall + '<small>' + esc(L10N.pts) + '</small></b><em class="tier ' + y27.tier.cls + '">' + esc(y27.tier.short) + '</em></div>' +
+          '<div class="hero-stat"><span>' + esc(L10N.statToday) + '</span><b>' + c.today.overall + '<small>' + esc(L10N.pts) + '</small></b><em class="tier ' + c.today.tier.cls + '">' + esc(c.today.tier.short) + '</em></div>' +
+          '<div class="hero-stat"><span>' + esc(L10N.statSupport) + '</span><b>' + c.strength.pct + '<small>%</small></b><em>' + esc(c.strength.label) + '</em></div>' +
+        '</div>' +
+      '</div>' +
+      '<div class="hero-months">' +
+        '<div class="hm hm-best"><span>' + esc(L10N.bestLabel) + '</span><b>' + esc(best) + '</b></div>' +
+        '<div class="hm hm-worst"><span>' + esc(L10N.worstLabel) + '</span><b>' + esc(worst) + '</b></div>' +
+      '</div>' +
+      '<p class="hero-teaser">' + L10N.teaser + '</p>' +
+      '<button class="btn-ghost hero-cta" type="button" id="btn-hero-premium">' + esc(L10N.ctaHero) + '</button>' +
       '</article>';
+  }
+  function freePaidTable() {
+    var rows = L10N.fpRows.map(function (r) {
+      return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td></tr>';
+    }).join('');
+    return '<table class="free-paid"><caption class="fp-caption">' + esc(L10N.fpCaption) + '</caption>' +
+      '<thead><tr><th>' + esc(L10N.fpFree) + '</th><th>' + esc(L10N.fpPaid) + '</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody></table>';
+  }
+  function renderGuidePreview(calc) {
+    var GS = GUIDE_SAMPLE;
+    if (!GS) return '';
+    var dm = GS.dm[GAN[calc.dayStem]] || GS.dm[GAN[0]];
+    var tocHtml = GS.toc.map(function (r) {
+      return '<li><span>' + esc(r[0]) + '</span><span class="gm-toc-name">' + esc(r[1]) + '</span><em>p.' + r[2] + '</em></li>';
+    }).join('');
+    var tipsHtml = (dm.t || []).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+    var mkeysHtml = (dm.m || []).map(function (k, i) { return '<span><b>' + esc(L10N.mLabels[i]) + '</b>' + esc(k) + '</span>'; }).join('');
+    var monthsHtml = (GS.months || []).map(function (m) {
+      return '<div class="gm-month">' +
+        '<div class="gm-month-head"><b>' + esc(m.pillar) + '</b><span>' + esc(m.title) + '</span></div>' +
+        '<p>' + esc(m.desc) + '</p>' +
+        '<div class="gm-do-avoid">' +
+          '<div class="gm-do"><em>' + esc(L10N.pvDo) + '</em>' + esc(m.do) + '</div>' +
+          '<div class="gm-avoid"><em>' + esc(L10N.pvAvoid) + '</em>' + esc(m.avoid) + '</div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+    return '<div class="guide-modal" id="guide-modal" hidden role="dialog" aria-modal="true" aria-labelledby="guide-modal-title">' +
+      '<div class="guide-modal-backdrop" id="guide-modal-backdrop"></div>' +
+      '<div class="guide-modal-panel" role="document">' +
+        '<header class="gm-head">' +
+          '<div><p class="gm-kicker">' + esc(L10N.pvKicker) + '</p><h2 id="guide-modal-title">' + esc(L10N.pvTitle) + '</h2></div>' +
+          '<button class="gm-close" type="button" id="btn-preview-close" aria-label="' + esc(L10N.pvClose) + '">×</button>' +
+        '</header>' +
+        '<div class="gm-body">' +
+          '<section class="gm-page">' +
+            '<div class="gm-page-meta"><span>' + esc(L10N.pvPart1) + '</span><span>p.' + GS.part1.page + '</span></div>' +
+            '<h3>' + esc(GS.part1.h) + '</h3>' +
+            '<p>' + esc(GS.part1.p) + '</p>' +
+            '<p class="gm-more">' + esc(L10N.pvPart1More) + '</p>' +
+          '</section>' +
+          '<section class="gm-page gm-page-dm">' +
+            '<div class="gm-page-meta"><span>' + esc(L10N.pvPart2) + '</span><span>p.7–27</span></div>' +
+            '<h3>' + esc(GAN[calc.dayStem] + ' ' + L10N.pvMyDm) + '</h3>' +
+            '<p class="gm-summary">' + esc(dm.s) + '</p>' +
+            '<p>' + esc(dm.p) + '</p>' +
+            '<h4>' + esc(L10N.pvTips) + '</h4>' +
+            '<ol class="gm-tips">' + tipsHtml + '</ol>' +
+            '<h4>' + esc(L10N.pvMonthKeys) + '</h4>' +
+            '<div class="gm-monthkeys">' + mkeysHtml + '</div>' +
+          '</section>' +
+          '<section class="gm-page">' +
+            '<div class="gm-page-meta"><span>' + esc(L10N.pvPart3) + '</span><span>p.' + GS.part3page + '</span></div>' +
+            '<h3>' + esc(L10N.pvCalTitle) + '</h3>' +
+            monthsHtml +
+            '<p class="gm-more">' + esc(L10N.pvCalMore) + '</p>' +
+          '</section>' +
+          '<section class="gm-page gm-toc">' +
+            '<h3>' + esc(L10N.pvTocTitle) + '</h3>' +
+            '<ul class="gm-toc">' + tocHtml + '</ul>' +
+          '</section>' +
+          '<p class="gm-fine">' + esc(L10N.pvNote) + '</p>' +
+        '</div>' +
+        '<footer class="gm-foot">' +
+          '<div class="gm-price"><span class="price">' + L10N.priceHtml + '</span><span class="price-note">' + esc(L10N.pvPriceNote) + '</span></div>' +
+          '<a class="btn-primary" id="preview-buy-link" href="' + esc(L10N.gumroad) + '" target="_blank" rel="noopener">' + esc(L10N.pvBuy) + '</a>' +
+          '<button class="btn-ghost" type="button" id="btn-preview-close2">' + esc(L10N.pvClose2) + '</button>' +
+        '</footer>' +
+      '</div>' +
+    '</div>';
   }
 
   function renderShareCard() {
@@ -2388,6 +2684,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '</article>';
 
     return [
+      renderHero(c),
       chartCard,
       '<div class="two-col">' + elemCard + sipCard + '</div>',
       selfCard,
@@ -2443,6 +2740,7 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<div class="tarot-summary"><h3>今日のタロットを一言で</h3><p>' + summary + '</p></div>' +
       '<div class="share-row" style="margin-top:12px">' +
       '<button class="btn-ghost" type="button" id="btn-copy-tarot">タロットの鑑定をコピー</button>' +
+      '<button class="btn-ghost" type="button" id="btn-save-tarot-card">' + esc(L10N.tarotSaveBtn) + '</button>' +
       '<button class="btn-ghost" type="button" id="tarot-reset2">もう一度引く</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy-tarot" hidden></div>';
@@ -2467,7 +2765,8 @@ select option{ color:#1c1a16; background:#faf5e8; }
     computePillarsCore: computePillarsCore, computeSaju: computeSaju, evalFlow: evalFlow, tierOf: tierOf,
     dateGanji: dateGanji, getToday: getToday, getKstToday: getKstToday, kstString: kstString, tzString: tzString, fmtTz: fmtTz,
     drawTarot: drawTarot, tarotShareText: tarotShareText,
-    renderSaju: renderSaju, renderTarotBoard: renderTarotBoard, renderTarotReading: renderTarotReading
+    renderSaju: renderSaju, renderTarotBoard: renderTarotBoard, renderTarotReading: renderTarotReading,
+    L10N: L10N, GUIDE_SAMPLE: GUIDE_SAMPLE, ELEM_SHORT: ELEM_SHORT, yearBadges: yearBadges
   };
   global.SJ = SJ;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -2711,6 +3010,21 @@ select option{ color:#1c1a16; background:#faf5e8; }
     }
   }
 
+  /* ---------- 2026-12-23 v2: 62쪽 가이드 미리보기 모달 ---------- */
+  function openGuidePreview() {
+    var m = $('guide-modal');
+    if (!m) return;
+    m.hidden = false;
+    try { if (document.body && document.body.classList) document.body.classList.add('modal-open'); } catch (e) { /* noop */ }
+    try { var c = $('btn-preview-close'); if (c && c.focus) c.focus(); } catch (e2) { /* noop */ }
+  }
+  function closeGuidePreview() {
+    var m = $('guide-modal');
+    if (!m) return;
+    m.hidden = true;
+    try { if (document.body && document.body.classList) document.body.classList.remove('modal-open'); } catch (e) { /* noop */ }
+    try { var b = $('btn-preview-guide'); if (b && b.focus) b.focus(); } catch (e2) { /* noop */ }
+  }
   function bindResultEvents(calc) {
     var copyBtn = $('btn-copy-saju');
     if (copyBtn) copyBtn.addEventListener('click', function () {
@@ -2747,6 +3061,22 @@ select option{ color:#1c1a16; background:#faf5e8; }
         toast('ここに決済リンクを設定すると、この場所から支払いが始まります。');
       }
     });
+    var pvBtn = $('btn-preview-guide');
+    if (pvBtn) pvBtn.addEventListener('click', function () { openGuidePreview(); });
+    var pvCl = $('btn-preview-close');
+    if (pvCl) pvCl.addEventListener('click', function () { closeGuidePreview(); });
+    var pvCl2 = $('btn-preview-close2');
+    if (pvCl2) pvCl2.addEventListener('click', function () { closeGuidePreview(); });
+    var pvBk = $('guide-modal-backdrop');
+    if (pvBk) pvBk.addEventListener('click', function () { closeGuidePreview(); });
+    var heroBtn = $('btn-hero-premium');
+    if (heroBtn) heroBtn.addEventListener('click', function () {
+      var card = $('card-premium');
+      if (card && card.scrollIntoView) {
+        try { card.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { /* noop */ }
+      }
+    });
+
   }
 
   /* ---------- copy · share text ---------- */
@@ -2819,26 +3149,32 @@ select option{ color:#1c1a16; background:#faf5e8; }
     while (t.length > 1 && ctx.measureText(t + '…').width > maxW) t = t.slice(0, -1);
     return t + '…';
   }
-  function wrapText(ctx, text, x, y, maxW, lineH, maxLines) {
-    var raw = String(text);
-    var tokens = raw.match(/[A-Za-z0-9\u00a5$%.,:'\u2019\-]+|\s+|[^\s]/g) || [];
-    var lines = [], cur = '';
-    var noHead = '、。，．・：；？！）」』】〉》…ーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮ';
-    for (var i = 0; i < tokens.length; i++) {
-      var tk = tokens[i];
-      if (/^\s+$/.test(tk) && !cur) continue;
-      var test = cur + tk;
-      if (ctx.measureText(test).width > maxW && cur) {
-        if (noHead.indexOf(tk) >= 0 && ctx.measureText(test).width <= maxW + 12) { cur = test; continue; }
-        lines.push(cur);
-        cur = tk.replace(/^\s+/, '');
-        if (lines.length === maxLines) break;
-      } else {
-        cur = test;
+  function wrapLines(ctx, text, maxW, maxLines) {
+    var words = String(text).split(/\s+/), lines = [], cur = '';
+    function pushLong(word) {
+      var buf = '';
+      for (var j = 0; j < word.length; j++) {
+        var cj = word.charAt(j);
+        if (ctx.measureText(buf + cj).width > maxW && buf) { lines.push(buf); buf = cj; }
+        else buf += cj;
       }
+      cur = buf;
+    }
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i];
+      if (!w) continue;
+      var cand = cur ? cur + ' ' + w : w;
+      if (ctx.measureText(cand).width <= maxW) { cur = cand; continue; }
+      if (cur) { lines.push(cur); cur = ''; }
+      if (ctx.measureText(w).width <= maxW) cur = w; else pushLong(w);
+      if (lines.length >= maxLines) break;
     }
     if (lines.length < maxLines && cur) lines.push(cur);
-    var hadMore = lines.length === maxLines && (lines.join('').length < raw.replace(/\s+/g, '').length);
+    return lines.slice(0, maxLines);
+  }
+  function wrapText(ctx, text, x, y, maxW, lineH, maxLines) {
+    var lines = wrapLines(ctx, text, maxW, maxLines);
+    var hadMore = lines.length === maxLines && lines.join(' ').length < String(text).length - 2;
     for (var l = 0; l < lines.length; l++) {
       var s = (l === lines.length - 1 && hadMore) ? fitText(ctx, lines[l] + '…', maxW) : lines[l];
       ctx.fillText(s, x, y + l * lineH);
@@ -2846,15 +3182,30 @@ select option{ color:#1c1a16; background:#faf5e8; }
     return lines.length;
   }
 
+  function drawWrappedCentered(ctx, text, cx, y, maxW, lineH, maxLines) {
+    var lines = wrapLines(ctx, text, maxW, maxLines);
+    var hadMore = lines.length === maxLines && lines.join(' ').length < String(text).length - 2;
+    ctx.textAlign = 'center';
+    for (var l = 0; l < lines.length; l++) {
+      var s = (l === lines.length - 1 && hadMore) ? fitText(ctx, lines[l] + '…', maxW) : lines[l];
+      ctx.fillText(s, cx, y + l * lineH);
+    }
+    ctx.textAlign = 'left';
+    return lines.length;
+  }
+
+
   function drawShareCard(c) {
     var W = 540, H = 800, DPR = 2;
     var cv = document.createElement('canvas');
-    cv.width = W * DPR; cv.height = H * DPR; // 1080 × 1600 PNG
+    cv.width = W * DPR; cv.height = H * DPR;   // 1080 × 1600 PNG
     var ctx = cv.getContext('2d');
     if (!ctx) throw new Error('canvas unavailable');
     ctx.scale(DPR, DPR);
-    var serif = '"Noto Serif JP","Yu Mincho","Hiragino Mincho ProN","Georgia",serif';
-    var sans = '"Noto Sans JP","Yu Gothic","Hiragino Kaku Gothic ProN","Segoe UI",sans-serif';
+    var L = S.L10N || {};
+    var serif = '"Hahmlet","Nanum Myeongjo","Noto Serif KR","Batang",serif';
+    var sans = 'Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    var ES = S.ELEM_SHORT || S.ELEM_KO;
 
     ctx.fillStyle = '#f4ecda'; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = 'rgba(120,95,50,0.05)'; ctx.lineWidth = 1;
@@ -2862,19 +3213,32 @@ select option{ color:#1c1a16; background:#faf5e8; }
     ctx.strokeStyle = '#1c1a16'; ctx.lineWidth = 2.5; ctx.strokeRect(16, 16, W - 32, H - 32);
     ctx.strokeStyle = '#b28a3c'; ctx.lineWidth = 1; ctx.strokeRect(24, 24, W - 48, H - 48);
 
-    // seal + title
-    ctx.fillStyle = '#b3372a'; roundRect(ctx, 40, 40, 46, 46, 5); ctx.fill();
-    ctx.fillStyle = '#fdf3df'; ctx.font = '700 26px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    ctx.fillText('運', 63, 64);
+    // 인장 + 제목
+    ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, 34, 44, 44, 5); ctx.fill();
+    ctx.fillStyle = '#fdf3df'; ctx.font = '700 25px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('運', 60, 57);
     ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
-    ctx.fillStyle = '#1c1a16'; ctx.font = '800 30px ' + serif; ctx.fillText('Unsecheop', 100, 71);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText('四柱推命 · 今日の運勢', 101, 89);
-    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(c.today.dateStr, W - 40, 62);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(c.today.ganji + '日 · ' + S.godShort(c.today.stemGod), W - 40, 81);
-    line(ctx, 40, 108, W - 40, 108, '#b28a3c', 1);
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 29px ' + serif; ctx.fillText(L.brandName || '', 94, 64);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.cardSub || '', 95, 82);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(c.today.dateStr, W - 38, 56);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(c.today.ganji + '日 · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 38, 75);
+    line(ctx, 38, 94, W - 38, 94, '#b28a3c', 1);
 
-    // four pillars chart
-    var x0 = 40, gap = 10, bw = (W - 80 - gap * 3) / 4, by = 122, bh = 200;
+    // 히어로 헤드라인: 일간 아키타입 + 2027 한 줄 총평
+    ctx.textAlign = 'left';
+    ctx.fillStyle = '#b3372a'; ctx.font = '700 10px ' + sans;
+    ctx.fillText('2027 · ' + c.dayGanji + (L.heroKicker || ''), 38, 113);
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 20px ' + serif;
+    ctx.fillText(fitText(ctx, c.profile.stem.title, W - 76), 38, 137);
+    var gs = S.GUIDE_SAMPLE && S.GUIDE_SAMPLE.dm ? S.GUIDE_SAMPLE.dm[S.GAN[c.dayStem]] : null;
+    if (gs && gs.s) {
+      ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
+      wrapText(ctx, gs.s, 38, 156, W - 76, 15.5, 2);
+    }
+    line(ctx, 38, 190, W - 38, 190, '#cdbc95', 1);
+
+    // 명식표 네 기둥
+    var x0 = 38, gap = 9, bw = (W - 76 - gap * 3) / 4, by = 198, bh = 178;
     for (var i = 0; i < 4; i++) {
       var it = c.chartList[i];
       var bx = x0 + i * (bw + gap);
@@ -2886,93 +3250,256 @@ select option{ color:#1c1a16; background:#faf5e8; }
       roundRect(ctx, bx, by, bw, bh, 4); ctx.stroke();
       var cx = bx + bw / 2;
       ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-      ctx.fillStyle = '#766b58'; ctx.font = '600 11px ' + serif;
-      ctx.fillText(it.label, cx, by + 20);
+      ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
+      ctx.fillText(it.label, cx, by + 18);
       if (isDay) {
-        ctx.fillStyle = '#b3372a'; roundRect(ctx, bx + bw - 28, by + 6, 22, 14, 2); ctx.fill();
-        ctx.fillStyle = '#fdf3df'; ctx.font = '700 9px ' + sans; ctx.fillText('本人', bx + bw - 17, by + 16.5);
+        ctx.fillStyle = '#b3372a'; roundRect(ctx, bx + bw - 25, by + 5, 20, 13, 2); ctx.fill();
+        ctx.fillStyle = '#fdf3df'; ctx.font = '700 8.5px ' + sans; ctx.fillText(L.cYou || '', bx + bw - 15, by + 14.5);
       }
       if (it.empty) {
-        ctx.fillStyle = '#a3987e'; ctx.font = '700 34px ' + serif;
-        ctx.fillText('時', cx, by + 100);
-        ctx.font = '500 10px ' + sans; ctx.fillText('時刻不明', cx, by + 126);
+        ctx.fillStyle = '#a3987e'; ctx.font = '700 30px ' + serif;
+        ctx.fillText('時', cx, by + 92);
+        ctx.font = '500 9.5px ' + sans; ctx.fillText(L.cHourUnknown || '', cx, by + 112);
         continue;
       }
       var se = S.GAN_ELEM[it.stem], be = S.ZHI_ELEM[it.branch];
       ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, it.stemGod, bw - 8), cx, by + 40);
-      ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 44px ' + serif;
-      ctx.fillText(S.GAN[it.stem], cx, by + 86);
+      ctx.fillText(fitText(ctx, S.godShort(it.stemGod), bw - 6), cx, by + 36);
+      ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 40px ' + serif;
+      ctx.fillText(S.GAN[it.stem], cx, by + 78);
+      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
+      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 93);
+      line(ctx, bx + 10, by + 102, bx + bw - 10, by + 102, '#d6c8a5', 1);
       ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 102);
-      line(ctx, bx + 12, by + 112, bx + bw - 12, by + 112, '#d6c8a5', 1);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 8), cx, by + 126);
-      ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 44px ' + serif;
-      ctx.fillText(S.ZHI[it.branch], cx, by + 170);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 184);
+      ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 6), cx, by + 116);
+      ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 40px ' + serif;
+      ctx.fillText(S.ZHI[it.branch], cx, by + 158);
+      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
+      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 172);
     }
 
-    // balance of the five elements
-    var ey = 352;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#1c1a16'; ctx.font = '700 16px ' + serif;
-    ctx.fillText('五行のバランス', 40, ey);
+    // 오행 레이더 + 가로 막대
     var maxC = Math.max.apply(null, c.counts); if (maxC < 1) maxC = 1;
-    var colW = (W - 80) / 5;
-    for (var e = 0; e < 5; e++) {
-      var ex = 40 + e * colW;
-      ctx.fillStyle = EL_COLORS[e]; ctx.font = '700 13.5px ' + serif;
-      ctx.fillText(S.ELEM_KO[e] + ' ' + S.ELEM_HANJA[e], ex + 2, ey + 22);
-      ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 12px ' + sans;
-      ctx.fillText(String(c.counts[e]), ex + colW - 12, ey + 22);
-      ctx.textAlign = 'left';
-      ctx.fillStyle = '#e6dcc4'; roundRect(ctx, ex + 2, ey + 30, colW - 14, 8, 4); ctx.fill();
-      var fw = Math.round((colW - 14) * c.counts[e] / maxC);
-      if (fw > 0) { ctx.fillStyle = EL_COLORS[e]; roundRect(ctx, ex + 2, ey + 30, fw, 8, 4); ctx.fill(); }
+    var cX = 92, cY = 448, R = 34;
+    var ang = [-90, -18, 54, 126, 198];
+    var rpt = function (i, r) { var a = ang[i] * Math.PI / 180; return [cX + r * Math.cos(a), cY + r * Math.sin(a)]; };
+    var ring = function (scale) {
+      ctx.beginPath();
+      for (var k = 0; k < 5; k++) { var p = rpt(k, R * scale); if (k === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); }
+      ctx.closePath(); ctx.stroke();
+    };
+    ctx.strokeStyle = '#cdbc95'; ctx.lineWidth = 0.9; ring(1);
+    ctx.strokeStyle = '#ded0ae'; ctx.lineWidth = 0.7; ring(0.66); ring(0.33);
+    for (var ai = 0; ai < 5; ai++) { var pe = rpt(ai, R); line(ctx, cX, cY, pe[0], pe[1], '#d6c8a5', 0.8); }
+    ctx.beginPath();
+    for (var di = 0; di < 5; di++) {
+      var pr = rpt(di, R * Math.max(0.14, c.counts[di] / maxC));
+      if (di === 0) ctx.moveTo(pr[0], pr[1]); else ctx.lineTo(pr[0], pr[1]);
+    }
+    ctx.closePath();
+    ctx.fillStyle = 'rgba(179,55,42,0.20)'; ctx.fill();
+    ctx.strokeStyle = '#b3372a'; ctx.lineWidth = 1.8; ctx.stroke();
+    for (var ci = 0; ci < 5; ci++) {
+      var pc = rpt(ci, R * Math.max(0.14, c.counts[ci] / maxC));
+      ctx.fillStyle = '#b3372a'; roundRect(ctx, pc[0] - 2.3, pc[1] - 2.3, 4.6, 4.6, 2.3); ctx.fill();
+    }
+    var llab = [[cX, cY - R - 8], [cX + 47, cY - 12], [cX + 30, cY + R + 11], [cX - 30, cY + R + 11], [cX - 47, cY - 12]];
+    for (var li = 0; li < 5; li++) {
+      ctx.textAlign = 'center'; ctx.fillStyle = EL_COLORS[li]; ctx.font = '700 8.5px ' + sans;
+      ctx.fillText(ES[li] + ' ' + c.counts[li], llab[li][0], llab[li][1]);
+    }
+    var rx0 = 164, rx1 = W - 38;
+    ctx.textAlign = 'left'; ctx.fillStyle = '#1c1a16'; ctx.font = '700 13px ' + serif;
+    ctx.fillText(L.cardRadar || L.radarTitle || '', rx0, 401);
+    for (var ei = 0; ei < 5; ei++) {
+      var ry = 416 + ei * 14;
+      ctx.textAlign = 'left'; ctx.fillStyle = EL_COLORS[ei]; ctx.font = '700 10.5px ' + sans;
+      ctx.fillText(ES[ei] + ' ' + c.counts[ei], rx0, ry + 3);
+      var tx = rx0 + 76, tw = rx1 - tx - 30;
+      ctx.fillStyle = '#e6dcc4'; roundRect(ctx, tx, ry - 3, tw, 6, 3); ctx.fill();
+      var fw = Math.round(tw * c.counts[ei] / maxC);
+      if (fw > 0) { ctx.fillStyle = EL_COLORS[ei]; roundRect(ctx, tx, ry - 3, fw, 6, 3); ctx.fill(); }
+      ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '600 9.5px ' + sans;
+      ctx.fillText(Math.round(c.counts[ei] / c.totalChars * 100) + '%', rx1, ry + 3);
     }
     var ui = S.ELEM_INFO[c.useful];
-    ctx.fillStyle = '#4b4436'; ctx.font = '600 11.5px ' + sans;
-    ctx.fillText(fitText(ctx, '必要な五行：' + ui.ko + '（' + ui.hanja + '） · カラー：' + ui.colorName + ' · 方位：' + ui.dir, W - 80), 40, ey + 60);
+    ctx.textAlign = 'left'; ctx.fillStyle = '#4b4436'; ctx.font = '600 10px ' + sans;
+    ctx.fillText(fitText(ctx, (L.cSupport || '') + ' ' + ES[c.useful] + ' · ' + ui.colorName + ' · ' + ui.dir, rx1 - rx0), rx0, 493);
 
-    // Day Master
-    var sy0 = 444;
-    ctx.fillStyle = '#1c1a16'; ctx.font = '700 20px ' + serif;
-    ctx.fillText(fitText(ctx, c.profile.stem.title, W - 80), 40, sy0);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 12.5px ' + sans;
-    wrapText(ctx, c.profile.stem.desc, 40, sy0 + 24, W - 80, 18, 4);
-    line(ctx, 40, 546, W - 40, 546, '#cdbc95', 1);
-    ctx.fillStyle = '#4b4436'; ctx.font = '600 12px ' + sans;
-    ctx.fillText(fitText(ctx, c.dayGanji + '日柱 · ' + c.strength.label + ' ' + c.strength.pct + '% · 通変星：' + S.GROUP_EN[c.sipsin.strong] + 'が主役', W - 80), 40, 566);
+    // 2027 키워드 배지
+    ctx.fillStyle = '#766b58'; ctx.font = '700 9px ' + sans; ctx.textAlign = 'left';
+    ctx.fillText((L.kwLabel || ''), 38, 512);
+    var bList = S.yearBadges ? S.yearBadges(c) : [];
+    var bx2 = 38, byy = 517, bh2 = 19;
+    for (var bi = 0; bi < bList.length; bi++) {
+      var bt = bList[bi];
+      ctx.font = '700 10px ' + sans;
+      var tw2 = ctx.measureText(bt).width + 14;
+      if (bx2 + tw2 > W - 38) break;
+      ctx.fillStyle = (bi === 0) ? '#1c1a16' : '#fbf6ea';
+      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.fill();
+      ctx.strokeStyle = (bi === 0) ? '#1c1a16' : '#b28a3c'; ctx.lineWidth = 1;
+      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.stroke();
+      ctx.fillStyle = (bi === 0) ? '#fdf3df' : '#4b4436'; ctx.font = '700 10px ' + sans; ctx.textAlign = 'left';
+      ctx.fillText(bt, bx2 + 7, byy + 13);
+      bx2 += tw2 + 5;
+    }
 
-    // today's fortune box
-    var ty = 584, th = 108;
-    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 40, ty, W - 80, th, 4); ctx.fill();
-    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 40, ty, W - 80, th, 4); ctx.stroke();
-    ctx.fillStyle = '#b3372a'; ctx.textAlign = 'left'; ctx.font = '800 52px ' + serif;
-    ctx.fillText(String(c.today.overall), 58, ty + 68);
+    // 최고/주의 달
+    var bestS = c.sewoon.bestOverall.map(function (m) { return m.label; }).join(' · ');
+    var worstS = c.sewoon.worstOverall.map(function (m) { return m.label; }).join(' · ');
+    ctx.font = '700 10px ' + sans;
+    ctx.textAlign = 'left'; ctx.fillStyle = '#2c7652';
+    ctx.fillText(fitText(ctx, (L.bestLabel || '') + ' ' + bestS, 232), 38, 552);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#b3372a';
+    ctx.fillText(fitText(ctx, (L.worstLabel || '') + ' ' + worstS, 232), W - 38, 552);
+
+    // 오늘의 운세 박스
+    var ty = 562, th = 108;
+    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.fill();
+    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.stroke();
+    ctx.fillStyle = '#b3372a'; ctx.textAlign = 'left'; ctx.font = '800 50px ' + serif;
+    ctx.fillText(String(c.today.overall), 56, ty + 68);
     var numW = ctx.measureText(String(c.today.overall)).width;
-    ctx.font = '700 13px ' + serif; ctx.fillText('点', 58 + numW + 4, ty + 68);
+    ctx.font = '700 13px ' + serif; ctx.fillText(L.pts || '', 56 + numW + 4, ty + 68);
     ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + sans;
-    ctx.fillText('今日の運勢', 58, ty + 24);
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 12.5px ' + serif;
-    ctx.fillText(fitText(ctx, c.today.tier.label, 170), 58, ty + 92);
-    var rx = 236;
-    ctx.fillStyle = '#4b4436'; ctx.font = '600 12.5px ' + sans;
-    ctx.fillText('金運 ' + c.today.wealth + ' · 恋愛 ' + c.today.love + ' · 仕事 ' + c.today.career, rx, ty + 30);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
-    ctx.fillText(fitText(ctx, 'カラー：' + c.today.lucky.colorName + ' · 数字：' + c.today.lucky.num, W - 56 - rx), rx, ty + 54);
-    var luckyRange = String(c.today.lucky.time).replace(/^[^(]*\(/, '').replace(/\)$/, '');
-    ctx.fillText(fitText(ctx, '方位：' + c.today.lucky.dir + ' · 時間：' + luckyRange, W - 56 - rx), rx, ty + 76);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 11px ' + sans;
-    ctx.fillText(fitText(ctx, c.today.ganji + '日 · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 56 - rx), rx, ty + 96);
+    ctx.fillText(L.cTodayLabel || '', 56, ty + 22);
+    ctx.fillStyle = '#b3372a'; ctx.font = '700 12px ' + serif;
+    ctx.fillText(fitText(ctx, c.today.tier.label, 150), 56, ty + 92);
+    var rxx = 232;
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 12px ' + sans;
+    ctx.fillText((L.cWealth || '') + ' ' + c.today.wealth + ' · ' + (L.cLove || '') + ' ' + c.today.love + ' · ' + (L.cCareer || '') + ' ' + c.today.career, rxx, ty + 30);
+    ctx.fillStyle = '#4b4436'; ctx.font = '500 11px ' + sans;
+    ctx.fillText(fitText(ctx, (L.cColor || '') + ' ' + c.today.lucky.colorName + ' · ' + (L.cNum || '') + ' ' + c.today.lucky.num, W - 54 - rxx), rxx, ty + 53);
+    var lr = String(c.today.lucky.time).replace(/^[^(]*\(/, '').replace(/\)$/, '');
+    ctx.fillText(fitText(ctx, (L.cDir || '') + ' ' + c.today.lucky.dir + ' · ' + (L.cTime || '') + ' ' + lr, W - 54 - rxx), rxx, ty + 75);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans;
+    ctx.fillText(fitText(ctx, c.today.ganji + '日 · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 54 - rxx), rxx, ty + 96);
 
-    // footer
-    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 11.5px ' + serif;
-    ctx.fillText('Unsecheop — 二十四節気 · 四柱推命 · 今日の運勢', W / 2, 730);
-    ctx.fillStyle = '#a3987e'; ctx.font = '500 10.5px ' + sans;
-    ctx.fillText('Unsecheop · go4910-dev.github.io/unsecheop/ja/', W / 2, 750);
+    // 성향 키워드 + 일간 설명 + 푸터
+    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 13px ' + serif;
+    ctx.fillText(fitText(ctx, c.profile.stem.keys.join(' · '), W - 76), 38, 691);
+    ctx.fillStyle = '#4b4436'; ctx.font = '500 10.5px ' + sans;
+    wrapText(ctx, c.profile.stem.desc, 38, 708, W - 76, 14.5, 2);
+    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
+    ctx.fillText(L.cardFooter1 || '', W / 2, 741);
+    ctx.fillStyle = '#b3372a'; ctx.font = '700 10.5px ' + sans;
+    ctx.fillText(L.cardFooter2 || '', W / 2, 756);
+    ctx.fillStyle = '#a3987e'; ctx.font = '500 9.5px ' + sans;
+    ctx.fillText(L.cardTagline || '', W / 2, 769);
     return cv;
+  }
+
+  function drawTarotShareCard(draw) {
+    var W = 540, H = 800, DPR = 2;
+    var cv = document.createElement('canvas');
+    cv.width = W * DPR; cv.height = H * DPR;   // 1080 × 1600 PNG
+    var ctx = cv.getContext('2d');
+    if (!ctx) throw new Error('canvas unavailable');
+    ctx.scale(DPR, DPR);
+    var L = S.L10N || {};
+    var serif = '"Hahmlet","Nanum Myeongjo","Noto Serif KR","Batang",serif';
+    var sans = 'Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+    var today = S.getKstToday();
+
+    ctx.fillStyle = '#f4ecda'; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = 'rgba(120,95,50,0.05)'; ctx.lineWidth = 1;
+    for (var gy = 0; gy < H; gy += 5) { ctx.beginPath(); ctx.moveTo(0, gy + 0.5); ctx.lineTo(W, gy + 0.5); ctx.stroke(); }
+    ctx.strokeStyle = '#1c1a16'; ctx.lineWidth = 2.5; ctx.strokeRect(16, 16, W - 32, H - 32);
+    ctx.strokeStyle = '#b28a3c'; ctx.lineWidth = 1; ctx.strokeRect(24, 24, W - 48, H - 48);
+
+    ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, 34, 44, 44, 5); ctx.fill();
+    ctx.fillStyle = '#fdf3df'; ctx.font = '700 25px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText('運', 60, 57);
+    ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 29px ' + serif; ctx.fillText(L.brandName || '', 94, 64);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.tarotCardSub || '', 95, 82);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(today.dateStr, W - 38, 56);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText('Major Arcana · 3', W - 38, 75);
+    line(ctx, 38, 94, W - 38, 94, '#b28a3c', 1);
+
+    var gap = 10, cw = (W - 76 - gap * 2) / 3, cy = 110, ch = 268;
+    for (var i = 0; i < 3; i++) {
+      var d = draw[i], card = S.TAROT_DECK[d.card], pos = S.TAROT_POS[d.pos];
+      var cx = 38 + i * (cw + gap), mx = cx + cw / 2;
+      var rev = !!d.reversed;
+      ctx.fillStyle = '#fbf6ea'; roundRect(ctx, cx, cy, cw, ch, 4); ctx.fill();
+      ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, cx, cy, cw, ch, 4); ctx.stroke();
+      ctx.strokeStyle = '#e4d2a2'; ctx.lineWidth = 1; roundRect(ctx, cx + 5, cy + 5, cw - 10, ch - 10, 2); ctx.stroke();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
+      ctx.fillText(pos.name, mx, cy + 21);
+      ctx.fillStyle = '#b3372a'; ctx.font = '700 20px ' + serif;
+      ctx.fillText(card.roman, mx, cy + 52);
+      line(ctx, mx - 22, cy + 61, mx + 22, cy + 61, '#b28a3c', 1);
+      ctx.fillStyle = '#1c1a16'; ctx.font = '700 16px ' + serif;
+      ctx.fillText(fitText(ctx, card.name, cw - 14), mx, cy + 94);
+      var ori = rev ? (L.revLabel || '') : (L.upLabel || '');
+      ctx.fillStyle = rev ? 'rgba(179,55,42,0.13)' : 'rgba(44,118,82,0.13)';
+      roundRect(ctx, mx - 27, cy + 106, 54, 18, 9); ctx.fill();
+      ctx.fillStyle = rev ? '#b3372a' : '#2c7652'; ctx.font = '700 9.5px ' + sans;
+      ctx.fillText(ori, mx, cy + 118.5);
+      var kw = rev ? card.kwRev : card.kwUp;
+      ctx.fillStyle = '#4b4436'; ctx.font = '600 10px ' + sans;
+      drawWrappedCentered(ctx, (kw || []).join(' · '), mx, cy + 143, cw - 16, 13, 2);
+      ctx.fillStyle = '#4b4436'; ctx.font = '500 9.8px ' + sans;
+      drawWrappedCentered(ctx, (rev ? card.rev : card.up), mx, cy + 178, cw - 16, 13.5, 4);
+    }
+
+    // 오늘의 한 줄
+    var a = draw[2], ac = S.TAROT_DECK[a.card];
+    var summary = ac.name + ' (' + (a.reversed ? (L.revLabel || '') : (L.upLabel || '')) + ') · ' + (a.reversed ? ac.tipRev : ac.tipUp);
+    var sy = 396, sh = 176;
+    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, sy, W - 76, sh, 4); ctx.fill();
+    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, sy, W - 76, sh, 4); ctx.stroke();
+    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 10.5px ' + sans;
+    ctx.fillText(L.tarotReading || '', 56, sy + 24);
+    ctx.fillStyle = '#1c1a16'; ctx.font = '700 19px ' + serif;
+    ctx.fillText(fitText(ctx, S.TAROT_DECK[draw[0].card].name + ' · ' + S.TAROT_DECK[draw[1].card].name + ' · ' + S.TAROT_DECK[draw[2].card].name, W - 112), 56, sy + 55);
+    ctx.fillStyle = '#4b4436'; ctx.font = '500 12px ' + sans;
+    wrapText(ctx, summary, 56, sy + 80, W - 112, 18, 4);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans;
+    wrapText(ctx, L.tarotHint || '', 56, sy + 156, W - 112, 15, 1);
+
+    // 세 자리 설명
+    var subY = 608;
+    for (var si = 0; si < 3; si++) {
+      var sd = draw[si], sp = S.TAROT_POS[sd.pos];
+      var sx = 38 + si * (cw + gap);
+      ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 10px ' + sans;
+      ctx.fillText(sp.name, sx + 2, subY);
+      ctx.fillStyle = '#4b4436'; ctx.font = '500 9.6px ' + sans;
+      wrapText(ctx, sp.sub || '', sx + 2, subY + 14, cw - 4, 12.5, 3);
+    }
+
+    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
+    ctx.fillText(L.tarotFooter1 || '', W / 2, 730);
+    ctx.fillStyle = '#b3372a'; ctx.font = '700 10.5px ' + sans;
+    ctx.fillText(L.tarotFooter2 || '', W / 2, 747);
+    ctx.fillStyle = '#a3987e'; ctx.font = '500 9.5px ' + sans;
+    ctx.fillText(L.tarotDisclaimer || '', W / 2, 764);
+    return cv;
+  }
+
+  function saveTarotCard() {
+    if (!state.tarot) return;
+    var L = S.L10N || {};
+    var cv;
+    try { cv = drawTarotShareCard(state.tarot); }
+    catch (e) { toast(L.tarotSaveFail || 'Could not create the image.'); return; }
+    try {
+      var url = cv.toDataURL('image/png');
+      var a = document.createElement('a');
+      var t = S.getKstToday();
+      a.href = url;
+      a.download = 'unsecheop_tarot_card_' + ((t.dateStr || '').replace(/[^0-9]/g, '').slice(0, 8) || 'today') + '.png';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      toast(L.tarotSaved || 'Saved your tarot card image');
+    } catch (e2) {
+      toast(L.tarotSaveBlocked || 'Image download is blocked here.');
+    }
   }
 
   function saveShareCard(calc) {
@@ -3066,10 +3593,16 @@ select option{ color:#1c1a16; background:#faf5e8; }
       initTarot();
       try { $('tarot-grid').scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) { /* noop */ }
     });
+    var tSave = $('btn-save-tarot-card');
+    if (tSave) tSave.addEventListener('click', function () { saveTarotCard(); });
+
   }
 
   /* ---------- init ---------- */
   function init() {
+    document.addEventListener('keydown', function (e) {
+      if (e && e.key === 'Escape') { var gm = $('guide-modal'); if (gm && !gm.hidden) closeGuidePreview(); }
+    });
     setTodayStamp();
     populateYears();
     populateTz();
