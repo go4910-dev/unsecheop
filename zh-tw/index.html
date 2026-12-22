@@ -572,6 +572,25 @@ select option{ color:#1c1a16; background:#faf5e8; }
 .premium-detail .ph-note{ font-size:11.5px; color:var(--muted); margin:6px 0 10px; }
 .premium-detail .btn-ghost{ width:100%; }
 
+/* ---------- 유료 전환 훅 (국가별 구매 심리 카피 2026-12-22) ---------- */
+.premium-hook{ margin:12px 0 14px; padding:12px 14px; border-left:3px solid var(--red); border-radius:2px; background:linear-gradient(90deg, var(--paper-3), var(--paper)); }
+.premium-hook .hook-kicker{ font-family:var(--font-sans); font-size:10.5px; font-weight:700; letter-spacing:.1em; color:var(--red); margin:0 0 5px; }
+.premium-hook .hook-head{ font-family:var(--font-serif); font-size:16px; font-weight:800; line-height:1.5; color:var(--ink); margin:0; }
+.premium-hook .hook-head b{ color:var(--red); }
+.premium-hook .hook-sub{ font-size:12.5px; line-height:1.7; color:var(--ink-2); margin:6px 0 0; }
+.premium-hook .hook-sub b{ color:var(--ink); }
+.premium-benefits{ display:grid; gap:7px; margin:10px 0 12px; padding:0; list-style:none; }
+.premium-benefits li{ position:relative; padding-left:19px; font-size:13px; line-height:1.65; color:var(--ink-2); }
+.premium-benefits li::before{ content:"✓"; position:absolute; left:1px; top:0; font-weight:800; color:var(--red); font-size:12px; }
+.premium-benefits b{ color:var(--ink); font-weight:700; }
+.premium-anchor{ font-size:12.5px; line-height:1.65; color:var(--ink-2); margin:-2px 0 10px; }
+.premium-anchor b{ color:var(--red); }
+.premium-chips{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }
+.premium-chips span{ font-size:11px; font-weight:600; color:var(--ink-2); border:1px solid var(--line); border-radius:999px; padding:2px 8px; background:var(--paper-3); }
+.premium-fit{ font-size:12px; line-height:1.65; color:var(--muted); margin:8px 0 12px; padding-top:8px; border-top:1px dotted var(--line); }
+.premium-fit b{ color:var(--ink-2); }
+.premium-detail .pd-fine, .premium-detail .pd-note{ font-size:11.5px; line-height:1.65; color:var(--muted); margin-top:7px; }
+
 /* ---------- 수익화 슬롯 ---------- */
 .money-card{ margin-top:14px; }
 .partner-desc{ font-size:13.5px; line-height:1.7; color:var(--ink-2); margin-bottom:10px; }
@@ -2200,11 +2219,20 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var season = seasonMap[calc.pillars.month.branch] || '';
     var curD = calc.daeun.items[calc.daeun.currentK ? calc.daeun.currentK - 1 : calc.daeun.items.length - 1];
     var uEl = ELEM_INFO[calc.useful];
+    var bestM = calc.sewoon.bestOverall.map(function (m) { return m.full; }).join(' · ');
+    var worstM = calc.sewoon.worstOverall.map(function (m) { return m.full; }).join(' · ');
+    var dayMaster = GAN[calc.dayStem] + ELEM_KO[GAN_ELEM[calc.dayStem]];
+    var uName = uEl.ko;
     return '<article class="paper-card premium-card" id="card-premium">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">秘</span><h2>進階深度報告</h2><span class="sec-rule"></span>' +
       '<span class="lock-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>鎖定中</span></div>' +
-      '<p class="premium-title">八個字裡未完的故事</p>' +
-      '<p class="body">如果免費解讀是認識自己的第一頁，62 頁的《2027 In-Depth Guide》把 2027 丁未年總論、十干各自的 2027 年流勢與十二個月表、逐月行事曆、五行平衡實踐法與 22 張塔羅工作簿整理成一本。</p>' +
+      '<div class="premium-hook">' +
+      '<p class="hook-kicker">2027 丁未年 · ' + calc.dayGanji + '日 · 日主' + dayMaster + '</p>' +
+      '<p class="hook-head">2027 年，你的轉機落在 <b>' + bestM + '</b>；該守的月份是 <b>' + worstM + '</b>。</p>' +
+      '<p class="hook-sub">免費排盤告訴你「什麼時候」，但沒告訴你「那時該做什麼、該避什麼」。62 頁的《2027 In-Depth Guide》用你的<b>' + dayMaster + '日主章節</b>、逐月行事曆與<b>' + uName + '</b>的五行調養法，把這一年排成一張可執行的行程表。</p>' +
+      '</div>' +
+      '<p class="premium-title">免費命盤說完了「你是誰」。2027 剩下的事，寫在這一本。</p>' +
+      '<p class="body">免費解讀讓你看見自己的命盤與 2027 丁未年的大方向。62 頁的《2027 In-Depth Guide》再往下走一步：十干日主各自的 2027 年總評與十二個月表、依節氣劃分的逐月行事曆（該做什麼、該避什麼）、補足五行不足的 7 日與 30 日實踐，以及 22 張塔羅的書寫式工作簿，一本收齊。</p>' +
       '<div class="locked-wrap">' +
       '<div class="blurred" aria-hidden="true">' +
       '<p>丁是陰火。與太陽般的丙不同，丁像燭火、燈籠、星光——在近處小小地、久久地亮著的火。因此丁年裡，長久而穩定的表達、文字、手藝與細節，比引人注目的大事更能長久發光。</p>' +
@@ -2220,15 +2248,27 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<li><span>第5部</span> 22 張塔羅深度解讀工作簿 — 大阿卡納・3 種牌陣 <em>23p</em></li>' +
       '<li><span>附錄</span> 2027 一頁總結・塔羅占卜筆記 <em>2p</em></li>' +
       '</ul>' +
+      '<ul class="premium-benefits">' +
+      '<li><b>你的' + dayMaster + '日主專章</b> — 2027 年總評、依強弱給的建議、三個可執行動作、十二個月十神表</li>' +
+      '<li><b>逐月核心行事曆</b> — 立春起十二個節氣月，每月該衝與該守</li>' +
+      '<li><b>' + uName + '的五行平衡實踐</b> — 不足自我檢測、7 日與 30 日調整計畫</li>' +
+      '<li><b>22 張塔羅工作簿</b> — 大阿卡納正逆位關鍵字、2027 年視角、兩個提問與書寫空間、3 種牌陣</li>' +
+      '</ul>' +
       '<div class="price-row"><span class="price">NT$159<small>（約 US$4.99）</small></span><span class="price-note">2027 In-Depth Guide · 62 頁 PDF · 英文版＋韓文版 · 購買後立即下載（Gumroad 結帳 · US$4.99）</span></div>' +
+      '<p class="premium-anchor"><b>一杯手搖飲的價格。</b> NT$159（約 US$4.99 · Gumroad 結帳 US$4.99）一次買斷，換 2027 年十二個月的行動日曆。</p>' +
+      '<div class="premium-chips"><span>一次買斷・不訂閱</span><span>結帳後立即下載</span><span>英文版＋韓文版 PDF</span></div>' +
+      '<p class="premium-fit"><b>不適合這樣的人：</b>想要一對一論命或斷定吉凶的人。這裡不賣開運商品、不做恐嚇式推銷，也沒有加購改運的項目。</p>' +
       '<button class="btn-primary" type="button" id="btn-premium">看看鎖定報告裡有什麼</button>' +
       '<div class="premium-detail" id="premium-detail" hidden>' +
-      '<p>62 頁 PDF《2027 Four Pillars & Tarot In-Depth Guide》收錄日主別 2027 年逐月流勢、五行平衡實踐法與 22 張塔羅工作簿。結帳後即可立即下載。</p>' +
+      '<p>62 頁 PDF《2027 Four Pillars & Tarot In-Depth Guide》收錄日主別 2027 年逐月流勢、五行平衡實踐法與 22 張塔羅工作簿。結帳後即可立即下載。先翻到第二部你的<b>' + dayMaster + '日主章節</b>，把十二個月表對照第三部的逐月行事曆一起看。</p>' +
       '<p class="ph-note">英文版（62 頁），並附完整韓文版 PDF。</p>' +
       '<a class="btn-ghost" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">購買 2027 In-Depth Guide PDF — US$4.99</a>' +
+      '<p class="pd-fine">數位商品，無實體寄送。因屬立即下載商品，下載後恕不接受單純反悔退費；若檔案無法開啟，請直接回覆購買收據，會立即處理。</p>' +
+      '<p class="pd-note">八字與塔羅是自我認識與規劃的參考工具，不是絕對預言，也不能取代醫療、法律、投資或財務建議。</p>' +
       '</div>' +
       '</article>';
   }
+
   function renderShareCard() {
     return '<article class="paper-card" id="card-share">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">傳</span><h2>分享你的解讀</h2><span class="sec-rule"></span></div>' +

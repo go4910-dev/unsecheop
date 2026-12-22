@@ -572,6 +572,25 @@ select option{ color:#1c1a16; background:#faf5e8; }
 .premium-detail .ph-note{ font-size:11.5px; color:var(--muted); margin:6px 0 10px; }
 .premium-detail .btn-ghost{ width:100%; }
 
+/* ---------- 유료 전환 훅 (국가별 구매 심리 카피 2026-12-22) ---------- */
+.premium-hook{ margin:12px 0 14px; padding:12px 14px; border-left:3px solid var(--red); border-radius:2px; background:linear-gradient(90deg, var(--paper-3), var(--paper)); }
+.premium-hook .hook-kicker{ font-family:var(--font-sans); font-size:10.5px; font-weight:700; letter-spacing:.1em; color:var(--red); margin:0 0 5px; }
+.premium-hook .hook-head{ font-family:var(--font-serif); font-size:16px; font-weight:800; line-height:1.5; color:var(--ink); margin:0; }
+.premium-hook .hook-head b{ color:var(--red); }
+.premium-hook .hook-sub{ font-size:12.5px; line-height:1.7; color:var(--ink-2); margin:6px 0 0; }
+.premium-hook .hook-sub b{ color:var(--ink); }
+.premium-benefits{ display:grid; gap:7px; margin:10px 0 12px; padding:0; list-style:none; }
+.premium-benefits li{ position:relative; padding-left:19px; font-size:13px; line-height:1.65; color:var(--ink-2); }
+.premium-benefits li::before{ content:"✓"; position:absolute; left:1px; top:0; font-weight:800; color:var(--red); font-size:12px; }
+.premium-benefits b{ color:var(--ink); font-weight:700; }
+.premium-anchor{ font-size:12.5px; line-height:1.65; color:var(--ink-2); margin:-2px 0 10px; }
+.premium-anchor b{ color:var(--red); }
+.premium-chips{ display:flex; flex-wrap:wrap; gap:6px; margin:0 0 10px; }
+.premium-chips span{ font-size:11px; font-weight:600; color:var(--ink-2); border:1px solid var(--line); border-radius:999px; padding:2px 8px; background:var(--paper-3); }
+.premium-fit{ font-size:12px; line-height:1.65; color:var(--muted); margin:8px 0 12px; padding-top:8px; border-top:1px dotted var(--line); }
+.premium-fit b{ color:var(--ink-2); }
+.premium-detail .pd-fine, .premium-detail .pd-note{ font-size:11.5px; line-height:1.65; color:var(--muted); margin-top:7px; }
+
 /* ---------- 수익화 슬롯 ---------- */
 .money-card{ margin-top:14px; }
 .partner-desc{ font-size:13.5px; line-height:1.7; color:var(--ink-2); margin-bottom:10px; }
@@ -2195,11 +2214,20 @@ select option{ color:#1c1a16; background:#faf5e8; }
     var seasonArticle = season === 'autumn' ? 'an ' : 'a ';
     var curD = calc.daeun.items[calc.daeun.currentK ? calc.daeun.currentK - 1 : calc.daeun.items.length - 1];
     var uEl = ELEM_INFO[calc.useful];
+    var bestM = calc.sewoon.bestOverall.map(function (m) { return m.full; }).join(' · ');
+    var worstM = calc.sewoon.worstOverall.map(function (m) { return m.full; }).join(' · ');
+    var dayMaster = GAN_ROM[calc.dayStem] + ' ' + ELEM_KO[GAN_ELEM[calc.dayStem]] + ' (' + GAN[calc.dayStem] + ')';
+    var uName = uEl.ko;
     return '<article class="paper-card premium-card" id="card-premium">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">秘</span><h2>Premium In-Depth Report</h2><span class="sec-rule"></span>' +
       '<span class="lock-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Locked</span></div>' +
-      '<p class="premium-title">The rest of the story in your eight characters</p>' +
-      '<p class="body">If the free reading is the first page of knowing yourself, the 62-page 2027 In-Depth Guide gathers the Ding-Wei year in overview, a chapter for each of the ten Day Masters with a twelve-month table, a month-by-month calendar, five-element balance practices, and a 22-card tarot workbook in one volume.</p>' +
+      '<div class="premium-hook">' +
+      '<p class="hook-kicker">YOUR 2027 TURNING POINT · DAY MASTER ' + dayMaster.toUpperCase() + ' · ' + calc.dayGanji + '</p>' +
+      '<p class="hook-head">Your strongest months: <b>' + bestM + '</b>. Months to protect: <b>' + worstM + '</b>.</p>' +
+      '<p class="hook-sub">Your free chart shows the pattern. The 62-page guide turns it into a 2027 roadmap for your <b>' + dayMaster + ' Day Master</b>: a 12-month table, a month-by-month calendar of what to do and avoid, and a <b>' + uName + '</b> balancing routine.</p>' +
+      '</div>' +
+      '<p class="premium-title">The part your chart can’t tell you: what to do in the month it happens</p>' +
+      '<p class="body">Free readings show you who you are and how 2027 is shaped. The 2027 In-Depth Guide is the working manual for the rest — a roadmap and journaling tool, not a fortune you take on faith. Open your Day Master chapter, find your month, and decide what to move.</p>' +
       '<div class="locked-wrap">' +
       '<div class="blurred" aria-hidden="true">' +
       '<p>Ding is yin fire. Unlike Bing, the sun, Ding is a candle, a lantern, starlight — a small flame that shines close up and lasts a long time. So a Ding year rewards steady personal expression, writing, craft, and detail more than dramatic large-scale events.</p>' +
@@ -2215,15 +2243,27 @@ select option{ color:#1c1a16; background:#faf5e8; }
       '<li><span>Part 5</span> 22-card tarot reading workbook — Major Arcana, 3 spreads <em>23p</em></li>' +
       '<li><span>Appendix</span> 2027 one-page summary · tarot reading log <em>2p</em></li>' +
       '</ul>' +
+      '<ul class="premium-benefits">' +
+      '<li><b>Your ' + dayMaster + ' chapter</b> — 2027 overview, strength-based advice, 3 practical actions, and a 12-month Ten Gods table</li>' +
+      '<li><b>Month-by-month calendar</b> — all 12 solar months from Li Chun, with what to do and what to avoid</li>' +
+      '<li><b>' + uName + ' balancing practices</b> — self-check, 7-day and 30-day plans for the element your chart needs</li>' +
+      '<li><b>22-card tarot workbook</b> — Major Arcana keywords, a 2027 lens, 2 prompts and writing space, 3 spreads</li>' +
+      '</ul>' +
       '<div class="price-row"><span class="price">$4.99</span><span class="price-note">2027 In-Depth Guide · 62-page PDF · English + Korean editions · instant download</span></div>' +
+      '<p class="premium-anchor"><b>Less than a café latte.</b> One payment for a 62-page roadmap you will reopen all year.</p>' +
+      '<div class="premium-chips"><span>One-time payment · no subscription</span><span>Instant PDF download</span><span>English + Korean editions</span></div>' +
+      '<p class="premium-fit"><b>Not for you if</b> you want a fixed prediction or a personalized 1:1 reading. This is a self-guided workbook for reflection and planning.</p>' +
       '<button class="btn-primary" type="button" id="btn-premium">See what is inside the locked report</button>' +
       '<div class="premium-detail" id="premium-detail" hidden>' +
-      '<p>The 62-page PDF “2027 Four Pillars & Tarot In-Depth Guide” covers your Day Master chapters, a 2027 month-by-month calendar, five-element balance practices and a 22-card tarot workbook. Instant download after checkout.</p>' +
+      '<p>The 62-page PDF “2027 Four Pillars & Tarot In-Depth Guide” covers your Day Master chapters, a 2027 month-by-month calendar, five-element balance practices and a 22-card tarot workbook. Instant download after checkout. Open Part 2 and turn to <b>your ' + dayMaster + ' chapter</b> and its 12-month table first.</p>' +
       '<p class="ph-note">English edition (62 pages), with the complete Korean edition included as a bonus PDF.</p>' +
       '<a class="btn-ghost" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">Get the 2027 In-Depth Guide PDF — $4.99</a>' +
+      '<p class="pd-fine">Digital download — no physical item ships. Because this is an instant download, all sales are final; if a file will not open, reply to your receipt and it will be fixed right away.</p>' +
+      '<p class="pd-note">Saju and tarot here are tools for reflection and planning, not fixed predictions, and do not replace medical, legal or financial advice.</p>' +
       '</div>' +
       '</article>';
   }
+
   function renderShareCard() {
     return '<article class="paper-card" id="card-share">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">傳</span><h2>Share Your Reading</h2><span class="sec-rule"></span></div>' +
