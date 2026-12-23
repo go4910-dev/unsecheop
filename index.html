@@ -603,6 +603,8 @@ select option{ color:#1c1a16; background:#faf5e8; }
   border:1px solid var(--line-strong); border-radius:2px; padding:1px 7px; background:var(--paper-3); margin-bottom:6px;
 }
 .slot-hint{ font-size:12.5px; color:var(--muted); line-height:1.55; }
+.partner-cta{ margin-top:10px; max-width:100%; }
+.partner-legal{ font-size:11.5px; line-height:1.65; color:var(--muted); margin-top:8px; word-break:keep-all; }
 .slot-rows{ display:flex; gap:8px; justify-content:center; margin-top:10px; }
 .slot-rows span{ display:block; height:44px; border-radius:3px; background:linear-gradient(135deg, var(--paper-2), var(--paper)); border:1px solid var(--line); }
 .slot-rows span:nth-child(1){ width:34%; }
@@ -1011,8 +1013,12 @@ body.modal-open{ overflow:hidden; }
            아래 <div id="partner-slot"> 안에 그대로 붙여 넣어 주세요.
            예) <a href="https://link.coupang.com/a/XXXX" target="_blank" rel="noopener sponsored">…</a>
            ============================================================ -->
-      <!-- [제휴 추천 배너 자리] 쿠팡파트너스 등 제휴 승인 후 이 자리에 배너·링크를 넣고 hidden을 지우세요. -->
-      <div id="partner-slot" class="slot-box" data-slot="partner" hidden></div>
+      <!-- [제휴 추천 배너 자리] 쿠팡 파트너스 링크 연결 완료 (2026-12-23). 대가성 고지 문구는 지우지 마세요. -->
+      <div id="partner-slot" class="slot-box" data-slot="partner">
+        <p class="slot-hint">오늘의 기운에 맞는 행운 아이템을 골라 보세요.</p>
+        <a class="btn-ghost partner-cta" href="https://link.coupang.com/a/jHKAxtssAS" target="_blank" rel="noopener sponsored">쿠팡에서 행운 아이템 보기 →</a>
+        <p class="partner-legal">이 페이지의 제휴 상품 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      </div>
     </section>
 
     <!-- ============================================================
@@ -2811,7 +2817,7 @@ body.modal-open{ overflow:hidden; }
     var pd = $('partner-desc');
     if (pd) {
       var lk = calc.today.lucky;
-      pd.textContent = '오늘 나를 돕는 ' + lk.ko + '(' + lk.hanja + ') 기운에 맞는 행운 아이템은 ' + lk.item + '이에요. 오늘의 기운을 곁들여 보세요.';
+      pd.textContent = '오늘 나를 돕는 ' + lk.ko + '(' + lk.hanja + ') 기운에 맞는 행운 아이템은 ' + lk.item + '이에요. 아래에서 오늘의 기운에 맞는 행운 아이템을 확인해 보세요.';
     }
     if (opts.scroll) {
       if (window.matchMedia && window.matchMedia('(max-width: 859px)').matches) {
