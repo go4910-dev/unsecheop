@@ -919,7 +919,82 @@ body.modal-open{ overflow:hidden; }
   .hero-stat b{ font-size:19px; }
   .gm-head h2{ font-size:15.5px; }
 }
+
+
+/* FAQ-CSS-START (2026-12-23) */
+.faq-sec{ margin-top: 4px; }
+.faq-intro{ font-size: 13px; line-height: 1.7; color: var(--ink-2); margin: 0 0 10px; }
+.faq-list{ display: grid; gap: 12px; }
+.faq-item{ border-top: 1px dotted var(--line); padding-top: 10px; }
+.faq-item:first-child{ border-top: 0; padding-top: 0; }
+.faq-q{ font-family: var(--font-serif); font-size: 15px; line-height: 1.5; margin: 0 0 4px; color: var(--ink); }
+.faq-a{ font-size: 13px; line-height: 1.75; color: var(--ink-2); margin: 0; }
+@media (max-width: 420px){
+  .faq-q{ font-size: 14.5px; }
+  .faq-a{ font-size: 12.5px; }
+}
+/* FAQ-CSS-END */
 </style>
+<!-- FAQ-LD-START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ja",
+  "url": "https://go4910-dev.github.io/unsecheop/ja/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "四柱推命とタロットは本当に無料ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。命式・五行バランス・通変星・10年大運・2026年と2027年の年運・今日の運勢・3枚タロットは、すべて無料でご利用いただけます。会員登録やログインは不要です。入力した生年月日と時刻はサーバーに送信されず、お使いの端末のブラウザ内だけに保存されます。有料のものは、62ページのPDF「2027 In-Depth Guide」のみです。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "暦の計算はどのような基準ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "月柱は視太陽黄経による二十四節気で定め、韓国天文研究院の節気時刻と比較して検証しています。日柱は2000年1月1日＝戊午を基準とした60日周期、旧暦は1900〜2100年の標準旧暦表で新暦に換算します。出生地の真太陽時（経度差と均時差）の補正に対応し、子時の扱いも選べます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "生まれた時間がわからない場合はどうなりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "出生時刻を「不明」にすると、年柱・月柱・日柱の六文字で読み、大運は正午を基準に計算します。時刻がわかる場合は時柱まで含めて四柱すべてを立てます。境界の時刻（日付の切り替わり付近や真太陽時補正後）に生まれた場合は、詳細設定で子時の扱いと出生地をご確認ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "無料の鑑定と、62ページの有料ガイドの違いは何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "無料の鑑定は、命式・五行・通変星・大運・2026年と2027年の年運・今日の運勢・タロットまで、「いつ」を見せます。62ページの「2027 In-Depth Guide」（$4.99・買い切り・サブスクなし）は、日主別の十二章からなる2027年の流れと十二か月表、月別カレンダー、五行を補う7日・30日の実践法、22枚のタロットワークブックを収録し、「その月に何をするか」をまとめた一冊です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027年 丁未の運勢はどう見ますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027年は立春（2027年2月4日）から丁未（ていび）年です。日主と2027年の干支との五行・通変星の関係から、十二か月の流れと追い風の月、ペースを落としたい月を見ます。結果は自己理解と計画のための参考であり、未来を断定するものではありません。大切な判断はご自身でなさってください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "結果を保存したり共有したりできますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。結果画面のボタンから、命式の結果カードとタロット3枚のカードを1080×1600のPNG画像として保存できます。結果のテキストをコピーしてメモやメッセージに貼ることもできます。計算はすべてブラウザ内で完結し、インストールするアプリはありません。"
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ-LD-END -->
 </head>
 <body>
 <div class="app">
@@ -1054,6 +1129,38 @@ body.modal-open{ overflow:hidden; }
       <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-9706636371252464" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </aside>
+    <!-- FAQ-SECTION-START (2026-12-23) 검색·AI 인용용 정적 FAQ. FAQPage JSON-LD와 같은 문장 -->
+    <section class="paper-card faq-sec" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head"><span class="sec-mark" aria-hidden="true">問</span><h2 id="faq-title">よくある質問</h2></div>
+      <p class="faq-intro">鑑定の前に、よくいただく質問をまとめました。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 class="faq-q">四柱推命とタロットは本当に無料ですか？</h3>
+          <p class="faq-a">はい。命式・五行バランス・通変星・10年大運・2026年と2027年の年運・今日の運勢・3枚タロットは、すべて無料でご利用いただけます。会員登録やログインは不要です。入力した生年月日と時刻はサーバーに送信されず、お使いの端末のブラウザ内だけに保存されます。有料のものは、62ページのPDF「2027 In-Depth Guide」のみです。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">暦の計算はどのような基準ですか？</h3>
+          <p class="faq-a">月柱は視太陽黄経による二十四節気で定め、韓国天文研究院の節気時刻と比較して検証しています。日柱は2000年1月1日＝戊午を基準とした60日周期、旧暦は1900〜2100年の標準旧暦表で新暦に換算します。出生地の真太陽時（経度差と均時差）の補正に対応し、子時の扱いも選べます。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">生まれた時間がわからない場合はどうなりますか？</h3>
+          <p class="faq-a">出生時刻を「不明」にすると、年柱・月柱・日柱の六文字で読み、大運は正午を基準に計算します。時刻がわかる場合は時柱まで含めて四柱すべてを立てます。境界の時刻（日付の切り替わり付近や真太陽時補正後）に生まれた場合は、詳細設定で子時の扱いと出生地をご確認ください。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">無料の鑑定と、62ページの有料ガイドの違いは何ですか？</h3>
+          <p class="faq-a">無料の鑑定は、命式・五行・通変星・大運・2026年と2027年の年運・今日の運勢・タロットまで、「いつ」を見せます。62ページの「2027 In-Depth Guide」（$4.99・買い切り・サブスクなし）は、日主別の十二章からなる2027年の流れと十二か月表、月別カレンダー、五行を補う7日・30日の実践法、22枚のタロットワークブックを収録し、「その月に何をするか」をまとめた一冊です。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">2027年 丁未の運勢はどう見ますか？</h3>
+          <p class="faq-a">2027年は立春（2027年2月4日）から丁未（ていび）年です。日主と2027年の干支との五行・通変星の関係から、十二か月の流れと追い風の月、ペースを落としたい月を見ます。結果は自己理解と計画のための参考であり、未来を断定するものではありません。大切な判断はご自身でなさってください。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">結果を保存したり共有したりできますか？</h3>
+          <p class="faq-a">はい。結果画面のボタンから、命式の結果カードとタロット3枚のカードを1080×1600のPNG画像として保存できます。結果のテキストをコピーしてメモやメッセージに貼ることもできます。計算はすべてブラウザ内で完結し、インストールするアプリはありません。</p>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ-SECTION-END -->
   </main>
 
   <footer class="site-foot">

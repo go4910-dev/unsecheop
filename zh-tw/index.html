@@ -919,7 +919,82 @@ body.modal-open{ overflow:hidden; }
   .hero-stat b{ font-size:19px; }
   .gm-head h2{ font-size:15.5px; }
 }
+
+
+/* FAQ-CSS-START (2026-12-23) */
+.faq-sec{ margin-top: 4px; }
+.faq-intro{ font-size: 13px; line-height: 1.7; color: var(--ink-2); margin: 0 0 10px; }
+.faq-list{ display: grid; gap: 12px; }
+.faq-item{ border-top: 1px dotted var(--line); padding-top: 10px; }
+.faq-item:first-child{ border-top: 0; padding-top: 0; }
+.faq-q{ font-family: var(--font-serif); font-size: 15px; line-height: 1.5; margin: 0 0 4px; color: var(--ink); }
+.faq-a{ font-size: 13px; line-height: 1.75; color: var(--ink-2); margin: 0; }
+@media (max-width: 420px){
+  .faq-q{ font-size: 14.5px; }
+  .faq-a{ font-size: 12.5px; }
+}
+/* FAQ-CSS-END */
 </style>
+<!-- FAQ-LD-START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "zh-TW",
+  "url": "https://go4910-dev.github.io/unsecheop/zh-tw/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "四柱八字和塔羅真的免費嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁「2027 In-Depth Guide」PDF。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "曆法是依什麼基準計算？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "月柱依視太陽黃經的二十四節氣而定，並與韓國天文研究院的節氣時刻比對驗證。日柱以 2000-01-01＝戊午為基準的六十日週期計算，農曆則用 1900–2100 年的標準農曆表換算。可加入出生地的真太陽時校正（經度差加均時差），子時規則也可選擇。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "不知道出生時間怎麼辦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "把出生時辰選為「不詳」，就會以年柱、月柱、日柱六個字解讀，大運以正午為基準計算。若知道時間，會加上時柱排出完整四柱八字。若出生在交界時刻（午夜前後或真太陽時校正後），請在進階設定確認子時規則與出生地區。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "免費解讀和 62 頁付費指南差在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的「2027 In-Depth Guide」（US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027 丁未年的運勢怎麼看？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027 年自立春（2027 年 2 月 4 日）起為丁未年。系統以你的日主和 2027 年干支的五行、十神關係，排出 12 個月的流勢、順風的月份與需要放慢腳步的月份。結果僅供自我理解與規劃參考，不會斷言未來，重要決定請自行判斷。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "結果可以保存或分享嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以。結果畫面的按鈕能把命盤結果卡與塔羅三張牌卡存成 1080×1600 的 PNG 圖片，也能複製結果文字貼到記事或訊息裡。所有計算都在瀏覽器內完成，不需要安裝任何應用程式。"
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ-LD-END -->
 </head>
 <body>
 <div class="app">
@@ -1054,6 +1129,38 @@ body.modal-open{ overflow:hidden; }
       <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-9706636371252464" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </aside>
+    <!-- FAQ-SECTION-START (2026-12-23) 검색·AI 인용용 정적 FAQ. FAQPage JSON-LD와 같은 문장 -->
+    <section class="paper-card faq-sec" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head"><span class="sec-mark" aria-hidden="true">問</span><h2 id="faq-title">常見問題</h2></div>
+      <p class="faq-intro">開始排盤前，大家最常問的幾個問題整理在這裡。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 class="faq-q">四柱八字和塔羅真的免費嗎？</h3>
+          <p class="faq-a">是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁「2027 In-Depth Guide」PDF。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">曆法是依什麼基準計算？</h3>
+          <p class="faq-a">月柱依視太陽黃經的二十四節氣而定，並與韓國天文研究院的節氣時刻比對驗證。日柱以 2000-01-01＝戊午為基準的六十日週期計算，農曆則用 1900–2100 年的標準農曆表換算。可加入出生地的真太陽時校正（經度差加均時差），子時規則也可選擇。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">不知道出生時間怎麼辦？</h3>
+          <p class="faq-a">把出生時辰選為「不詳」，就會以年柱、月柱、日柱六個字解讀，大運以正午為基準計算。若知道時間，會加上時柱排出完整四柱八字。若出生在交界時刻（午夜前後或真太陽時校正後），請在進階設定確認子時規則與出生地區。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">免費解讀和 62 頁付費指南差在哪裡？</h3>
+          <p class="faq-a">免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的「2027 In-Depth Guide」（US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">2027 丁未年的運勢怎麼看？</h3>
+          <p class="faq-a">2027 年自立春（2027 年 2 月 4 日）起為丁未年。系統以你的日主和 2027 年干支的五行、十神關係，排出 12 個月的流勢、順風的月份與需要放慢腳步的月份。結果僅供自我理解與規劃參考，不會斷言未來，重要決定請自行判斷。</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">結果可以保存或分享嗎？</h3>
+          <p class="faq-a">可以。結果畫面的按鈕能把命盤結果卡與塔羅三張牌卡存成 1080×1600 的 PNG 圖片，也能複製結果文字貼到記事或訊息裡。所有計算都在瀏覽器內完成，不需要安裝任何應用程式。</p>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ-SECTION-END -->
   </main>
 
   <footer class="site-foot">

@@ -891,7 +891,82 @@ body.modal-open{ overflow:hidden; }
   .hero-stat b{ font-size:19px; }
   .gm-head h2{ font-size:15.5px; }
 }
+
+
+/* FAQ-CSS-START (2026-12-23) */
+.faq-sec{ margin-top: 4px; }
+.faq-intro{ font-size: 13px; line-height: 1.7; color: var(--ink-2); margin: 0 0 10px; }
+.faq-list{ display: grid; gap: 12px; }
+.faq-item{ border-top: 1px dotted var(--line); padding-top: 10px; }
+.faq-item:first-child{ border-top: 0; padding-top: 0; }
+.faq-q{ font-family: var(--font-serif); font-size: 15px; line-height: 1.5; margin: 0 0 4px; color: var(--ink); }
+.faq-a{ font-size: 13px; line-height: 1.75; color: var(--ink-2); margin: 0; }
+@media (max-width: 420px){
+  .faq-q{ font-size: 14.5px; }
+  .faq-a{ font-size: 12.5px; }
+}
+/* FAQ-CSS-END */
 </style>
+<!-- FAQ-LD-START -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ko",
+  "url": "https://go4910-dev.github.io/unsecheop/",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "사주팔자와 타로는 정말 무료인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 사주 명식·오행·십신·10년 대운·2026·2027 세운·오늘의 운세·타로 3장은 모두 무료예요. 회원가입이나 로그인도 필요 없습니다. 입력한 생년월일시는 서버로 보내지 않고 이 기기(브라우저) 안에만 저장돼요. 유료 상품은 62쪽 PDF 「2027 심층 가이드」 한 가지뿐입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "만세력은 어떤 기준으로 계산하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "24절기의 태양 황경으로 월주를 정하고, 한국천문연구원의 절기 시각과 비교해 검증했어요. 일주는 2000년 1월 1일 戊午일을 기준으로 한 60갑자 계산법을 쓰고, 음력은 1900~2100년 표준 음력표로 양력으로 바꿔요. 출생 지역의 진태양시(경도 차 + 균시차)를 보정하고, 자시 기준도 조자시·야자시 중에서 고를 수 있어요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "태어난 시간을 모르면 어떻게 하나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "태어난 시를 ‘모름’으로 두면 연·월·일주의 여섯 글자로 풀이하고, 대운은 정오 기준으로 계산해요. 시간을 알고 있으면 시주까지 넣어 4주 8자를 모두 세웁니다. 자정 전후나 진태양시 보정으로 시가 바뀌는 경계에 태어났다면 고급 설정에서 자시 기준과 출생 지역을 맞춰 보세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료 풀이와 62쪽 유료 가이드는 무엇이 다른가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "무료 풀이는 명식·오행·십신·대운·2026·2027 세운·오늘의 운세·타로까지 ‘언제’를 보여 줘요. 62쪽 「2027 심층 가이드」(4,900원, 1회 결제·구독 없음)는 5부 구성으로 일간별 2027년 12개월 표와 월별 캘린더, 오행을 보완하는 7일·30일 실행법, 타로 22장 워크북을 담아 ‘그 달에 무엇을 할지’를 알려 줍니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 정미년 운세는 어떻게 보나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027년은 立春(2027년 2월 4일)부터 丁未年이에요. 내 일간과 2027년 간지의 오행·십신 관계를 보고 12개월 흐름과 가장 도움이 되는 달, 조심할 달을 풀어요. 결과는 참고와 자기 성찰을 위한 것이고 미래를 단정하지 않아요. 중요한 결정은 직접 판단하세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과를 저장하거나 공유할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "결과 화면의 버튼으로 1080×1600 크기의 사주 결과 카드와 타로 3장 카드를 PNG 이미지로 저장할 수 있어요. 결과 텍스트를 복사해 메모나 메신저에 붙여 넣을 수도 있습니다. 모든 계산은 브라우저 안에서 이뤄지고, 설치할 앱이나 프로그램은 없어요."
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ-LD-END -->
 </head>
 <body>
 <div class="app">
@@ -1035,6 +1110,38 @@ body.modal-open{ overflow:hidden; }
       <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-9706636371252464" data-ad-format="auto" data-full-width-responsive="true"></ins>
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </aside>
+    <!-- FAQ-SECTION-START (2026-12-23) 검색·AI 인용용 정적 FAQ. FAQPage JSON-LD와 같은 문장 -->
+    <section class="paper-card faq-sec" id="faq" aria-labelledby="faq-title">
+      <div class="sec-head"><span class="sec-mark" aria-hidden="true">問</span><h2 id="faq-title">자주 묻는 질문</h2></div>
+      <p class="faq-intro">운세첩을 쓰기 전에 많이 묻는 것들을 모았어요.</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 class="faq-q">사주팔자와 타로는 정말 무료인가요?</h3>
+          <p class="faq-a">네. 사주 명식·오행·십신·10년 대운·2026·2027 세운·오늘의 운세·타로 3장은 모두 무료예요. 회원가입이나 로그인도 필요 없습니다. 입력한 생년월일시는 서버로 보내지 않고 이 기기(브라우저) 안에만 저장돼요. 유료 상품은 62쪽 PDF 「2027 심층 가이드」 한 가지뿐입니다.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">만세력은 어떤 기준으로 계산하나요?</h3>
+          <p class="faq-a">24절기의 태양 황경으로 월주를 정하고, 한국천문연구원의 절기 시각과 비교해 검증했어요. 일주는 2000년 1월 1일 戊午일을 기준으로 한 60갑자 계산법을 쓰고, 음력은 1900~2100년 표준 음력표로 양력으로 바꿔요. 출생 지역의 진태양시(경도 차 + 균시차)를 보정하고, 자시 기준도 조자시·야자시 중에서 고를 수 있어요.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">태어난 시간을 모르면 어떻게 하나요?</h3>
+          <p class="faq-a">태어난 시를 ‘모름’으로 두면 연·월·일주의 여섯 글자로 풀이하고, 대운은 정오 기준으로 계산해요. 시간을 알고 있으면 시주까지 넣어 4주 8자를 모두 세웁니다. 자정 전후나 진태양시 보정으로 시가 바뀌는 경계에 태어났다면 고급 설정에서 자시 기준과 출생 지역을 맞춰 보세요.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">무료 풀이와 62쪽 유료 가이드는 무엇이 다른가요?</h3>
+          <p class="faq-a">무료 풀이는 명식·오행·십신·대운·2026·2027 세운·오늘의 운세·타로까지 ‘언제’를 보여 줘요. 62쪽 「2027 심층 가이드」(4,900원, 1회 결제·구독 없음)는 5부 구성으로 일간별 2027년 12개월 표와 월별 캘린더, 오행을 보완하는 7일·30일 실행법, 타로 22장 워크북을 담아 ‘그 달에 무엇을 할지’를 알려 줍니다.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">2027년 정미년 운세는 어떻게 보나요?</h3>
+          <p class="faq-a">2027년은 立春(2027년 2월 4일)부터 丁未年이에요. 내 일간과 2027년 간지의 오행·십신 관계를 보고 12개월 흐름과 가장 도움이 되는 달, 조심할 달을 풀어요. 결과는 참고와 자기 성찰을 위한 것이고 미래를 단정하지 않아요. 중요한 결정은 직접 판단하세요.</p>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-q">결과를 저장하거나 공유할 수 있나요?</h3>
+          <p class="faq-a">결과 화면의 버튼으로 1080×1600 크기의 사주 결과 카드와 타로 3장 카드를 PNG 이미지로 저장할 수 있어요. 결과 텍스트를 복사해 메모나 메신저에 붙여 넣을 수도 있습니다. 모든 계산은 브라우저 안에서 이뤄지고, 설치할 앱이나 프로그램은 없어요.</p>
+        </div>
+      </div>
+    </section>
+    <!-- FAQ-SECTION-END -->
   </main>
 
   <footer class="site-foot">
