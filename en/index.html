@@ -1004,7 +1004,7 @@ body.modal-open{ overflow:hidden; }
 }
 </script>
 <!-- FAQ-LD-END -->
-<!-- GA4 (2026-12-25): single page_view carrying inbound utm_content as content param -->
+<!-- GA4 (2026-12-25): auto page_view (Enhanced Measurement) + inbound utm_content as config params -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-52L9DR7C27"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -1021,13 +1021,15 @@ body.modal-open{ overflow:hidden; }
         q[k] = v;
       });
     } catch (e) {}
-    var pv = { page_location: location.href, page_title: document.title, language: lang };
-    if (q.utm_content) pv.content = q.utm_content;
-    if (q.utm_source) pv.source = q.utm_source;
-    if (q.utm_medium) pv.medium = q.utm_medium;
-    if (q.utm_campaign) pv.campaign = q.utm_campaign;
-    gtag('config', 'G-52L9DR7C27', { send_page_view: false });
-    gtag('event', 'page_view', pv);
+    /* GA4 Enhanced Measurement sends the one page_view of this load (page load page_view cannot be
+       turned off); we only attach the inbound UTM values as Google tag config parameters. */
+    var cfg = { page_title: document.title };
+    if (q.utm_content) cfg.content = q.utm_content;
+    if (q.utm_source) cfg.source = q.utm_source;
+    if (q.utm_medium) cfg.medium = q.utm_medium;
+    if (q.utm_campaign) cfg.campaign = q.utm_campaign;
+    if (q.utm_content || q.utm_campaign) cfg.site_lang = lang;
+    gtag('config', 'G-52L9DR7C27', cfg);
   })();
 </script>
 </head>
@@ -3165,7 +3167,7 @@ body.modal-open{ overflow:hidden; }
     var gaKey = gaResultKey(profile);
     if (!opts.restore && state.lastSajuKey !== gaKey) {
       state.lastSajuKey = gaKey;
-      gaEvent('saju_result_complete', { language: 'en', day_master_index: calc.dayStem, useful_element_index: calc.useful });
+      gaEvent('saju_result_complete', { site_lang: 'en', day_master_index: calc.dayStem, useful_element_index: calc.useful });
     }
     var pd = $('partner-desc');
     if (pd) {
@@ -3225,14 +3227,14 @@ body.modal-open{ overflow:hidden; }
     });
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
-      gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', language: 'en' });
+      gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'en' });
       if (paid.getAttribute('href') === '#' || paid.hasAttribute('data-placeholder')) {
         e.preventDefault();
         toast('Connect a checkout link here and payment will start from this spot.');
       }
     });
     var pvBtn = $('btn-preview-guide');
-    if (pvBtn) pvBtn.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'preview_guide', language: 'en' }); openGuidePreview(); });
+    if (pvBtn) pvBtn.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'preview_guide', site_lang: 'en' }); openGuidePreview(); });
     var pvCl = $('btn-preview-close');
     if (pvCl) pvCl.addEventListener('click', function () { closeGuidePreview(); });
     var pvCl2 = $('btn-preview-close2');
@@ -3747,7 +3749,7 @@ body.modal-open{ overflow:hidden; }
       $('tarot-status').textContent = card.name + (d.reversed ? ' (Reversed)' : '') + ' revealed. ' + left + ' card' + (left > 1 ? 's' : '') + ' to go.';
     } else {
       $('tarot-status').textContent = 'All three cards are open. Read your interpretation below.';
-      gaEvent('tarot_result_complete', { spread: '3card', language: 'en' });
+      gaEvent('tarot_result_complete', { spread: '3card', site_lang: 'en' });
       var reading = $('tarot-reading');
       reading.innerHTML = S.renderTarotReading(state.tarot);
       reading.hidden = false;
