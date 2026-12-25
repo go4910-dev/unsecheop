@@ -2996,7 +2996,7 @@ body.modal-open{ overflow:hidden; }
     $('saju-grid').classList.add('has-result');
     bindResultEvents(calc);
     var gaKey = gaResultKey(profile);
-    if (state.lastSajuKey !== gaKey) {
+    if (!opts.restore && state.lastSajuKey !== gaKey) {
       state.lastSajuKey = gaKey;
       gaEvent('saju_result_complete', { language: 'ko', day_master_index: calc.dayStem, useful_element_index: calc.useful });
     }
@@ -3663,7 +3663,7 @@ body.modal-open{ overflow:hidden; }
         var p = JSON.parse(raw);
         if (p && p.year && p.month && p.day) {
           fillForm(p);
-          runCompute(p, { scroll: false });
+          runCompute(p, { scroll: false, restore: true });
         }
       } catch (e) { /* 저장값이 깨져 있으면 무시 */ }
     }
