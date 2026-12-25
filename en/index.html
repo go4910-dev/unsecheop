@@ -1004,6 +1004,32 @@ body.modal-open{ overflow:hidden; }
 }
 </script>
 <!-- FAQ-LD-END -->
+<!-- GA4 (2026-12-25): single page_view carrying inbound utm_content as content param -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-52L9DR7C27"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  gtag('js', new Date());
+  (function () {
+    var q = {}, lang = 'en';
+    try {
+      (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
+        if (!kv) return;
+        var i = kv.indexOf('=');
+        var k = decodeURIComponent(i < 0 ? kv : kv.slice(0, i));
+        var v = decodeURIComponent((i < 0 ? '' : kv.slice(i + 1)).replace(/\+/g, ' '));
+        q[k] = v;
+      });
+    } catch (e) {}
+    var pv = { page_location: location.href, page_title: document.title, language: lang };
+    if (q.utm_content) pv.content = q.utm_content;
+    if (q.utm_source) pv.source = q.utm_source;
+    if (q.utm_medium) pv.medium = q.utm_medium;
+    if (q.utm_campaign) pv.campaign = q.utm_campaign;
+    gtag('config', 'G-52L9DR7C27', { send_page_view: false });
+    gtag('event', 'page_view', pv);
+  })();
+</script>
 </head>
 <body>
 <div class="app">
@@ -2909,6 +2935,19 @@ body.modal-open{ overflow:hidden; }
   function $(id) { return document.getElementById(id); }
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
   function clamp(n, a, b) { return Math.max(a, Math.min(b, n)); }
+  /* ---------- GA4 (2026-12-25): result-complete + CTA click events ---------- */
+  function gaEvent(name, params) {
+    try { if (typeof window !== 'undefined' && window.gtag) window.gtag('event', name, params || {}); } catch (e) { /* noop */ }
+  }
+  function gaResultKey(profile) {
+    try {
+      var t = (S && S.getToday) ? S.getToday() : { dateStr: '' };
+      return [profile.cal, profile.year, profile.month, profile.day,
+        (profile.hour === null || profile.hour === undefined) ? '' : profile.hour,
+        profile.gender, profile.jasi, (profile.tzMin === null || profile.tzMin === undefined) ? '' : profile.tzMin,
+        t.dateStr].join('|');
+    } catch (e) { return ''; }
+  }
 
   var STORE_KEY = 'unsecheop_en_v1_profile';
   var EL_COLORS = ['#2c7652', '#bf3627', '#a6731c', '#79736a', '#1f3245'];
@@ -3123,6 +3162,11 @@ body.modal-open{ overflow:hidden; }
     resultEl.hidden = false;
     $('saju-grid').classList.add('has-result');
     bindResultEvents(calc);
+    var gaKey = gaResultKey(profile);
+    if (state.lastSajuKey !== gaKey) {
+      state.lastSajuKey = gaKey;
+      gaEvent('saju_result_complete', { language: 'en', day_master_index: calc.dayStem, useful_element_index: calc.useful });
+    }
     var pd = $('partner-desc');
     if (pd) {
       var lk = calc.today.lucky;
@@ -3181,13 +3225,14 @@ body.modal-open{ overflow:hidden; }
     });
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
+      gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', language: 'en' });
       if (paid.getAttribute('href') === '#' || paid.hasAttribute('data-placeholder')) {
         e.preventDefault();
         toast('Connect a checkout link here and payment will start from this spot.');
       }
     });
     var pvBtn = $('btn-preview-guide');
-    if (pvBtn) pvBtn.addEventListener('click', function () { openGuidePreview(); });
+    if (pvBtn) pvBtn.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'preview_guide', language: 'en' }); openGuidePreview(); });
     var pvCl = $('btn-preview-close');
     if (pvCl) pvCl.addEventListener('click', function () { closeGuidePreview(); });
     var pvCl2 = $('btn-preview-close2');
@@ -3702,6 +3747,7 @@ body.modal-open{ overflow:hidden; }
       $('tarot-status').textContent = card.name + (d.reversed ? ' (Reversed)' : '') + ' revealed. ' + left + ' card' + (left > 1 ? 's' : '') + ' to go.';
     } else {
       $('tarot-status').textContent = 'All three cards are open. Read your interpretation below.';
+      gaEvent('tarot_result_complete', { spread: '3card', language: 'en' });
       var reading = $('tarot-reading');
       reading.innerHTML = S.renderTarotReading(state.tarot);
       reading.hidden = false;
