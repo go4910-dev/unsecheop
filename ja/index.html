@@ -1011,33 +1011,14 @@ body.modal-open{ overflow:hidden; }
 }
 </script>
 <!-- FAQ-LD-END -->
-<!-- GA4 (2026-12-25): auto page_view (Enhanced Measurement) + inbound utm_content as config params -->
+<!-- GA4 (2026-12-25): GA4 Enhanced Measurement sends the single page_view per load (with the URL's utm_content);
+     send_page_view:false stops the config page_view so it is not counted twice. -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-52L9DR7C27"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
   gtag('js', new Date());
-  (function () {
-    var q = {}, lang = 'ja';
-    try {
-      (location.search || '').replace(/^\?/, '').split('&').forEach(function (kv) {
-        if (!kv) return;
-        var i = kv.indexOf('=');
-        var k = decodeURIComponent(i < 0 ? kv : kv.slice(0, i));
-        var v = decodeURIComponent((i < 0 ? '' : kv.slice(i + 1)).replace(/\+/g, ' '));
-        q[k] = v;
-      });
-    } catch (e) {}
-    /* GA4 Enhanced Measurement sends the one page_view of this load (page load page_view cannot be
-       turned off); we only attach the inbound UTM values as Google tag config parameters. */
-    var cfg = { page_title: document.title };
-    if (q.utm_content) cfg.content = q.utm_content;
-    if (q.utm_source) cfg.source = q.utm_source;
-    if (q.utm_medium) cfg.medium = q.utm_medium;
-    if (q.utm_campaign) cfg.campaign = q.utm_campaign;
-    if (q.utm_content || q.utm_campaign) cfg.site_lang = lang;
-    gtag('config', 'G-52L9DR7C27', cfg);
-  })();
+  gtag('config', 'G-52L9DR7C27', { send_page_view: false });
 </script>
 </head>
 <body>
