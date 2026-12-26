@@ -2546,8 +2546,8 @@ body.modal-open{ overflow:hidden; }
       '<p class="premium-anchor"><b>一杯手搖飲的價格。</b> NT$159（約 US$4.99 · Gumroad 結帳 US$4.99）一次買斷，換 2027 年十二個月的行動日曆。</p>' +
       '<div class="premium-chips"><span>一次買斷・不訂閱</span><span>結帳後立即下載</span><span>英文版＋韓文版 PDF</span></div>' +
       '<p class="premium-fit"><b>不適合這樣的人：</b>想要一對一論命或斷定吉凶的人。這裡不賣開運商品、不做恐嚇式推銷，也沒有加購改運的項目。</p>' +
-      '<button class="btn-primary" type="button" id="btn-premium">看看鎖定報告裡有什麼</button>' +
-      '<div class="premium-detail" id="premium-detail" hidden>' +
+      /* 2026-12-26 day6: purchase area (compare table, #paid-link, preview button) is shown by default — SetTalk #775/#783 */
+      '<div class="premium-detail" id="premium-detail">' +
       freePaidTable() +
       '<p>62 頁 PDF《2027 Four Pillars & Tarot In-Depth Guide》收錄日主別 2027 年逐月流勢、五行平衡實踐法與 22 張塔羅工作簿。結帳後即可立即下載。先翻到第二部你的<b>' + dayMaster + '日主章節</b>，把十二個月表對照第三部的逐月行事曆一起看。</p>' +
       '<p class="ph-note">英文版（62 頁），並附完整韓文版 PDF。</p>' +
@@ -3219,13 +3219,7 @@ body.modal-open{ overflow:hidden; }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
-    var premBtn = $('btn-premium');
-    if (premBtn) premBtn.addEventListener('click', function () {
-      var det = $('premium-detail');
-      if (!det) return;
-      det.hidden = !det.hidden;
-      premBtn.textContent = det.hidden ? '看看鎖定報告裡有什麼' : '收合內容';
-    });
+    /* 2026-12-26 day6: #premium-detail is visible by default — the #btn-premium gate toggle was removed. */
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
       gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'zh-tw' });

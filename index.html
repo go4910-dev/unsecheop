@@ -2424,8 +2424,8 @@ body.modal-open{ overflow:hidden; }
       '<p class="premium-anchor"><b>하루 13원꼴, 커피 한 잔 값.</b> 1회 결제로 2027년 열두 달을 내내 꺼내 봅니다.</p>' +
       '<div class="premium-chips"><span>구독 없음 · 1회 결제</span><span>결제 후 즉시 다운로드</span><span>Gumroad 안전 결제</span></div>' +
       '<p class="premium-fit"><b>이런 분에겐 맞지 않아요.</b> 1:1 맞춤 감정이나 “몇 월에 반드시 오른다”는 단정이 필요하신 분.</p>' +
-      '<button class="btn-primary" type="button" id="btn-premium">잠긴 리포트 자세히 보기</button>' +
-      '<div class="premium-detail" id="premium-detail" hidden>' +
+      /* 2026-12-26 day6: purchase area (compare table, #paid-link, preview button) is shown by default — SetTalk #775/#783 */
+      '<div class="premium-detail" id="premium-detail">' +
       freePaidTable() +
       '<p>62쪽 PDF 「2027 심층 가이드」에 십간별 2027년 월별 흐름, 오행 보완 실행법, 타로 22장 워크북이 담겨 있습니다. 결제 후 즉시 다운로드됩니다. 2부에서 <b>' + dayMaster + ' 일간 챕터</b>를 펼치고, 3부 월별 캘린더와 나란히 놓고 보세요.</p>' +
       '<p class="ph-note">국문판 62쪽과 영문판(Unsecheop 2027 In-Depth Guide) PDF가 함께 포함됩니다.</p>' +
@@ -3047,13 +3047,7 @@ body.modal-open{ overflow:hidden; }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
-    var premBtn = $('btn-premium');
-    if (premBtn) premBtn.addEventListener('click', function () {
-      var det = $('premium-detail');
-      if (!det) return;
-      det.hidden = !det.hidden;
-      premBtn.textContent = det.hidden ? '잠긴 리포트 자세히 보기' : '상세 안내 접기';
-    });
+    /* 2026-12-26 day6: #premium-detail is visible by default — the #btn-premium gate toggle was removed. */
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
       gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'ko' });

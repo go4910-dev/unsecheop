@@ -2560,8 +2560,8 @@ body.modal-open{ overflow:hidden; }
       '<p class="premium-anchor"><b>コーヒー1杯ほど。</b> ¥780（約$4.99・Gumroad決済はUS$4.99）の買い切りで、2027年の十二か月を手元に。</p>' +
       '<div class="premium-chips"><span>買い切り・サブスクなし</span><span>購入後すぐダウンロード</span><span>英語版＋韓国語版</span></div>' +
       '<p class="premium-fit"><b>こんな方には向きません。</b> 1対1の鑑定や、未来を断定する言葉を求める方。追加の開運グッズや高額な案内はありません。</p>' +
-      '<button class="btn-primary" type="button" id="btn-premium">有料レポートの中身を見る</button>' +
-      '<div class="premium-detail" id="premium-detail" hidden>' +
+      /* 2026-12-26 day6: purchase area (compare table, #paid-link, preview button) is shown by default — SetTalk #775/#783 */
+      '<div class="premium-detail" id="premium-detail">' +
       freePaidTable() +
       '<p>62ページのPDF「2027 Four Pillars & Tarot In-Depth Guide」に、日主別の2027年月別の流れ、五行バランスの実践法、22枚のタロットワークブックを収録しています。ご購入後すぐにダウンロードできます。まずは第2部の<b>' + dm + 'の章</b>を開き、十二か月表を第3部の月別カレンダーと並べてお使いください。</p>' +
       '<p class="ph-note">英語版（62ページ）に、韓国語版の完全版PDFをボーナスとして同梱しています。</p>' +
@@ -3233,13 +3233,7 @@ body.modal-open{ overflow:hidden; }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
-    var premBtn = $('btn-premium');
-    if (premBtn) premBtn.addEventListener('click', function () {
-      var det = $('premium-detail');
-      if (!det) return;
-      det.hidden = !det.hidden;
-      premBtn.textContent = det.hidden ? '有料レポートの中身を見る' : '詳細を閉じる';
-    });
+    /* 2026-12-26 day6: #premium-detail is visible by default — the #btn-premium gate toggle was removed. */
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
       gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'ja' });

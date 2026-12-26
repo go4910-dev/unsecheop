@@ -2565,8 +2565,8 @@ body.modal-open{ overflow:hidden; }
       '<p class="premium-anchor"><b>Less than a café latte.</b> One payment for a 62-page roadmap you will reopen all year.</p>' +
       '<div class="premium-chips"><span>One-time payment · no subscription</span><span>Instant PDF download</span><span>English + Korean editions</span></div>' +
       '<p class="premium-fit"><b>Not for you if</b> you want a fixed prediction or a personalized 1:1 reading. This is a self-guided workbook for reflection and planning.</p>' +
-      '<button class="btn-primary" type="button" id="btn-premium">See what is inside the locked report</button>' +
-      '<div class="premium-detail" id="premium-detail" hidden>' +
+      /* 2026-12-26 day6: purchase area (compare table, #paid-link, preview button) is shown by default — SetTalk #775/#783 */
+      '<div class="premium-detail" id="premium-detail">' +
       freePaidTable() +
       '<p>The 62-page PDF “2027 Four Pillars & Tarot In-Depth Guide” covers your Day Master chapters, a 2027 month-by-month calendar, five-element balance practices and a 22-card tarot workbook. Instant download after checkout. Open Part 2 and turn to <b>your ' + dayMaster + ' chapter</b> and its 12-month table first.</p>' +
       '<p class="ph-note">English edition (62 pages), with the complete Korean edition included as a bonus PDF.</p>' +
@@ -3244,13 +3244,7 @@ body.modal-open{ overflow:hidden; }
     });
     var saveBtn = $('btn-save-card');
     if (saveBtn) saveBtn.addEventListener('click', function () { saveShareCard(calc); });
-    var premBtn = $('btn-premium');
-    if (premBtn) premBtn.addEventListener('click', function () {
-      var det = $('premium-detail');
-      if (!det) return;
-      det.hidden = !det.hidden;
-      premBtn.textContent = det.hidden ? 'See what is inside the locked report' : 'Hide details';
-    });
+    /* 2026-12-26 day6: #premium-detail is visible by default — the #btn-premium gate toggle was removed. */
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
       gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'en' });
