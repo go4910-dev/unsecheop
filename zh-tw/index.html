@@ -964,6 +964,22 @@ body.modal-open{ overflow:hidden; }
 .term-guide .tg-line + .tg-line{ margin-top:5px; padding-top:5px; border-top:1px dotted var(--line); }
 .term-guide .tg-line b{ color:var(--ink); }
 .foot-meta a{ color:var(--ink-2); text-decoration:underline; }
+/* ---------- 2026-12-27 day7: landing guide CTA · PDF language note · KO language banner ---------- */
+.landing-guide{ margin-top:14px; }
+.landing-guide .lg-lead{ font-size:13.5px; line-height:1.75; color:var(--ink-2); margin:0 0 8px; }
+.landing-guide .lg-lead b{ color:var(--ink); }
+.lg-points{ margin:0 0 10px; padding:0; list-style:none; }
+.lg-points li{ font-size:12.5px; line-height:1.65; color:var(--ink-2); padding:5px 0; border-top:1px dotted var(--line); }
+.lg-points li b{ color:var(--ink); }
+.lg-points li em{ font-style:normal; color:var(--muted); font-size:11.5px; margin-left:4px; }
+.lg-actions{ display:flex; flex-direction:column; gap:8px; }
+.lg-actions .btn-preview-guide, .lg-actions .paid-link-btn{ width:100%; }
+.pdf-lang-note{ margin:0 0 8px; padding:7px 9px; border:1px dashed var(--gold); border-radius:2px; background:var(--paper-3); font-size:11.5px; line-height:1.6; color:var(--ink-2); }
+.lg-actions + .pv-hint{ margin-top:8px; }
+.saju-grid.has-result + .landing-guide{ display:none; }
+.lang-banner{ display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:6px 10px; padding:8px 12px; background:var(--ink); color:var(--paper-3); font-size:12.5px; line-height:1.5; text-align:center; }
+.lang-banner[hidden]{ display:none; }
+.lang-banner a{ color:#fdf3df; font-weight:700; text-decoration:underline; }
 </style>
 <!-- FAQ-LD-START -->
 <script type="application/ld+json">
@@ -978,7 +994,7 @@ body.modal-open{ overflow:hidden; }
       "name": "四柱八字和塔羅真的免費嗎？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁「2027 In-Depth Guide」PDF。"
+        "text": "是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁《2027 四柱八字・塔羅深度指南》（英文版）PDF。"
       }
     },
     {
@@ -1002,7 +1018,7 @@ body.modal-open{ overflow:hidden; }
       "name": "免費解讀和 62 頁付費指南差在哪裡？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的「2027 In-Depth Guide」（US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。"
+        "text": "免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的《2027 四柱八字・塔羅深度指南》（英文版，US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。目前付費指南 PDF 為英文版（62 頁），繁體中文版準備中。"
       }
     },
     {
@@ -1055,6 +1071,8 @@ body.modal-open{ overflow:hidden; }
       <a class="lang-switch is-current" href="./" hreflang="zh-TW" lang="zh-Hant" aria-current="page">繁體中文</a>
     </nav>
     <p class="lede">從你出生的八個字，讀出日主、五行、今日流動、十年大運與 2026–2027 運勢，全都攤在一頁上。</p>
+    <!-- 2026-12-27 day7: 2027 新年運勢 hook (SetTalk #851) -->
+    <p class="landing-2027" id="landing-2027-hook"><b>2027 丁未年新年運勢</b> — 用自己的八字免費看最好的月份、該守的月份與 12 個月流勢。</p>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="解讀選單">
@@ -1134,6 +1152,23 @@ body.modal-open{ overflow:hidden; }
 
         <section id="saju-result" class="result-col" hidden aria-live="polite" aria-label="四柱八字解讀結果"></section>
       </div>
+      <!-- 2026-12-27 day7: first-screen guide CTA — 62 頁指南 · 免費 3 頁試讀 · 官方 Gumroad 連結 (SetTalk #843/#848/#851/#863/#864) -->
+    <section class="paper-card landing-guide" id="landing-guide" aria-labelledby="landing-guide-title">
+      <div class="sec-head"><span class="sec-mark" aria-hidden="true">秘</span><h2 id="landing-guide-title">62 頁 2027 深度指南</h2></div>
+      <p class="lg-lead">免費排盤讓你看見「什麼時候」。62 頁的<b>《2027 四柱八字・塔羅深度指南》</b>告訴你<b>那個月該衝什麼、該守什麼</b>——日主專章十二個月表、逐月行事曆、五行調養實踐法，以及 22 張塔羅工作簿，一本收齊。</p>
+      <ul class="lg-points">
+        <li><b>第 2 部</b> 你的日主專章 — 2027 年總評、依強弱的建議、三個行動、十二個月表 <em>p.7–27</em></li>
+        <li><b>第 3 部</b> 逐月核心行事曆 — 每月「該做・該避」 <em>p.28</em></li>
+        <li><b>第 4・5 部</b> 五行平衡 7 日・30 日計畫，22 張塔羅工作簿 <em>p.31–60</em></li>
+      </ul>
+      <p class="pdf-lang-note" id="landing-pdf-lang-note">※ 目前付費指南 PDF 為英文版（62 頁），繁體中文版準備中。</p>
+      <div class="lg-actions">
+        <button class="btn-ghost btn-preview-guide" type="button" id="landing-preview-btn">免費試讀 62 頁指南的 3 個實際頁面<span class="pv-tag">免費</span></button>
+        <a class="btn-primary paid-link-btn" id="landing-paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">購買 2027 深度指南 PDF — US$4.99・立即下載</a>
+      </div>
+      <p class="pv-hint">試讀為 PDF 實際內文 3 頁（第 1 部總論 p.4・日主專章 p.7・逐月行事曆 p.28）。Gumroad 一次買斷・不訂閱・結帳後立即下載。</p>
+    </section>
+    <div id="landing-modal-host"></div>
     </section>
 
     <!-- ================= 今日塔羅 ================= -->
@@ -1175,7 +1210,7 @@ body.modal-open{ overflow:hidden; }
       <div class="faq-list">
         <div class="faq-item">
           <h3 class="faq-q">四柱八字和塔羅真的免費嗎？</h3>
-          <p class="faq-a">是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁「2027 In-Depth Guide」PDF。</p>
+          <p class="faq-a">是的。命盤、五行平衡、十神、十年大運、2026 與 2027 年運勢、今日運勢與三張塔羅全部免費，也不需要註冊或登入。你輸入的出生年月日時不會送到伺服器，只保存在這台裝置的瀏覽器裡。唯一的付費商品是選購的 62 頁《2027 四柱八字・塔羅深度指南》（英文版）PDF。</p>
         </div>
         <div class="faq-item">
           <h3 class="faq-q">曆法是依什麼基準計算？</h3>
@@ -1187,7 +1222,7 @@ body.modal-open{ overflow:hidden; }
         </div>
         <div class="faq-item">
           <h3 class="faq-q">免費解讀和 62 頁付費指南差在哪裡？</h3>
-          <p class="faq-a">免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的「2027 In-Depth Guide」（US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。</p>
+          <p class="faq-a">免費解讀讓你看見「什麼時候」：命盤、五行、十神、大運、2026 與 2027 年運勢、今日運勢與塔羅。62 頁的《2027 四柱八字・塔羅深度指南》（英文版，US$4.99，一次買斷、不訂閱）則告訴你「那個月該做什麼」：依日主分章的 12 個月表、逐月行事曆、五行調養的 7 日與 30 日實踐法，以及 22 張塔羅牌的工作簿。目前付費指南 PDF 為英文版（62 頁），繁體中文版準備中。</p>
         </div>
         <div class="faq-item">
           <h3 class="faq-q">2027 丁未年的運勢怎麼看？</h3>
@@ -1263,8 +1298,11 @@ body.modal-open{ overflow:hidden; }
   var ELEM_SHORT = ["木", "火", "土", "金", "水"];
   var YEAR_KEYWORDS = {"비견": "自主・獨立", "겁재": "競爭・留意支出", "식신": "表達・成果", "상관": "突破・表現", "편재": "機會・拓展", "정재": "穩定・儲蓄", "편관": "壓力→成長", "정관": "名譽・責任", "편인": "專注・洞察", "정인": "學習・貴人"};
   var GUIDE_SAMPLE = {"toc": [["前言", "如何使用本書・找出你的日主", 3], ["第1部", "2027 丁未年總論", 4], ["第2部", "十干日主 2027 年流勢", 7], ["第3部", "2027 逐月核心行事曆", 28], ["第4部", "五行平衡實踐法", 31], ["第5部", "22 張塔羅深度解讀工作簿", 38], ["附錄", "2027 一頁總結・筆記・說明", 61]], "part1": {"h": "Ding-Wei: the 43rd year of the sixty-year cycle", "p": "2027 is Ding-Wei (丁未) — the heavenly stem Ding (yin fire) meeting the earthly branch Wei (yin earth). It is the 43rd year of the sixty-year cycle; the previous Ding-Wei year was 1967 and the next is 2087. In Saju, the year does not begin on January 1: the Ding-Wei energy starts around Li Chun (立春, the start of spring) on February 4, 2027 and runs until early February 2028.", "page": 4}, "part3page": 28, "months": [{"pillar": "Ren-Yin · Feb 4 – Mar 5", "title": "Water and wood begin", "desc": "The year opens with Li Chun. Ren Water feeds Yin Wood: a good time for plans, learning, and planting seeds. Write the year's intentions in three sentences.", "do": "Set yearly goals, start study, make new contacts, morning walks", "avoid": "Hasty conclusions, overspending, carrying winter inertia"}, {"pillar": "Ding-Wei · Jul 7 – Aug 7", "title": "Fu-Yin month: harvest and dryness", "desc": "The month pillar repeats the year pillar. Prepared work can come to fruition, but moods, stagnation, and dryness are more likely. Pause before big decisions.", "do": "Finish and publish work, health check-up, hydration and sleep, review second-half plans", "avoid": "Impulsive contracts, moving, marriage, investments, unmanaged anger"}], "dm": {"甲": {"s": "把才華亮出來、化為成果的一年 — 傷官生正財，言語與企劃直接變成收入與名聲。", "p": "For Jia Wood, 2027 is a 'Hurting Officer generates Wealth' year. The year stem Ding is Hurting Officer; Wei's main qi Ji is Direct Wealth. Like a tall tree flowering and then bearing fruit, the expertise, ideas, and plans you have cultivated can come out into the open, and income and reputation follow. Wei also holds Ding (Hurting Officer) and Yi (Rob Wealth), so your output may involve peers, juniors, and competition.", "t": ["Choose one piece of work to publish in spring (Mar–May) in advance", "Put quotes, contracts, and amounts in writing the same day", "When angry, answer 24 hours later"], "m": ["Tidy ideas and plans; quietly build strength", "Learning, documents, and helpful advice arrive", "Widen opportunity with peers; agree on shares", "Competition sharpens your planning and talent", "Peak expression — watch your words and content", "Results and income land; check the contract", "Busy outward activity; money and duty arrive together", "Steady income, recognition, and advancement", "Pressure and spending grow; avoid risky investment", "Official papers, credentials, and procedure help you", "Rest and study to recharge", "Year-end closing and next year's design"]}, "乙": {"s": "累積成為收入的一年 — 食神生偏財，溫柔踏實的實踐化為金錢與機會。", "p": "For Yi Wood, 2027 is an 'Eating God generates Wealth' year: Ding is Eating God and Wei's main qi Ji is Indirect Wealth. A flower or vine grows flexibly with the season and bears fruit — Yi's sensitivity, warmth, and practical touch turn directly into income. Yi hidden in Wei points to shares to be divided with peers; Indirect Wealth suggests side income, projects, and new sources beyond a salary.", "t": ["Start one side-income experiment in May–July", "Track income and expenses once a week", "Bring warm color, flowers, and sunlight into daily life"], "m": ["Mentors advise and peers help you start", "Inspiration, study, and precious alone time grow", "Balance competition and collaboration; set shares", "Your voice and ideas come into view", "Active expression; a good month to present work", "Practice turns into income; watch spending", "Stable position and rules; salary and contracts", "Opportunity with pressure; stay planned", "Responsibility, recognition, and signed agreements", "Turn pressure into learning and advice", "Rest, study, and inner substance", "Sketch next year and keep the substance"]}, "丙": {"s": "分享光芒、避免過熱的一年 — 劫財與傷官同來，調節競爭、表達與支出。", "p": "For Bing Fire, 2027 brings Ding as Rob Wealth and Wei's Ji as Hurting Officer. The sun meets another fire: passion doubles, and the energy flows out through Earth as visible output. Peers, rivals, and collaborators make themselves known, and the urge to speak and show things your way grows.", "t": ["Document roles and shares for partnerships", "Treat water, sleep, and rest as appointments in May–July", "Cut late-night events and use morning sunlight"], "m": ["Outside pressure meets new learning", "Official position, recognition, and papers", "Ideas turn into finished output", "Learning and peer support; vitality rises", "Peak energy — watch rivalry and spending", "Expression shows; beware overheating", "Work converts into money", "Expertise and income; check the contract", "Activity and spending both grow", "Responsibility, rules, and a turn to stability", "Rest and tidy up; don't overdo it", "Wrap up and prepare for next year"]}, "丁": {"s": "打磨自己的光、留下名字的一年 — 比肩、食神讓主體性與創作滋長。", "p": "For Ding Fire, 2027 is a Friend (Ding) and Eating God (Wei's Ji) year. Another flame sits beside you: self-direction, pride, and peer awareness sharpen, while Eating God shapes that light into calm, finished work. A candle lights the room with its own flame and, melting, fills the vessel (Earth).", "t": ["Build one signature that carries your name or style", "Agree on money and roles with peers in writing", "Work in the morning instead of at night; cut caffeine and alcohol"], "m": ["Official opportunity, papers, and helpful people", "Inspiration under pressure; guard your mind", "Learning and expression meet", "Inspiration and rivalry arrive; pace yourself", "Flame highest — watch spending and fatigue", "Your name shows; publish the work", "Words and skill turn into income", "Skill and side income; records matter", "Steady income and expression together", "Opportunity, responsibility, and contracts", "Official decisions and energy management", "Wrap up and prepare for next year"]}, "戊": {"s": "打好根基、與同伴一起築起的一年 — 正印、劫財讓學習與人脈成為資產。", "p": "For Wu Earth, 2027 is Ding as Direct Resource and Wei's Ji as Rob Wealth. As firelight warms the mountain, study, documents, credentials, and senior support put down roots — and people, siblings, and peers gather on that ground to build together. Earth grows thick: trust and stability increase, but too much earth can mean stubbornness, stagnation, and silence.", "t": ["Make one qualification or course your first goal of the year", "Review partnerships, loans, and guarantees in writing before signing", "Drink water daily and walk or do cardio for 30 minutes"], "m": ["Outward activity, spending, and responsibility grow", "Steady income and official recognition", "Collaborate with peers under pressure", "Learning, recognition, and helpful documents", "Learning and support; watch overheating", "Build the base; share fairly with peers", "Make finished work with peers", "Rivalry and expression; manage emotions", "Activity and creation; manage spending", "Flexible words and opportunity", "Wealth opens; contracts and budgets", "Year-end closing and preparation"]}, "己": {"s": "耕自己的田、磨練本事的一年 — 偏印、比肩讓自學與自己的領域成長。", "p": "For Ji Earth, 2027 is Ding as Indirect Resource and Wei's Ji as Friend. Sunlight falls on rich soil and the crop ripens. Indirect Resource is the drive to dig into what no one teaches you; Friend is the independence that makes it yours. A good year for a job change, starting something, deepening expertise, or studying for credentials.", "t": ["Choose one qualification or course to finish this year", "Create your own price list and standards", "After 30 minutes of thinking alone, ask someone"], "m": ["Steady work, income, and rules take shape", "Opportunity and pressure; don't overreach", "Responsibility and peers; sort out roles", "Turn pressure into learning", "Study, credentials, and support", "Focus on your field; avoid isolation", "Collaborate and express; watch spending", "Show your output and expertise", "Rivalry and expression; steady your emotions", "Skill turns into income", "Money and deals; keep records", "Closing and next year's plan"]}, "庚": {"s": "原石經過鍛鍊、找到位置的一年 — 正官、正印官印相生，正式肯定與晉升的氣運。", "p": "For Geng Metal, 2027 is Ding as Direct Officer and Wei's Ji as Direct Resource — Officer produces Resource, which supports the Day Master. The forge fire tempers the metal and the earth holds it. Good for exams, promotion, credentials, public service, and recognition within organizations; responsible positions may come. Yi (Direct Wealth) hidden in Wei hints at unseen results and expected reward.", "t": ["Plan exams, credentials, or promotion attempts for Feb–May", "Follow rules but put reports and agreements in writing", "Quit smoking, practice breathing, and drink water for lungs and skin"], "m": ["Ideas and side income open up", "Talent earns income", "Opportunity and documents; avoid greed", "Results and responsibility; contracts", "Busy official work; manage energy", "Promotion, credentials, and recognition", "Outside advice and peer support", "Credentials, papers, and competition", "Show your capability; avoid going it alone", "Make work with peers; watch spending", "Expression, works, and presentation", "Wrap up and design next year"]}, "辛": {"s": "精密被打磨出價值的一年 — 偏官、偏印殺印相生，把壓力化為實力。", "p": "For Xin Metal, 2027 is Ding as Indirect Officer and Wei's Ji as Indirect Resource — 'Killings produce Resource.' A jewel is tempered in fire and its brilliance is set in earth. Outside pressure and exacting standards actually sharpen your skill and raise your credentials and expertise. Yi (Indirect Wealth) hidden in Wei is an unspoken opportunity or side income.", "t": ["Break big pressure into small goals and finish one at a time", "Invest time and money in a craft or credential course", "Turn screens off an hour before bed; breathe and stretch"], "m": ["Talent and income; mind your words", "Opportunity and side income; keep records", "Steady income and learning together", "Opportunity, responsibility, and contracts", "Official work and rivalry; avoid overwork", "Turn pressure into skill; steady sensitivity", "Support and credentials; balance rivalry", "Show your expertise", "Peers and papers; watch spending", "Expression, works, and collaboration", "Ideas and presentations; rest needed", "Tidy up and prepare for next year"]}, "壬": {"s": "大河與日光相遇、結出果實的一年 — 正財、正官財官雙美，丁壬合帶來人脈的機會。", "p": "For Ren Water, 2027 pairs Ding (Direct Wealth) with Wei's Ji (Direct Officer) — wealth and office together. Moreover, Ren and Ding combine (丁壬合): as the sea holds sunlight and gleams on its surface, money and position arrive through people, bonds, and contracts. Yi (Hurting Officer) hidden in Wei says words, ideas, and expression are the tools of that process.", "t": ["Review contract terms for three days before deciding", "Talk finances and goals with your partner this year", "Protect Water energy with sleep, hydration, and warm baths"], "m": ["Peers, ideas, and the year's start", "Rivalry and expression; mind your words", "Planning and responsibility together", "Talent and income; avoid greed", "Wealth opens wide; manage spending", "Opportunity for contracts, promotion, marriage", "Turn duty and pressure into learning", "Official recognition and credentials", "Advice and planning; do not hurry", "Support, peers, and recovery", "Drive peaks; watch overwork and rivalry", "Closing and next year's design"]}, "癸": {"s": "甘露潤土、花開綻放的一年 — 偏財、偏官帶來機會與責任，食神從中調和。", "p": "For Gui Water, 2027 brings Ding as Indirect Wealth and Wei's Ji as Indirect Officer. As gentle rain moistens dry soil and wakes the seed, unexpected opportunities, side income, and movement appear together with pressure and change. Yi (Eating God) hidden in Wei is the way to handle them: through expression and skill.", "t": ["Pick at most three new opportunities and focus", "Set automatic savings and a budget to stop leaks", "Meditate 10 minutes daily and warm your body with warm water"], "m": ["Peers and expression; watch spending", "Your own voice and talent grow", "Skill and responsibility arrive together", "Steady income and skill on display", "Wealth is active; watch spending", "Opportunity and responsibility at once", "Official recognition and credentials", "Turn pressure into craft and expertise", "Support, papers, and promotion", "Advice and rivalry; manage energy", "Drive and rivalry peak; avoid overwork", "Wrap up and prepare for next year"]}}};
-  var L10N = {"brandName": "Unsecheop", "cardSub": "四柱八字 · 今日運勢", "heroTitle": "2027 一眼總覽", "heroKicker": "日", "kwLabel": "2027 關鍵詞", "bestLabel": "順風月份", "worstLabel": "該守月份", "stat2027": "2027 總運", "statToday": "今日運勢", "statSupport": "助日主之氣", "pts": "分", "radarTitle": "五行平衡", "cardRadar": "五行平衡", "teaser": "免費排盤告訴你「什麼時候」。<b>那幾個月該衝什麼、該收什麼</b>，寫在 62 頁指南的十二個月表與逐月行事曆裡。", "ctaHero": "看看那幾個月該做什麼 →", "badgeBalance": "補 ", "pvBtn": "免費試讀 62 頁指南的 3 個實際頁面", "pvBtnTag": "免費", "pvHint": "購買前免費看 — 第 1 部總論 p.4・你的日主專章 p.7・第 3 部逐月行事曆 p.28，PDF 原文照登。", "pvKicker": "2027 In-Depth Guide · 62 頁 PDF · 試讀", "pvTitle": "購買之前，先讀 3 個實際內頁", "pvClose": "關閉試讀", "pvPart1": "第 1 部 · 2027 丁未年總論", "pvPart1More": "……後續內文全數收錄於第 1 部 3 頁之中。", "pvPart2": "第 2 部 · 你的日主專章", "pvMyDm": "日主專章試讀", "pvTips": "2027 三個實際行動", "pvMonthKeys": "十二個月一行指南（自立春起）", "pvPart3": "第 3 部 · 2027 逐月核心行事曆", "pvCalTitle": "逐月行事曆實際樣張 — 兩個月", "pvDo": "該做", "pvAvoid": "該避", "pvCalMore": "其餘 10 個月與每月「該做・該避」，全都收在第 3 部。", "pvTocTitle": "完整目錄與頁碼", "pvPriceNote": "2027 In-Depth Guide · 62 頁 PDF · 英文版＋韓文版 · 購買後立即下載", "priceHtml": "NT$159<small>（約 US$4.99）</small>", "pvBuy": "購買 62 頁指南 — US$4.99", "pvClose2": "關閉並繼續看免費排盤", "pvNote": "以下為英文版指南（全 62 頁）的實際內文摘錄；指南本體為英文版＋韓文版。日主總評、第一段、三個行動與十二個月一行指南亦為原文。", "fpFree": "免費排盤", "fpPaid": "62 頁指南", "fpRows": [["2027 大方向與逐月分數", "十二個月十神表＋每月該做・該避"], ["日主一行性格", "你的日主專章——總評、依強弱的建議、三個行動"], ["五行數量與補足五行", "不足五行的 7 日・30 日實踐計畫"], ["今日塔羅三張", "22 張塔羅工作簿・3 種牌陣"]], "fpCaption": "先用免費排盤看個夠，需要更深時再入手。", "mLabels": ["2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月", "1月"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "Unsecheop — 二十四節氣・四柱八字・今日運勢", "cardFooter2": "你的日主是什麼？免費排盤 → go4910-dev.github.io/unsecheop/zh-tw/", "cardTagline": "隨時帶在身邊的八字帖 · Unsecheop", "cYou": "我", "cHourUnknown": "時辰不明", "cTodayLabel": "今日運勢", "cWealth": "財運", "cLove": "感情", "cCareer": "事業", "cColor": "幸運色", "cNum": "數字", "cDir": "方位", "cTime": "時辰", "cSupport": "補足五行", "upLabel": "正位", "revLabel": "逆位", "tarotSaveBtn": "儲存塔羅牌卡圖像", "tarotCardSub": "今日塔羅三張", "tarotReading": "今日塔羅一句話", "tarotHint": "心裡想著一個問題，把三張牌讀成過去、現在與建議。", "tarotFooter1": "Unsecheop — 今日塔羅三張", "tarotFooter2": "抽今天的塔羅 → go4910-dev.github.io/unsecheop/zh-tw/", "tarotDisclaimer": "僅供參考與娛樂", "tarotSaved": "已儲存塔羅牌卡圖像", "tarotSaveFail": "無法產生圖像，請改用複製塔羅解讀", "tarotSaveBlocked": "此處無法下載圖像，請改用複製塔羅解讀", "pihKicker": "免費排盤還沒說、只寫在 62 頁指南裡的兩行", "pihL1Label": "第 2 部・{dm}日主專章（{p2}）", "pihL1Body": "2027 總評、依強弱的建議、三個行動、十二個月十神表。專章開頭寫著：「{s}」。", "pihL2Label": "第 3 部・逐月行事曆（{p3}）", "pihL2Body": "順風月份（{best}）的「該做」、該守月份（{worst}）的「該避」，每月各一行，十二個月全部收錄。", "paidSub": "結帳後立即下載・一次買斷・不訂閱", "tarotShareBtn": "分享塔羅，和朋友比比看"};
+  var L10N = {"brandName": "Unsecheop", "cardSub": "四柱八字 · 今日運勢", "heroTitle": "2027 一眼總覽", "heroKicker": "日", "kwLabel": "2027 關鍵詞", "bestLabel": "順風月份", "worstLabel": "該守月份", "stat2027": "2027 總運", "statToday": "今日運勢", "statSupport": "助日主之氣", "pts": "分", "radarTitle": "五行平衡", "cardRadar": "五行平衡", "teaser": "免費排盤告訴你「什麼時候」。<b>那幾個月該衝什麼、該收什麼</b>，寫在 62 頁指南的十二個月表與逐月行事曆裡。", "ctaHero": "看看那幾個月該做什麼 →", "badgeBalance": "補 ", "pvBtn": "免費試讀 62 頁指南的 3 個實際頁面", "pvBtnTag": "免費", "pvHint": "購買前免費看 — 第 1 部總論 p.4・你的日主專章 p.7・第 3 部逐月行事曆 p.28，PDF 原文照登。", "pvKicker": "2027 四柱八字・塔羅深度指南 · 62 頁 PDF（英文版）· 試讀", "pvTitle": "購買之前，先讀 3 個實際內頁", "pvClose": "關閉試讀", "pvPart1": "第 1 部 · 2027 丁未年總論", "pvPart1More": "……後續內文全數收錄於第 1 部 3 頁之中。", "pvPart2": "第 2 部 · 你的日主專章", "pvMyDm": "日主專章試讀", "pvTips": "2027 三個實際行動", "pvMonthKeys": "十二個月一行指南（自立春起）", "pvPart3": "第 3 部 · 2027 逐月核心行事曆", "pvCalTitle": "逐月行事曆實際樣張 — 兩個月", "pvDo": "該做", "pvAvoid": "該避", "pvCalMore": "其餘 10 個月與每月「該做・該避」，全都收在第 3 部。", "pvTocTitle": "完整目錄與頁碼", "pvPriceNote": "2027 四柱八字・塔羅深度指南 · 62 頁 PDF（英文版）· 購買後立即下載", "priceHtml": "NT$159<small>（約 US$4.99）</small>", "pvBuy": "購買 62 頁指南 — US$4.99", "pvClose2": "關閉並繼續看免費排盤", "pvNote": "以下為英文版指南（全 62 頁）的實際內文摘錄；指南本體目前為英文版＋韓文版，繁體中文版準備中。日主總評、第一段、三個行動與十二個月一行指南亦為原文。", "fpFree": "免費排盤", "fpPaid": "62 頁指南", "fpRows": [["2027 大方向與逐月分數", "十二個月十神表＋每月該做・該避"], ["日主一行性格", "你的日主專章——總評、依強弱的建議、三個行動"], ["五行數量與補足五行", "不足五行的 7 日・30 日實踐計畫"], ["今日塔羅三張", "22 張塔羅工作簿・3 種牌陣"]], "fpCaption": "先用免費排盤看個夠，需要更深時再入手。", "mLabels": ["2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月", "1月"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "Unsecheop — 二十四節氣・四柱八字・今日運勢", "cardFooter2": "你的日主是什麼？免費排盤 → go4910-dev.github.io/unsecheop/zh-tw/", "cardTagline": "隨時帶在身邊的八字帖 · Unsecheop", "cYou": "我", "cHourUnknown": "時辰不明", "cTodayLabel": "今日運勢", "cWealth": "財運", "cLove": "感情", "cCareer": "事業", "cColor": "幸運色", "cNum": "數字", "cDir": "方位", "cTime": "時辰", "cSupport": "補足五行", "upLabel": "正位", "revLabel": "逆位", "tarotSaveBtn": "儲存塔羅牌卡圖像", "tarotCardSub": "今日塔羅三張", "tarotReading": "今日塔羅一句話", "tarotHint": "心裡想著一個問題，把三張牌讀成過去、現在與建議。", "tarotFooter1": "Unsecheop — 今日塔羅三張", "tarotFooter2": "抽今天的塔羅 → go4910-dev.github.io/unsecheop/zh-tw/", "tarotDisclaimer": "僅供參考與娛樂", "tarotSaved": "已儲存塔羅牌卡圖像", "tarotSaveFail": "無法產生圖像，請改用複製塔羅解讀", "tarotSaveBlocked": "此處無法下載圖像，請改用複製塔羅解讀", "pihKicker": "免費排盤還沒說、只寫在 62 頁指南裡的兩行", "pihL1Label": "第 2 部・{dm}日主專章（{p2}）", "pihL1Body": "2027 總評、依強弱的建議、三個行動、十二個月十神表。專章開頭寫著：「{s}」。", "pihL2Label": "第 3 部・逐月行事曆（{p3}）", "pihL2Body": "順風月份（{best}）的「該做」、該守月份（{worst}）的「該避」，每月各一行，十二個月全部收錄。", "paidSub": "結帳後立即下載・一次買斷・不訂閱", "tarotShareBtn": "分享塔羅，和朋友比比看"};
   /* ===== 2026-12-23 v2 data end ===== */
+  /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
+  L10N.pvLandingTag = '（樣本 — 輸入出生日期後就會顯示你的日主專章）';
+  L10N.pdfLangNote = '※ 目前付費指南 PDF 為英文版（62 頁），繁體中文版準備中。';
 
   /* ---------- small helpers ---------- */
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
@@ -2507,7 +2545,7 @@ body.modal-open{ overflow:hidden; }
       '<div class="premium-hook">' +
       '<p class="hook-kicker">2027 丁未年 · ' + calc.dayGanji + '日 · 日主' + dayMaster + '</p>' +
       '<p class="hook-head">2027 年，你的轉機落在 <b>' + bestM + '</b>；該守的月份是 <b>' + worstM + '</b>。</p>' +
-      '<p class="hook-sub">免費排盤告訴你「什麼時候」，但沒告訴你「那時該做什麼、該避什麼」。62 頁的《2027 In-Depth Guide》用你的<b>' + dayMaster + '日主章節</b>、逐月行事曆與<b>' + uName + '</b>的五行調養法，把這一年排成一張可執行的行程表。</p>' +
+      '<p class="hook-sub">免費排盤告訴你「什麼時候」，但沒告訴你「那時該做什麼、該避什麼」。62 頁的《2027 四柱八字・塔羅深度指南》用你的<b>' + dayMaster + '日主章節</b>、逐月行事曆與<b>' + uName + '</b>的五行調養法，把這一年排成一張可執行的行程表。</p>' +
       '</div>' +
       '<div class="premium-inline-hook" id="premium-inline-hook">' +
       '<p class="pih-kicker">' + esc(L10N.pihKicker) + '</p>' +
@@ -2515,13 +2553,13 @@ body.modal-open{ overflow:hidden; }
       '<p class="pih-line"><span class="pih-num">2</span>' + _pih2 + '</p>' +
       '</div>' +
       '<p class="premium-title">免費命盤說完了「你是誰」。2027 剩下的事，寫在這一本。</p>' +
-      '<p class="body">免費解讀讓你看見自己的命盤與 2027 丁未年的大方向。62 頁的《2027 In-Depth Guide》再往下走一步：十干日主各自的 2027 年總評與十二個月表、依節氣劃分的逐月行事曆（該做什麼、該避什麼）、補足五行不足的 7 日與 30 日實踐，以及 22 張塔羅的書寫式工作簿，一本收齊。</p>' +
+      '<p class="body">免費解讀讓你看見自己的命盤與 2027 丁未年的大方向。62 頁的《2027 四柱八字・塔羅深度指南》再往下走一步：十干日主各自的 2027 年總評與十二個月表、依節氣劃分的逐月行事曆（該做什麼、該避什麼）、補足五行不足的 7 日與 30 日實踐，以及 22 張塔羅的書寫式工作簿，一本收齊。</p>' +
       '<div class="locked-wrap">' +
       '<div class="blurred" aria-hidden="true">' +
       '<p>丁是陰火。與太陽般的丙不同，丁像燭火、燈籠、星光——在近處小小地、久久地亮著的火。因此丁年裡，長久而穩定的表達、文字、手藝與細節，比引人注目的大事更能長久發光。</p>' +
       '<p>2027 年的四個關鍵字——① 展現：把只準備著、一直擱置的學習、作品、作品集或提案拿出來給世界看的好年。② 精修：比起大塊的份量，細節更重要；比起粗糙的點子，一句清楚的話更重要…</p>' +
       '</div>' +
-      '<div class="locked-veil">2027 In-Depth Guide 內文預覽</div>' +
+      '<div class="locked-veil">2027 深度指南 內文預覽</div>' +
       '</div>' +
       '<ul class="locked-chapters">' +
       '<li><span>第1部</span> 2027 丁未年總論 — 丁未之氣、四個關鍵字 <em>3p</em></li>' +
@@ -2532,6 +2570,7 @@ body.modal-open{ overflow:hidden; }
       '<li><span>附錄</span> 2027 一頁總結・塔羅占卜筆記 <em>2p</em></li>' +
       '</ul>' +
       '<div class="preview-cta">' +
+      '<p class="pdf-lang-note" id="pdf-lang-note-preview">' + esc(L10N.pdfLangNote) + '</p>' +
       '<button class="btn-ghost btn-preview-guide" type="button" id="btn-preview-guide">' +
       esc(L10N.pvBtn) + '<span class="pv-tag">' + esc(L10N.pvBtnTag) + '</span></button>' +
       '<p class="pv-hint">' + esc(L10N.pvHint) + '</p>' +
@@ -2542,16 +2581,17 @@ body.modal-open{ overflow:hidden; }
       '<li><b>' + uName + '的五行平衡實踐</b> — 不足自我檢測、7 日與 30 日調整計畫</li>' +
       '<li><b>22 張塔羅工作簿</b> — 大阿卡納正逆位關鍵字、2027 年視角、兩個提問與書寫空間、3 種牌陣</li>' +
       '</ul>' +
-      '<div class="price-row"><span class="price">NT$159<small>（約 US$4.99）</small></span><span class="price-note">2027 In-Depth Guide · 62 頁 PDF · 英文版＋韓文版 · 購買後立即下載（Gumroad 結帳 · US$4.99）</span></div>' +
+      '<div class="price-row"><span class="price">NT$159<small>（約 US$4.99）</small></span><span class="price-note">2027 四柱八字・塔羅深度指南 · 62 頁 PDF（英文版）· 購買後立即下載（Gumroad 結帳 · US$4.99）</span></div>' +
       '<p class="premium-anchor"><b>一杯手搖飲的價格。</b> NT$159（約 US$4.99 · Gumroad 結帳 US$4.99）一次買斷，換 2027 年十二個月的行動日曆。</p>' +
       '<div class="premium-chips"><span>一次買斷・不訂閱</span><span>結帳後立即下載</span><span>英文版＋韓文版 PDF</span></div>' +
       '<p class="premium-fit"><b>不適合這樣的人：</b>想要一對一論命或斷定吉凶的人。這裡不賣開運商品、不做恐嚇式推銷，也沒有加購改運的項目。</p>' +
       /* 2026-12-26 day6: purchase area (compare table, #paid-link, preview button) is shown by default — SetTalk #775/#783 */
       '<div class="premium-detail" id="premium-detail">' +
       freePaidTable() +
-      '<p>62 頁 PDF《2027 Four Pillars & Tarot In-Depth Guide》收錄日主別 2027 年逐月流勢、五行平衡實踐法與 22 張塔羅工作簿。結帳後即可立即下載。先翻到第二部你的<b>' + dayMaster + '日主章節</b>，把十二個月表對照第三部的逐月行事曆一起看。</p>' +
+      '<p>62 頁 PDF《2027 四柱八字・塔羅深度指南》（英文版）收錄日主別 2027 年逐月流勢、五行平衡實踐法與 22 張塔羅工作簿。結帳後即可立即下載。先翻到第二部你的<b>' + dayMaster + '日主章節</b>，把十二個月表對照第三部的逐月行事曆一起看。</p>' +
       '<p class="ph-note">英文版（62 頁），並附完整韓文版 PDF。</p>' +
-      '<a class="btn-primary paid-link-btn" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">購買 2027 In-Depth Guide PDF — US$4.99・立即下載</a>' +
+      '<a class="btn-primary paid-link-btn" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">購買 2027 深度指南 PDF — US$4.99・立即下載</a>' +
+      '<p class="pdf-lang-note paid-lang-note" id="pdf-lang-note-paid">' + esc(L10N.pdfLangNote) + '</p>' +
       '<p class="paid-sub">' + esc(L10N.paidSub) + '</p>' +
       '<p class="pd-fine">數位商品，無實體寄送。因屬立即下載商品，下載後恕不接受單純反悔退費；若檔案無法開啟，請直接回覆購買收據，會立即處理。</p>' +
       '<p class="pd-note">八字與塔羅是自我認識與規劃的參考工具，不是絕對預言，也不能取代醫療、法律、投資或財務建議。</p>' +
@@ -2664,7 +2704,7 @@ body.modal-open{ overflow:hidden; }
       '<thead><tr><th>' + esc(L10N.fpFree) + '</th><th>' + esc(L10N.fpPaid) + '</th></tr></thead>' +
       '<tbody>' + rows + '</tbody></table>';
   }
-  function renderGuidePreview(calc) {
+  function renderGuidePreview(calc, landing) {
     var GS = GUIDE_SAMPLE;
     if (!GS) return '';
     var dm = GS.dm[GAN[calc.dayStem]] || GS.dm[GAN[0]];
@@ -2699,7 +2739,7 @@ body.modal-open{ overflow:hidden; }
           '</section>' +
           '<section class="gm-page gm-page-dm">' +
             '<div class="gm-page-meta"><span>' + esc(L10N.pvPart2) + '</span><span>p.7–27</span></div>' +
-            '<h3>' + esc(GAN[calc.dayStem] + ' ' + L10N.pvMyDm) + '</h3>' +
+            '<h3>' + esc(GAN[calc.dayStem] + ' ' + L10N.pvMyDm + (landing ? (L10N.pvLandingTag || '') : '')) + '</h3>' +
             '<p class="gm-summary">' + esc(dm.s) + '</p>' +
             '<p>' + esc(dm.p) + '</p>' +
             '<h4>' + esc(L10N.pvTips) + '</h4>' +
@@ -2920,7 +2960,7 @@ body.modal-open{ overflow:hidden; }
     dateGanji: dateGanji, getToday: getToday, getKstToday: getKstToday, kstString: kstString, tzString: tzString, fmtTz: fmtTz,
     drawTarot: drawTarot, tarotShareText: tarotShareText,
     renderSaju: renderSaju, renderTarotBoard: renderTarotBoard, renderTarotReading: renderTarotReading,
-    L10N: L10N, GUIDE_SAMPLE: GUIDE_SAMPLE, ELEM_SHORT: ELEM_SHORT, yearBadges: yearBadges
+    L10N: L10N, GUIDE_SAMPLE: GUIDE_SAMPLE, ELEM_SHORT: ELEM_SHORT, yearBadges: yearBadges, renderGuidePreview: renderGuidePreview
   };
   global.SJ = SJ;
 })(typeof window !== 'undefined' ? window : globalThis);
@@ -3164,6 +3204,8 @@ body.modal-open{ overflow:hidden; }
     resultEl.innerHTML = S.renderSaju(calc);
     resultEl.hidden = false;
     $('saju-grid').classList.add('has-result');
+    var lhost = $('landing-modal-host');
+    if (lhost) lhost.innerHTML = ''; /* 2026-12-27 day7: result modal replaces the landing modal (no duplicate #guide-modal ids) */
     bindResultEvents(calc);
     var gaKey = gaResultKey(profile);
     if (!opts.restore && state.lastSajuKey !== gaKey) {
@@ -3782,7 +3824,26 @@ body.modal-open{ overflow:hidden; }
   }
 
   /* ---------- init ---------- */
+  /* ---------- 2026-12-27 day7: first-screen guide CTA + landing preview modal ---------- */
+  function initLanding() {
+    var lhost = $('landing-modal-host');
+    if (lhost && typeof S.renderGuidePreview === 'function') {
+      try { lhost.innerHTML = S.renderGuidePreview({ dayStem: 0 }, true); } catch (e) { /* noop */ }
+      var pvCl = $('btn-preview-close');
+      if (pvCl) pvCl.addEventListener('click', function () { closeGuidePreview(); });
+      var pvCl2 = $('btn-preview-close2');
+      if (pvCl2) pvCl2.addEventListener('click', function () { closeGuidePreview(); });
+      var pvBk = $('guide-modal-backdrop');
+      if (pvBk) pvBk.addEventListener('click', function () { closeGuidePreview(); });
+    }
+    var lpv = $('landing-preview-btn');
+    if (lpv) lpv.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'landing_preview', site_lang: 'zh-tw' }); openGuidePreview(); });
+    var lpaid = $('landing-paid-link');
+    if (lpaid) lpaid.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'landing_paid_link', link_url: lpaid.getAttribute('href') || '', site_lang: 'zh-tw' }); });
+  }
+
   function init() {
+    initLanding();
     document.addEventListener('keydown', function (e) {
       if (e && e.key === 'Escape') { var gm = $('guide-modal'); if (gm && !gm.hidden) closeGuidePreview(); }
     });
