@@ -870,6 +870,7 @@ body.modal-open{ overflow:hidden; }
 .gm-page > *{ position:relative; }
 .gm-page-meta{ display:flex; justify-content:space-between; gap:8px; font-size:10.5px; font-weight:700; letter-spacing:.04em; color:var(--red); margin-bottom:6px; }
 .gm-page h3{ font-family:var(--font-serif); font-size:16.5px; line-height:1.45; margin:0 0 8px; }
+.gm-page p.gm-sample-note{ margin:-2px 0 8px; font-size:11.5px; line-height:1.6; color:var(--muted); }
 .gm-page h4{ font-family:var(--font-serif); font-size:13.5px; margin:10px 0 5px; color:var(--ink); }
 .gm-page p{ font-size:13px; line-height:1.78; color:var(--ink-2); }
 .gm-page .gm-summary{ font-family:var(--font-serif); font-size:14.5px; font-weight:700; line-height:1.6; color:var(--ink); margin-bottom:6px; }
@@ -946,6 +947,9 @@ body.modal-open{ overflow:hidden; }
 .btn-share-cta{ border-color:var(--gold); background:var(--paper-3); font-weight:700; }
 .premium-detail .btn-primary{ width:100%; display:flex; align-items:center; justify-content:center; text-align:center; text-decoration:none; padding:8px 12px; line-height:1.35; font-size:16px; letter-spacing:.02em; }
 .paid-sub{ margin:6px 0 0 !important; font-size:11.5px !important; color:var(--muted) !important; text-align:center; }
+.lg-actions .paid-same-note{ margin:0; padding:6px 9px; border:1px dashed var(--gold); border-radius:2px; background:var(--paper-3); font-size:12px; line-height:1.6; color:var(--ink-2); text-align:center; font-weight:600; }
+.premium-detail p.paid-same-note{ margin:6px 0 0; padding:6px 9px; border:1px dashed var(--gold); border-radius:2px; background:var(--paper-3); font-size:12px; line-height:1.6; color:var(--ink-2); text-align:center; font-weight:600; }
+.paid-same-note .paid-fx-note{ display:block; margin-top:2px; font-size:11.5px; font-weight:400; color:var(--muted); }
 /* DAY3-CSS-END */
 /* ---------- 2026-12-26 day5: landing hook · term guide · advice bridge ---------- */
 .landing-hook{ margin-top:10px; padding:10px 12px; border-left:3px solid var(--red); background:linear-gradient(90deg,var(--paper-3),var(--paper)); font-family:var(--font-serif); font-size:15px; line-height:1.6; color:var(--ink); }
@@ -1162,6 +1166,7 @@ body.modal-open{ overflow:hidden; }
       <div class="lg-actions">
         <button class="btn-ghost btn-preview-guide" type="button" id="landing-preview-btn">Preview 3 real pages of the 62-page guide<span class="pv-tag">Free</span></button>
         <a class="btn-primary paid-link-btn" id="landing-paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">Get the 2027 In-Depth Guide PDF — $4.99 · instant download</a>
+        <p class="paid-same-note" id="landing-same-note">Every buyer gets the same 62-page PDF. Find your Day Master among the ten chapters. (Not a personalized report.)</p>
       </div>
       <p class="pv-hint">The preview is 3 real pages of the PDF (Part 1 overview p.4 · Day Master chapter p.8 · monthly calendar p.28). One-time payment on Gumroad · no subscription · instant download.</p>
     </section>
@@ -1318,7 +1323,8 @@ body.modal-open{ overflow:hidden; }
   var L10N = {"brandName": "Unsecheop", "cardSub": "FOUR PILLARS · DAILY FORTUNE", "heroTitle": "2027 at a Glance", "heroKicker": " day", "kwLabel": "2027 KEYWORDS", "bestLabel": "Strongest months", "worstLabel": "Months to protect", "stat2027": "2027 outlook", "statToday": "Today", "statSupport": "Day Master support", "pts": "pts", "radarTitle": "Five Elements balance", "cardRadar": "Balance of the Five Elements", "teaser": "The free chart tells you <b>when</b>. <b>What to push and what to fold in those months</b> is in the 62-page guide — your 12-month table and month-by-month calendar.", "ctaHero": "See what to do in those months →", "badgeBalance": "Balance: ", "pvBtn": "Read 3 real sample pages of the 62-page guide", "pvBtnTag": "Free", "pvHint": "Free before you buy — Part 1 overview p.4 · your Day Master chapter p.8 · Part 3 monthly calendar p.28, exactly as they appear in the PDF.", "pvKicker": "2027 In-Depth Guide · 62-page PDF · Sample", "pvTitle": "Read 3 real pages before you buy", "pvClose": "Close preview", "pvPart1": "Part 1 · The Ding-Wei Year 2027 in Overview", "pvPart1More": "…the full opening runs for 3 pages in Part 1.", "pvPart2": "Part 2 · Your Day Master chapter", "pvMyDm": "Day Master chapter sample", "pvTips": "Three actions for 2027", "pvMonthKeys": "12-month one-line guide (from Li Chun)", "pvPart3": "Part 3 · 2027 Month-by-Month Core Calendar", "pvCalTitle": "Monthly calendar — two real sample months", "pvDo": "Do", "pvAvoid": "Avoid", "pvCalMore": "The other 10 months, each with what to do and what to avoid, fill Part 3.", "pvTocTitle": "Full contents and page numbers", "pvPriceNote": "2027 In-Depth Guide · 62-page PDF · instant download", "priceHtml": "$4.99", "pvBuy": "Get the 62-page guide — $4.99", "pvClose2": "Close and keep reading my free chart", "pvNote": "Excerpted from the actual 62-page PDF. Your Day Master summary, first paragraph, three actions and 12-month keys are the real guide text.", "fpFree": "Free reading", "fpPaid": "62-page guide", "fpRows": [["2027 arc and monthly scores", "12-month Ten Gods table + what to do and avoid each month"], ["One-line Day Master traits", "Your Day Master chapter — overview, strength-based advice, 3 actions"], ["Element counts and balancing element", "7-day and 30-day practices for your needed element"], ["Today’s 3 tarot cards", "22-card tarot workbook · 3 spreads"]], "fpCaption": "Explore the free reading first, then go deeper only if it helps.", "mLabels": ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "Unsecheop — 24 Solar Terms · Four Pillars · Daily Fortune", "cardFooter2": "What’s your Day Master? See yours free → go4910-dev.github.io/unsecheop/en/", "cardTagline": "Your pocket Saju almanac · Unsecheop", "cYou": "You", "cHourUnknown": "Hour unknown", "cTodayLabel": "TODAY'S FORTUNE", "cWealth": "Wealth", "cLove": "Love", "cCareer": "Career", "cColor": "Color", "cNum": "No.", "cDir": "Direction", "cTime": "Hours", "cSupport": "Needs support", "upLabel": "Upright", "revLabel": "Reversed", "tarotSaveBtn": "Save tarot card image", "tarotCardSub": "DAILY 3-CARD TAROT", "tarotReading": "Today’s Tarot in One Line", "tarotHint": "Hold one question in mind and read the three cards as Past, Present and Advice.", "tarotFooter1": "Unsecheop — Daily 3-Card Tarot", "tarotFooter2": "Draw your 3 cards → go4910-dev.github.io/unsecheop/en/", "tarotDisclaimer": "For reflection and entertainment", "tarotSaved": "Saved your tarot card image", "tarotSaveFail": "Could not create the image. Please use Copy tarot reading instead.", "tarotSaveBlocked": "Image download is blocked here. Please use Copy tarot reading instead.", "pihKicker": "Two lines that exist only in the 62-page guide", "pihL1Label": "Part 2 · your {dm} Day Master chapter ({p2})", "pihL1Body": "the 2027 overview, strength-based advice, three actions and your 12-month Ten Gods table. First action: “{tip}.”", "pihL2Label": "Part 3 · Month-by-month calendar ({p3})", "pihL2Body": "what to do in {best} and what to avoid in {worst}, one line per month. Sample — July, what to avoid: “{avoid}.”", "paidSub": "Instant download after checkout · one-time payment · no subscription", "tarotShareBtn": "Share & compare your tarot"};
   /* ===== 2026-12-23 v2 data end ===== */
   /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
-  L10N.pvLandingTag = ' (sample — free chart: 12-month summary, chart and luck cycles; 62-page PDF: strength-based advice, practice plans and 22-card tarot)';
+  L10N.pvLandingNote = 'Free chart: 12-month summary, chart and luck cycles. 62-page PDF: strength-based advice, practice plans and 22-card tarot.';
+  L10N.paidSameNote = 'Every buyer gets the same 62-page PDF. Find your Day Master among the ten chapters. (Not a personalized report.)';
 
   /* ---------- small helpers ---------- */
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
@@ -2609,6 +2615,7 @@ body.modal-open{ overflow:hidden; }
       '<p>The 62-page PDF “2027 Four Pillars & Tarot In-Depth Guide” covers your Day Master chapters, a 2027 month-by-month calendar, five-element balance practices and a 22-card tarot workbook. Instant download after checkout. Open Part 2 and turn to <b>your ' + dayMaster + ' chapter</b> and its 12-month table first.</p>' +
       '<p class="ph-note">English edition (62 pages) PDF — your instant download.</p>' +
       '<a class="btn-primary paid-link-btn" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide" target="_blank" rel="noopener">Get the 2027 In-Depth Guide PDF — $4.99 · instant download</a>' +
+      '<p class="paid-same-note" id="paid-same-note">' + esc(L10N.paidSameNote) + '</p>' +
       '<p class="paid-sub">' + esc(L10N.paidSub) + '</p>' +
       '<p class="pd-fine">Digital download — no physical item ships. Because this is an instant download, all sales are final; if a file will not open, reply to your receipt and it will be fixed right away.</p>' +
       '<p class="pd-note">Saju and tarot here are tools for reflection and planning, not fixed predictions, and do not replace medical, legal or financial advice.</p>' +
@@ -2756,7 +2763,8 @@ body.modal-open{ overflow:hidden; }
           '</section>' +
           '<section class="gm-page gm-page-dm">' +
             '<div class="gm-page-meta"><span>' + esc(L10N.pvPart2) + '</span><span>p.8–27</span></div>' +
-            '<h3>' + esc(GAN[calc.dayStem] + ' ' + L10N.pvMyDm + (landing ? (L10N.pvLandingTag || '') : '')) + '</h3>' +
+            '<h3>' + esc(GAN[calc.dayStem] + ' ' + L10N.pvMyDm) + '</h3>' +
+            (landing ? '<p class="gm-sample-note">' + esc(L10N.pvLandingNote || '') + '</p>' : '') +
             '<p class="gm-summary">' + esc(dm.s) + '</p>' +
             '<p>' + esc(dm.p) + '</p>' +
             '<h4>' + esc(L10N.pvTips) + '</h4>' +

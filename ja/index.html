@@ -953,6 +953,9 @@ body.modal-open{ overflow:hidden; }
 .btn-share-cta{ border-color:var(--gold); background:var(--paper-3); font-weight:700; }
 .premium-detail .btn-primary{ width:100%; display:flex; align-items:center; justify-content:center; text-align:center; text-decoration:none; padding:8px 12px; line-height:1.35; font-size:16px; letter-spacing:.02em; }
 .paid-sub{ margin:6px 0 0 !important; font-size:11.5px !important; color:var(--muted) !important; text-align:center; }
+.lg-actions .paid-same-note{ margin:0; padding:6px 9px; border:1px dashed var(--gold); border-radius:2px; background:var(--paper-3); font-size:12px; line-height:1.6; color:var(--ink-2); text-align:center; font-weight:600; }
+.premium-detail p.paid-same-note{ margin:6px 0 0; padding:6px 9px; border:1px dashed var(--gold); border-radius:2px; background:var(--paper-3); font-size:12px; line-height:1.6; color:var(--ink-2); text-align:center; font-weight:600; }
+.paid-same-note .paid-fx-note{ display:block; margin-top:2px; font-size:11.5px; font-weight:400; color:var(--muted); }
 /* DAY3-CSS-END */
 /* ---------- 2026-12-26 day5: landing hook · term guide · advice bridge ---------- */
 .landing-hook{ margin-top:10px; padding:10px 12px; border-left:3px solid var(--red); background:linear-gradient(90deg,var(--paper-3),var(--paper)); font-family:var(--font-serif); font-size:15px; line-height:1.6; color:var(--ink); }
@@ -1170,6 +1173,7 @@ body.modal-open{ overflow:hidden; }
       <div class="lg-actions">
         <button class="btn-ghost btn-preview-guide" type="button" id="landing-preview-btn">62ページガイドの実物3ページを試し読み<span class="pv-tag">無料</span></button>
         <a class="btn-primary paid-link-btn" id="landing-paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide-ja" target="_blank" rel="noopener">2027 深層ガイド PDF を購入 — $4.99・即時ダウンロード</a>
+        <p class="paid-same-note" id="landing-same-note">ご購入者全員に同じ62ページのPDFをお届けします。10の日干の章からご自身の日干を選んでお読みください。（個人別の鑑定書ではありません）</p>
       </div>
       <p class="pv-hint">試し読みはPDFの実本文3ページ（第1部総論 p.4・日主の章 p.8・月別カレンダー p.28）です。Gumroadで買い切り・サブスクなし・購入後すぐダウンロード。</p>
     </section>
@@ -1308,6 +1312,7 @@ body.modal-open{ overflow:hidden; }
   /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
   L10N.pvLandingTag = '（見本 — 無料鑑定は十二か月まとめ・命式・大運、62ページPDFは強弱別の助言・実践プラン・22枚タロット）';
   L10N.pdfLangNote = '※ 日本語版 62ページ PDF を即時ダウンロードできます。';
+  L10N.paidSameNote = 'ご購入者全員に同じ62ページのPDFをお届けします。10の日干の章からご自身の日干を選んでお読みください。（個人別の鑑定書ではありません）';
 
   /* ---------- small helpers ---------- */
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
@@ -2607,6 +2612,7 @@ body.modal-open{ overflow:hidden; }
       '<p>62ページのPDF「2027 四柱推命・タロット深層ガイド（日本語版）」に、日主別の2027年月別の流れ、五行バランスの実践法、22枚のタロットワークブックを収録しています。ご購入後すぐにダウンロードできます。まずは第2部の<b>' + dm + 'の章</b>を開き、十二か月表を第3部の月別カレンダーと並べてお使いください。</p>' +
       '<p class="ph-note">日本語版ガイド（62ページ）PDF 1冊をお届けします。購入後すぐにダウンロードできます。</p>' +
       '<a class="btn-primary paid-link-btn" id="paid-link" href="https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide-ja" target="_blank" rel="noopener">2027 深層ガイド PDF を購入 — $4.99・即時ダウンロード</a>' +
+      '<p class="paid-same-note" id="paid-same-note">' + esc(L10N.paidSameNote) + '</p>' +
       '<p class="pdf-lang-note paid-lang-note" id="pdf-lang-note-paid">' + esc(L10N.pdfLangNote) + '</p>' +
       '<p class="paid-sub">' + esc(L10N.paidSub) + '</p>' +
       '<p class="pd-fine">デジタル商品ですので、ダウンロード後の単純な返品はお受けできません。ファイルが開けない場合は購入レシートに返信してください。すぐに対応します。</p>' +
