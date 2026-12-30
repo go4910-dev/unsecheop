@@ -2892,6 +2892,19 @@ body.modal-open{ overflow:hidden; }
     } catch (e) { return ''; }
   }
 
+  /* 2026-12-30 day10: article attribution + checkout/share events (SetTalk #1625/#1626) */
+  function gaArticleRef() {
+    try {
+      if (typeof location === 'undefined' || !location || !location.search) return '';
+      var m = /[?&]from=(article[123])(?:&|$)/.exec(location.search);
+      return m ? m[1] : '';
+    } catch (e) { return ''; }
+  }
+  function gaCta(name, params) {
+    var ref = gaArticleRef();
+    if (ref) params.from_article = ref;
+    gaEvent(name, params);
+  }
   var STORE_KEY = 'saju_v1_profile';
   var ZHI_KO = ['자', '축', '인', '묘', '진', '사', '오', '미', '신', '유', '술', '해'];
   var EL_CLASS = ['el0', 'el1', 'el2', 'el3', 'el4'];
@@ -3099,6 +3112,7 @@ body.modal-open{ overflow:hidden; }
     });
     var shareBtn = $('btn-share-saju');
     if (shareBtn) shareBtn.addEventListener('click', function () {
+      gaCta('share_click', { share_type: 'saju', site_lang: 'ko' });
       var shareUrl = 'https://go4910-dev.github.io/unsecheop/?utm_source=share&utm_medium=referral&utm_campaign=saju_share';
       var shareText = calc.shareText + '\n' + shareUrl;
       var useNative = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
@@ -3117,14 +3131,15 @@ body.modal-open{ overflow:hidden; }
     /* 2026-12-26 day6: #premium-detail is visible by default — the #btn-premium gate toggle was removed. */
     var paid = $('paid-link');
     if (paid) paid.addEventListener('click', function (e) {
-      gaEvent('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'ko' });
+      gaCta('cta_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'ko' });
+      gaCta('checkout_click', { cta_id: 'paid_link', link_url: paid.getAttribute('href') || '', site_lang: 'ko' });
       if (paid.getAttribute('href') === '#' || paid.hasAttribute('data-placeholder')) {
         e.preventDefault();
         toast('결제 링크를 연결하면 이 자리에서 결제가 시작됩니다.');
       }
     });
     var pvBtn = $('btn-preview-guide');
-    if (pvBtn) pvBtn.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'preview_guide', site_lang: 'ko' }); openGuidePreview(); });
+    if (pvBtn) pvBtn.addEventListener('click', function () { gaCta('cta_click', { cta_id: 'preview_guide', site_lang: 'ko' }); openGuidePreview(); });
     var pvCl = $('btn-preview-close');
     if (pvCl) pvCl.addEventListener('click', function () { closeGuidePreview(); });
     var pvCl2 = $('btn-preview-close2');
@@ -3657,6 +3672,7 @@ body.modal-open{ overflow:hidden; }
     });
     var tShareBtn = $('btn-share-tarot');
     if (tShareBtn) tShareBtn.addEventListener('click', function () {
+      gaCta('share_click', { share_type: 'tarot', site_lang: 'ko' });
       var tUrl = 'https://go4910-dev.github.io/unsecheop/?utm_source=share&utm_medium=referral&utm_campaign=tarot_share#tarot';
       var tShareText = S.tarotShareText(state.tarot) + '\n' + tUrl;
       var canShare = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
@@ -3694,9 +3710,12 @@ body.modal-open{ overflow:hidden; }
       if (pvBk) pvBk.addEventListener('click', function () { closeGuidePreview(); });
     }
     var lpv = $('landing-preview-btn');
-    if (lpv) lpv.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'landing_preview', site_lang: 'ko' }); openGuidePreview(); });
+    if (lpv) lpv.addEventListener('click', function () { gaCta('cta_click', { cta_id: 'landing_preview', site_lang: 'ko' }); openGuidePreview(); });
     var lpaid = $('landing-paid-link');
-    if (lpaid) lpaid.addEventListener('click', function () { gaEvent('cta_click', { cta_id: 'landing_paid_link', link_url: lpaid.getAttribute('href') || '', site_lang: 'ko' }); });
+    if (lpaid) lpaid.addEventListener('click', function () { gaCta('cta_click', { cta_id: 'landing_paid_link', link_url: lpaid.getAttribute('href') || '', site_lang: 'ko' }); });
+    var gsl = $('gift-saju-link');
+    if (gsl) gsl.addEventListener('click', function () { gaCta('cta_click', { cta_id: 'gift_saju_link', link_url: gsl.getAttribute('href') || '', site_lang: 'ko' }); });
+    if (lpaid) lpaid.addEventListener('click', function () { gaCta('checkout_click', { cta_id: 'landing_paid_link', link_url: lpaid.getAttribute('href') || '', site_lang: 'ko' }); });
   }
 
   function init() {

@@ -286,5 +286,18 @@ ul.plain li{ margin:6px 0; }
     <p class="foot-meta" id="ga-notice">Analytics notice: this site uses Google Analytics 4 (G-52L9DR7C27), which sets cookies, to count page views in aggregate. Your birth details are never sent — they stay in this browser. You can block analytics cookies in your browser settings. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
   </footer>
 </div>
+<script>
+(function(){
+  /* 2026-12-30 day10: article CTA click tracking (GA4 cta_click, cta_id + article_id) */
+  function artClick(el, id, href) {
+    if (!el) return;
+    el.addEventListener("click", function() {
+      try { if (window.gtag) window.gtag("event", "cta_click", { cta_id: id, link_url: href, site_lang: "en", article_id: "article2" }); } catch (e) {}
+    });
+  }
+  artClick(document.querySelector(".cta-box a.btn"), "article_free_tool", "https://go4910-dev.github.io/unsecheop/en/?from=article2");
+  artClick(document.querySelector(".cta-box a.btn-secondary"), "article_guide_preview", "https://go4910-dev.github.io/unsecheop/en/?from=article2#landing-guide");
+})();
+</script>
 </body>
 </html>
