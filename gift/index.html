@@ -3022,7 +3022,31 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   }
 
   /* ---------- free teaser data (2026-12-29 #15032/#15035 · 7개 언어 AI 초안, 원어민 검수 미확인) ---------- */
-  var GIFT_BUY_URL = 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027';
+  /* 2026-12-30: Gumroad product per language — each language has its own $6.99 product
+     whose page is written in that language (license keys are verified by the worker
+     against all 7 product ids). */
+  var GIFT_BUY_URLS = {
+    ko: 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-ko',
+    en: 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027',
+    ja: 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-ja',
+    'zh-TW': 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-zh-tw',
+    'zh-CN': 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-zh-cn',
+    ru: 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-ru',
+    hi: 'https://5041559626880.gumroad.com/l/unsecheop-gift-saju-2027-hi'
+  };
+  function giftBuyUrl(lang) {
+    return GIFT_BUY_URLS[lang] || GIFT_BUY_URLS.en;
+  }
+  /* <title> per language (the template's Korean <title> is only the pre-JS default) */
+  var PAGE_TITLE = {
+    ko: '운세첩 선물 사주 리포트 · 2027 정미년',
+    en: 'Unsecheop 2027 Gift Saju Report · Personalized Four Pillars',
+    ja: 'Unsecheop 2027年 ギフト四柱推命レポート',
+    'zh-TW': 'Unsecheop 2027 贈禮八字報告',
+    'zh-CN': 'Unsecheop 2027 赠礼八字报告',
+    ru: 'Подарочный отчёт Саджу 2027 — Unsecheop',
+    hi: '2027 उपहार साजू रिपोर्ट — Unsecheop'
+  };
   var GIFT_PRICE = '$6.99';
   var LOCALE_MAP = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-TW': 'zh-TW', 'zh-CN': 'zh-CN', ru: 'ru-RU', hi: 'hi-IN' };
   var YEAR_KW = {
@@ -3555,7 +3579,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   function teaserBuyHTML() {
     var TT = TEASER[st.lang] || TEASER.ko;
     return '' +
-      '<a class="btn tz-buy" id="teaser-buy" href="' + esc(GIFT_BUY_URL) + '" target="_blank" rel="noopener">' + esc(TT.buyCta) + '</a>' +
+      '<a class="btn tz-buy" id="teaser-buy" href="' + esc(giftBuyUrl(st.lang)) + '" target="_blank" rel="noopener">' + esc(TT.buyCta) + '</a>' +
       '<p class="small tz-buysub">' + esc(TT.buySub) + '</p>' +
       '<p class="small tz-refund" id="teaser-refund">' + esc(TT.refundLine) + '</p>';
   }
@@ -3973,6 +3997,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       });
     } catch (e) {}
     try { document.documentElement.lang = LANG_HTML[st.lang] || st.lang; } catch (e) {}
+    try { document.title = PAGE_TITLE[st.lang] || PAGE_TITLE.ko; } catch (e) {}
   }
   function setLang(lang) {
     st.lang = normLang(lang);
@@ -4054,7 +4079,11 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     downloadHtml: downloadHtml,
     _TX: TX,
     _TEASER: TEASER,
-    _BUY_URL: GIFT_BUY_URL
+    _BUY_URLS: GIFT_BUY_URLS,
+    _BUY_URL: GIFT_BUY_URLS.en,
+    _PAGE_TITLE: PAGE_TITLE,
+    buyUrl: giftBuyUrl,
+    pageTitle: function (lang) { return PAGE_TITLE[lang] || PAGE_TITLE.ko; }
   };
 
   if (typeof document !== 'undefined') {
