@@ -58,6 +58,12 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
 .notice{ font-size:12.5px; color:var(--ink-2); background:#fffaf0; border:1px dashed var(--gold); border-radius:9px; padding:9px 12px; margin:12px 0; }
 .notice.err{ border-color:var(--red); background:#fbeee8; color:var(--red-2); }
 .notice.ok{ border-color:var(--green); background:var(--green-soft); color:var(--green); }
+.groble{ border:1px dashed var(--line-strong); border-radius:10px; background:#fffaf0; padding:8px 12px; margin:0 0 12px; }
+.groble summary{ cursor:pointer; font-size:13px; font-weight:700; color:var(--gold-text); }
+.groble[open] summary{ margin-bottom:6px; }
+.groble .field{ margin:0 0 8px; }
+.groble .notice{ margin:8px 0; }
+.groble .btn{ width:auto; }
 .small{ font-size:12px; color:var(--muted); }
 .confirm-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
 .confirm-item{ border:1px solid var(--line); border-radius:9px; background:#fffdf7; padding:8px 11px; }
@@ -2620,7 +2626,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "이 선물 코드는 다른 사주로 이미 열려 있어요. 같은 사주(생년월일·시간·성별·양력/음력)로만 다시 열 수 있습니다.",
       saveHtmlBtn: "HTML 파일로 저장",
       storageBlockedNotice: "이 브라우저에서는 기기 저장이 막혀 있어요. 지금 HTML 파일이나 PDF로 꼭 저장해 주세요.",
-      timeUnknownShort: "출생시간 모름"
+      timeUnknownShort: "출생시간 모름",
+      grobleToggle: "그로블로 결제하셨나요? 주문번호로 코드 찾기",
+      grobleNote: "그로블 결제 완료 메일·알림톡에 있는 주문번호와 결제할 때 적은 이메일을 넣으면, 이 주문에 발급된 선물 코드를 알려드려요.",
+      grobleOrderLabel: "그로블 주문번호",
+      grobleOrderPlaceholder: "결제 메일·주문조회에 있는 주문번호",
+      grobleEmailLabel: "결제한 이메일",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "코드 찾기",
+      grobleSearching: "주문을 확인하는 중…",
+      grobleFound: "코드를 찾았어요. 아래 ‘선물 코드’ 칸에 넣어 두었습니다.",
+      grobleNotFound: "그로블 주문번호와 이메일을 확인해 주세요.",
+      grobleRefunded: "환불된 주문이에요. 이 주문에서는 코드를 받을 수 없어요.",
+      grobleErrReq: "그로블 주문번호와 결제한 이메일을 모두 입력해 주세요.",
+      grobleErrNet: "통신 오류가 났어요. 잠시 후 다시 시도해 주세요."
     },
     en: {
       title: "2027 Gift Saju Report",
@@ -2684,7 +2703,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "This gift code was already opened with a different chart. Only the same chart (birth date, time, gender and calendar) can reopen it.",
       saveHtmlBtn: "Save as HTML file",
       storageBlockedNotice: "This browser is blocking on-device storage. Please save your report now as an HTML file or PDF.",
-      timeUnknownShort: "time unknown"
+      timeUnknownShort: "time unknown",
+      grobleToggle: "Paid on Groble? Find your code with your order number",
+      grobleNote: "Enter the order number from your Groble receipt and the email you paid with, and we'll show the gift code issued for that order.",
+      grobleOrderLabel: "Groble order number",
+      grobleOrderPlaceholder: "Order number in your receipt",
+      grobleEmailLabel: "Email used at checkout",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "Find my code",
+      grobleSearching: "Checking your order…",
+      grobleFound: "We found your code and put it in the Gift code field below.",
+      grobleNotFound: "Please check your Groble order number and email.",
+      grobleRefunded: "This order was refunded, so no code can be issued for it.",
+      grobleErrReq: "Enter both your Groble order number and the email used at checkout.",
+      grobleErrNet: "Something went wrong. Please try again in a moment."
     },
     ja: {
       title: "2027年 ギフト四柱推命レポート",
@@ -2748,7 +2780,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "このギフトコードは別の命式で既に開かれています。同じ命式（生年月日・出生時刻・性別・新暦/旧暦）でのみ再度開けます。",
       saveHtmlBtn: "HTMLファイルで保存",
       storageBlockedNotice: "このブラウザでは端末への保存がブロックされています。今すぐHTMLファイルかPDFで保存してください。",
-      timeUnknownShort: "出生時刻不明"
+      timeUnknownShort: "出生時刻不明",
+      grobleToggle: "Grobleで決済しましたか？注文番号でコードを探す",
+      grobleNote: "Grobleの決済完了メール・通知にある注文番号と、決済時のメールアドレスを入力すると、その注文に発行されたギフトコードをお知らせします。",
+      grobleOrderLabel: "Grobleの注文番号",
+      grobleOrderPlaceholder: "決済メール・注文照会にある注文番号",
+      grobleEmailLabel: "決済したメールアドレス",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "コードを探す",
+      grobleSearching: "注文を確認しています…",
+      grobleFound: "コードが見つかりました。下の「ギフトコード」欄に入れました。",
+      grobleNotFound: "Grobleの注文番号とメールアドレスをご確認ください。",
+      grobleRefunded: "返金済みの注文です。この注文ではコードを受け取れません。",
+      grobleErrReq: "Grobleの注文番号と決済したメールアドレスの両方を入力してください。",
+      grobleErrNet: "通信エラーが起きました。しばらくしてからもう一度お試しください。"
     },
     "zh-TW": {
       title: "2027 贈禮八字報告",
@@ -2812,7 +2857,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "此禮物代碼已由其他命盤開啟。僅能以相同命盤（出生日期、時間、性別、國曆／農曆）再次開啟。",
       saveHtmlBtn: "儲存為 HTML 檔",
       storageBlockedNotice: "此瀏覽器封鎖了裝置儲存。請立即將報告儲存為 HTML 檔或 PDF。",
-      timeUnknownShort: "出生時間不詳"
+      timeUnknownShort: "出生時間不詳",
+      grobleToggle: "在 Groble 付款了嗎？用訂單編號找代碼",
+      grobleNote: "輸入 Groble 付款完成郵件・通知中的訂單編號與付款時填寫的電子郵件，即可查看該訂單的禮物代碼。",
+      grobleOrderLabel: "Groble 訂單編號",
+      grobleOrderPlaceholder: "付款郵件・訂單查詢中的訂單編號",
+      grobleEmailLabel: "付款用的電子郵件",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "尋找代碼",
+      grobleSearching: "正在確認訂單…",
+      grobleFound: "找到代碼了，已填入下方「禮物代碼」欄位。",
+      grobleNotFound: "請確認 Groble 訂單編號與電子郵件。",
+      grobleRefunded: "此訂單已退款，無法取得代碼。",
+      grobleErrReq: "請同時輸入 Groble 訂單編號與付款用的電子郵件。",
+      grobleErrNet: "發生通訊錯誤，請稍後再試。"
     },
     "zh-CN": {
       title: "2027 赠礼八字报告",
@@ -2876,7 +2934,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "此礼物代码已由其他命盘开启。仅能以相同命盘（出生日期、时间、性别、阳历／农历）再次打开。",
       saveHtmlBtn: "保存为 HTML 文件",
       storageBlockedNotice: "此浏览器禁止了设备存储。请立即将报告保存为 HTML 文件或 PDF。",
-      timeUnknownShort: "出生时间不详"
+      timeUnknownShort: "出生时间不详",
+      grobleToggle: "在 Groble 付款了吗？用订单号找代码",
+      grobleNote: "输入 Groble 付款完成邮件・通知中的订单号与付款时填写的邮箱，即可查看该订单的礼物代码。",
+      grobleOrderLabel: "Groble 订单号",
+      grobleOrderPlaceholder: "付款邮件・订单查询中的订单号",
+      grobleEmailLabel: "付款用的邮箱",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "查找代码",
+      grobleSearching: "正在确认订单…",
+      grobleFound: "找到代码了，已填入下方「礼物代码」栏位。",
+      grobleNotFound: "请确认 Groble 订单号与邮箱。",
+      grobleRefunded: "该订单已退款，无法取得代码。",
+      grobleErrReq: "请同时输入 Groble 订单号和付款用的邮箱。",
+      grobleErrNet: "通讯出错，请稍后再试。"
     },
     ru: {
       title: "Подарочный отчёт Саджу 2027",
@@ -2940,7 +3011,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "Этот подарочный код уже открыт с другой картой. Снова открыть его можно только с той же картой (дата рождения, время, пол, календарь).",
       saveHtmlBtn: "Сохранить в HTML-файл",
       storageBlockedNotice: "Этот браузер блокирует сохранение на устройстве. Сохраните отчёт сейчас в HTML-файл или PDF.",
-      timeUnknownShort: "время неизвестно"
+      timeUnknownShort: "время неизвестно",
+      grobleToggle: "Оплатили через Groble? Найти код по номеру заказа",
+      grobleNote: "Введите номер заказа из письма или уведомления об оплате Groble и почту, указанную при оплате, — мы покажем подарочный код этого заказа.",
+      grobleOrderLabel: "Номер заказа Groble",
+      grobleOrderPlaceholder: "Номер заказа из чека или раздела заказов",
+      grobleEmailLabel: "Почта, указанная при оплате",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "Найти код",
+      grobleSearching: "Проверяем заказ…",
+      grobleFound: "Код найден и вставлен в поле «Подарочный код» ниже.",
+      grobleNotFound: "Проверьте номер заказа Groble и почту.",
+      grobleRefunded: "Этот заказ возвращён, код по нему недоступен.",
+      grobleErrReq: "Введите и номер заказа Groble, и почту, указанную при оплате.",
+      grobleErrNet: "Ошибка связи. Попробуйте ещё раз чуть позже."
     },
     hi: {
       title: "2027 उपहार साजू रिपोर्ट",
@@ -3004,7 +3088,20 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       errSajuMismatch: "यह गिफ़्ट कोड पहले ही किसी दूसरी कुंडली से खोला जा चुका है। इसे सिर्फ़ उसी कुंडली (जन्म तारीख, समय, लिंग, कैलेंडर) से ही दोबारा खोला जा सकता है।",
       saveHtmlBtn: "HTML फ़ाइल में सहेजें",
       storageBlockedNotice: "यह ब्राउज़र डिवाइस पर सहेजना रोक रहा है। कृपया रिपोर्ट को अभी HTML फ़ाइल या PDF में सहेज लें।",
-      timeUnknownShort: "जन्म समय अज्ञात"
+      timeUnknownShort: "जन्म समय अज्ञात",
+      grobleToggle: "Groble पर भुगतान किया है? ऑर्डर नंबर से कोड पाएँ",
+      grobleNote: "Groble की भुगतान-पूर्ण ईमेल या सूचना में दिया ऑर्डर नंबर और भुगतान के समय डाला ईमेल दर्ज करें — उस ऑर्डर के लिए जारी उपहार कोड दिखा दिया जाएगा।",
+      grobleOrderLabel: "Groble ऑर्डर नंबर",
+      grobleOrderPlaceholder: "भुगतान ईमेल या ऑर्डर खोज में दिया ऑर्डर नंबर",
+      grobleEmailLabel: "भुगतान में डाला ईमेल",
+      grobleEmailPlaceholder: "name@example.com",
+      grobleFindBtn: "कोड खोजें",
+      grobleSearching: "ऑर्डर जाँचा जा रहा है…",
+      grobleFound: "कोड मिल गया और नीचे 'उपहार कोड' फ़ील्ड में डाल दिया गया है।",
+      grobleNotFound: "कृपया Groble ऑर्डर नंबर और ईमेल जाँचें।",
+      grobleRefunded: "यह ऑर्डर रिफ़ंड हो चुका है, इसलिए कोड नहीं मिलेगा।",
+      grobleErrReq: "कृपया Groble ऑर्डर नंबर और भुगतान में डाला ईमेल — दोनों दर्ज करें।",
+      grobleErrNet: "कनेक्शन में गड़बड़ी हुई। कृपया थोड़ी देर बाद फिर कोशिश करें।"
     }
   };
 
@@ -3374,7 +3471,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     pending: null,
     report: null,           // {payload, meta, calc, reportId, savedAt}
     history: [],
-    pv: null                // free teaser state ({year,month,day,hour,gender,shown,calc,err})
+    pv: null,               // free teaser state ({year,month,day,hour,gender,shown,calc,err})
+    groble: { open: false, order: '', email: '', busy: false, msg: null, kind: null }  // 2026-12-31 Groble 주문 조회 (order number + email → code)
   };
 
   /* ---------- storage helpers (private mode safe) ---------- */
@@ -3444,6 +3542,66 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     return date + ' · ' + time + ' · ' + g;
   }
 
+  /* ---------- Groble order lookup (2026-12-31) ----------
+     Groble does not let sellers edit its buyer email / 알림톡 copy, so the buyer —
+     sent to this gift page by Groble's 자동 자료 전달 — looks the one-time code up
+     with the Groble order number (merchantUid) + the email used at checkout:
+       POST /api/groble/claim-code { merchant_uid, email } → { ok, code }
+     and the code is filled into the gift code field above. Nothing about the
+     birth data changes; the rest of the flow is the same redeem call. */
+  function grobleLookupHTML(T) {
+    var g = st.groble;
+    var msg = g.msg ? '<div class="notice ' + (g.kind === 'ok' ? 'ok' : 'err') + '" id="groble-msg">' + esc(g.msg) + '</div>' : '';
+    return '<details class="groble no-print" id="groble-box"' + (g.open ? ' open' : '') + '>' +
+      '<summary>' + esc(T.grobleToggle) + '</summary>' +
+      '<p class="small" style="margin:4px 0 8px">' + esc(T.grobleNote) + '</p>' +
+      '<div class="field"><label for="f-gorder">' + esc(T.grobleOrderLabel) + '</label>' +
+      '<input class="inp" id="f-gorder" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="' + esc(T.grobleOrderPlaceholder) + '" value="' + esc(g.order) + '"></div>' +
+      '<div class="field"><label for="f-gemail">' + esc(T.grobleEmailLabel) + '</label>' +
+      '<input class="inp" id="f-gemail" type="email" autocomplete="email" inputmode="email" spellcheck="false" placeholder="' + esc(T.grobleEmailPlaceholder) + '" value="' + esc(g.email) + '"></div>' +
+      msg +
+      '<button class="btn ghost small" type="button" id="btn-groble-find"' + (g.busy ? ' disabled' : '') + '>' + esc(g.busy ? T.grobleSearching : T.grobleFindBtn) + '</button>' +
+      '</details>';
+  }
+
+  function onGrobleFind() {
+    var T = t();
+    var g = st.groble;
+    if (g.busy) return;
+    g.order = (el('f-gorder').value || '').trim();
+    g.email = (el('f-gemail').value || '').trim();
+    if (!g.order || !g.email) { g.msg = T.grobleErrReq; g.kind = 'err'; renderEntry(); return; }
+    g.busy = true; g.msg = null; g.kind = null;
+    renderEntry();
+    var p;
+    try {
+      p = global.fetch(apiBase() + '/api/groble/claim-code', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ merchant_uid: g.order, email: g.email })
+      });
+    } catch (e) { p = Promise.reject(e); }
+    p.then(function (res) {
+      return res.json().then(function (d) { return { status: res.status, data: d }; }, function () { return { status: res.status, data: null }; });
+    }).then(function (r) {
+      var d = r.data || {};
+      g.busy = false;
+      if (r.status === 200 && d.ok && d.code) {
+        st.code = d.code;
+        g.msg = T.grobleFound; g.kind = 'ok'; g.open = true;
+        renderEntry();
+        try { var c = el('f-code'); if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' }); } catch (e2) {}
+        return;
+      }
+      g.msg = r.status === 404 ? T.grobleNotFound
+        : (r.status === 403 ? T.grobleRefunded
+          : (r.status === 400 ? T.grobleErrReq : T.grobleErrNet));
+      g.kind = 'err';
+      renderEntry();
+    }, function () {
+      g.busy = false; g.msg = T.grobleErrNet; g.kind = 'err'; renderEntry();
+    });
+  }
+
   /* ---------- entry view ---------- */
   function renderEntry() {
     var T = t();
@@ -3461,6 +3619,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       '<div class="notice">' + esc(T.codeNotice) + '</div>' +
       '<div class="field"><label for="f-code">' + esc(T.codeLabel) + '</label>' +
       '<input class="inp code-inp" id="f-code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' + esc(T.codePlaceholder) + '" value="' + esc(st.code) + '"></div>' +
+      grobleLookupHTML(T) +
       '<div class="field"><label for="f-name">' + T.nameLabel + '</label>' +
       '<input class="inp" id="f-name" type="text" autocomplete="off" maxlength="40" placeholder="' + esc(T.namePlaceholder) + '" value="' + esc(st.name) + '"></div>' +
       '<div class="field"><label>' + esc(T.dateLabel) + '</label>' +
@@ -3502,6 +3661,10 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     el('f-gender').addEventListener('change', function (e) { st.gender = e.target.value; });
     el('btn-next').addEventListener('click', onNext);
     if (el('btn-retry')) el('btn-retry').addEventListener('click', onRetry);
+    el('f-gorder').addEventListener('input', function (e) { st.groble.order = e.target.value; });
+    el('f-gemail').addEventListener('input', function (e) { st.groble.email = e.target.value; });
+    el('btn-groble-find').addEventListener('click', onGrobleFind);
+    el('groble-box').addEventListener('toggle', function () { st.groble.open = el('groble-box').open; });
     renderTeaserCard();
   }
 
