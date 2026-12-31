@@ -3022,7 +3022,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   }
 
   /* ---------- free teaser data (2026-12-29 #15032/#15035 · 7개 언어 AI 초안, 원어민 검수 미확인) ---------- */
-  /* 2026-12-30: Gumroad product per language — each language has its own $6.99 product
+  /* 2026-12-30: Gumroad product per language — each language has its own Gumroad product
+     2026-12-31: price unified with the 62-page guide — ko ₩4,900 · ja ¥780 · other 5 languages $4.99
      whose page is written in that language (license keys are verified by the worker
      against all 7 product ids). */
   var GIFT_BUY_URLS = {
@@ -3047,7 +3048,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     ru: 'Подарочный отчёт Саджу 2027 — Unsecheop',
     hi: '2027 उपहार साजू रिपोर्ट — Unsecheop'
   };
-  var GIFT_PRICE = '$6.99';
+  var GIFT_PRICE = { ko: '₩4,900', ja: '¥780', en: '$4.99', 'zh-TW': '$4.99', 'zh-CN': '$4.99', ru: '$4.99', hi: '$4.99' };
   var LOCALE_MAP = { ko: 'ko-KR', en: 'en-US', ja: 'ja-JP', 'zh-TW': 'zh-TW', 'zh-CN': 'zh-CN', ru: 'ru-RU', hi: 'hi-IN' };
   var YEAR_KW = {
     ko: {"비견": "주체·독립", "겁재": "경쟁·지출주의", "식신": "표현·결실", "상관": "도전·표현", "편재": "기회·확장", "정재": "안정·저축", "편관": "압박→성장", "정관": "명예·책임", "편인": "몰입·통찰", "정인": "배움·귀인"},
@@ -3094,7 +3095,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027 달력 한눈에", "기운이 트이는 달과 조심할 달, 한눈에"],
         ["08", "마치며", "2027년을 어떻게 보내면 좋을지, 마지막 한마디"]
       ],
-      buyCta: "선물 사주 받기 — $6.99",
+      buyCta: "선물 사주 받기 — ₩4,900",
       buySub: "Gumroad 결제 · 결제 후 이메일로 선물 코드가 바로 도착해요. 받는 분이 페이지에 코드와 생년월일시를 넣으면 맞춤 리포트가 열려요.",
       refundLine: "7일 이내, 코드를 사용하기 전이면 100% 환불 · 생성 오류·코드 미도착·중복 결제도 100% 환불"
     },
@@ -3124,7 +3125,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027 at a Glance", "Your strongest months and caution months at a glance"],
         ["08", "Closing", "One last word on how to spend your 2027"]
       ],
-      buyCta: "Get the gift saju report — $6.99",
+      buyCta: "Get the gift saju report — $4.99",
       buySub: "Pay on Gumroad · your gift code arrives by email right after purchase. The recipient enters the code and their birth date on the gift page to open their own report.",
       refundLine: "Within 7 days · 100% refund if the code is unused · also 100% refund for generation errors, a missing code or a double charge"
     },
@@ -3154,7 +3155,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027年ひと目でわかる要点", "運が開く月と注意する月をひと目で"],
         ["08", "結びに", "2027年をどう過ごすか、最後のひとこと"]
       ],
-      buyCta: "ギフト四柱推命レポートを購入 — $6.99",
+      buyCta: "ギフト四柱推命レポートを購入 — ¥780",
       buySub: "Gumroadで決済 · 購入後すぐにギフトコードがメールで届きます。受け取る方がページでコードと生年月日時を入力すると、専用レポートが開きます。",
       refundLine: "7日以内・コード未使用なら100%返金 · 作成エラー・コード未着・二重決済も100%返金"
     },
@@ -3184,7 +3185,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027年重點一覽", "運勢最旺的月與需留意的月，一目了然"],
         ["08", "結語", "2027 年該怎麼過，最後一句話"]
       ],
-      buyCta: "取得贈禮八字報告 — $6.99",
+      buyCta: "取得贈禮八字報告 — $4.99",
       buySub: "Gumroad 結帳 · 付款後禮物代碼會立即寄到信箱。收禮人輸入代碼與出生日期時間，即可開啟專屬報告。",
       refundLine: "7 天內・代碼未使用可 100% 退款 · 產生錯誤、未收到代碼、重複扣款也 100% 退款"
     },
@@ -3214,7 +3215,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027年要点一览", "运势最旺的月与需留意的月，一目了然"],
         ["08", "结语", "2027 年该怎么过，最后一句话"]
       ],
-      buyCta: "获取赠礼八字报告 — $6.99",
+      buyCta: "获取赠礼八字报告 — $4.99",
       buySub: "Gumroad 结算 · 付款后礼物代码会立即发送到邮箱。收礼人输入代码与出生日期时间，即可打开专属报告。",
       refundLine: "7 天内・代码未使用可 100% 退款 · 生成出错、未收到代码、重复扣款也 100% 退款"
     },
@@ -3244,7 +3245,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027 год коротко", "Сильные и осторожные месяцы с первого взгляда"],
         ["08", "В заключение", "Последнее слово о том, как провести 2027 год"]
       ],
-      buyCta: "Получить подарочный отчёт — $6.99",
+      buyCta: "Получить подарочный отчёт — $4.99",
       buySub: "Оплата на Gumroad · подарочный код сразу придёт на почту. Получатель введёт код и дату рождения на странице — и отчёт откроется.",
       refundLine: "7 дней · 100% возврат, если код не использован · также 100% при ошибке создания, неполучении кода или двойном списании"
     },
@@ -3274,7 +3275,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         ["07", "2027 एक नज़र में", "सबसे अच्छे और सतर्क रहने वाले महीने एक नज़र में"],
         ["08", "समापन", "2027 कैसे बिताएँ — आख़िरी दो शब्द"]
       ],
-      buyCta: "उपहार साजू रिपोर्ट पाएँ — $6.99",
+      buyCta: "उपहार साजू रिपोर्ट पाएँ — $4.99",
       buySub: "Gumroad पर भुगतान · खरीदते ही उपहार कोड ईमेल पर आ जाएगा। पाने वाला पेज पर कोड और जन्म तारीख-समय डालकर अपनी रिपोर्ट खोलेगा।",
       refundLine: "7 दिन के भीतर · कोड इस्तेमाल से पहले 100% रिफ़ंड · बनने में गड़बड़ी, कोड न मिलना या दो बार भुगतान पर भी 100% रिफ़ंड"
     }
@@ -3504,7 +3505,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
      a visitor only sees the day pillar / day-master line, the five-element
      counts, strength, the two 2027 keywords and the single most important
      month (reason blurred). All 01–08 sections stay locked preview cards and
-     lead to the Gumroad checkout ($6.99, 7-day unused refund).
+     lead to the Gumroad checkout (per-language price: ko ₩4,900 · ja ¥780 · others $4.99, 7-day unused refund).
      Everything here is computed locally by the public free engine — no request. */
   function teaserState() {
     if (!st.pv) st.pv = { year: 2000, month: 1, day: 1, hour: '', gender: 'F', shown: false, calc: null, err: null };
@@ -4081,6 +4082,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     _TEASER: TEASER,
     _BUY_URLS: GIFT_BUY_URLS,
     _BUY_URL: GIFT_BUY_URLS.en,
+    _PRICE: GIFT_PRICE,
     _PAGE_TITLE: PAGE_TITLE,
     buyUrl: giftBuyUrl,
     pageTitle: function (lang) { return PAGE_TITLE[lang] || PAGE_TITLE.ko; }
