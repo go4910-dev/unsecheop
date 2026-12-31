@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#f2ead8">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="icon" type="image/png" sizes="180x180" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <meta name="google-site-verification" content="RcR70e_PpkFnzyLnb-7BFhhNzWBHXSZPsYjaaTpaWak" />
 <meta name="naver-site-verification" content="ad9e325c495cf8ae19e37617f441ee9026576c63" />
 <meta name="google-adsense-account" content="ca-pub-9706636371252464">
@@ -17,8 +21,8 @@
 <link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/zh-tw/">
 <link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/en/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Unsecheop">
-<meta property="og:title" content="Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
+<meta property="og:site_name" content="SajuMint">
+<meta property="og:title" content="SajuMint — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
 <meta property="og:description" content="Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles and your 2027 New Year fortune month by month — plus a daily 3-card tarot reading.">
 <meta property="og:url" content="https://go4910-dev.github.io/unsecheop/en/">
 <meta property="og:locale" content="en_US">
@@ -31,17 +35,17 @@
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Unsecheop — Free Four Pillars chart, daily fortune and 3-card tarot">
+<meta property="og:image:alt" content="SajuMint — Free Four Pillars chart, daily fortune and 3-card tarot">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
+<meta name="twitter:title" content="SajuMint — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune">
 <meta name="twitter:description" content="Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles and your 2027 New Year fortune month by month — plus a daily 3-card tarot reading.">
 <meta name="twitter:image" content="https://go4910-dev.github.io/unsecheop/og/og_en_1200x630.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "Unsecheop",
-  "alternateName": "Unsecheop",
+  "name": "SajuMint",
+  "alternateName": "SajuMint",
   "url": "https://go4910-dev.github.io/unsecheop/en/",
   "description": "Free Four Pillars of Destiny (BaZi) reading from the classical manseryeok calendar — Day Master, Five Elements, daily fortune, 10-year luck cycles and your 2027 New Year fortune month by month — plus a daily 3-card tarot reading.",
   "applicationCategory": "LifestyleApplication",
@@ -72,16 +76,16 @@
   ],
   "publisher": {
     "@type": "Organization",
-    "name": "Unsecheop"
+    "name": "SajuMint"
   }
 }
 </script>
-<title>Unsecheop — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune</title>
+<title>SajuMint — Free Korean Saju (Four Pillars), Daily Tarot &amp; 2027 Fortune</title>
 <style>
 /* ============================================================
    own-look 메모
    이 페이지가 종이 밖에서 될 수 있는 것 셋:
-   1) 한지 두루마리에 먹으로 쓰고 주홍 인장을 찍은 사주첩 「운세첩」
+   1) 한지 두루마리에 먹으로 쓰고 주홍 인장을 찍은 사주첩 「사주민트」
    2) 검은 옻칠에 자개를 박은 나전칠기 함
    3) 타로 덱 한 벌
    고른 것: 1) 사주첩. 바탕은 한지 아이보리(#f2ead8), 글은 먹(#1c1a16),
@@ -208,6 +212,28 @@ a{ color:inherit; }
 .lede{
   margin-top:14px; padding:10px 0 0; border-top:1px solid var(--line);
   font-size:14.5px; line-height:1.7; color:var(--ink-2);
+}
+
+
+/* ---------- 2026-12-31 SajuMint hero art (brand image on the first screen) ---------- */
+.brand-mark{ flex:0 0 auto; width:48px; height:48px; display:block; border-radius:12px; box-shadow:0 8px 16px -10px rgba(8,50,42,.75); }
+.sm-hero{ position:relative; margin:12px 0 4px; border-radius:8px; overflow:hidden; border:1px solid var(--gold); background:#081b25; box-shadow:0 18px 34px -24px rgba(10,40,38,.65); }
+.sm-hero picture{ display:block; }
+.sm-hero img{ display:block; width:100%; height:auto; }
+.sm-hero::after{ content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(90deg, rgba(5,22,28,.90) 0%, rgba(6,28,32,.72) 30%, rgba(7,34,36,.18) 52%, rgba(7,34,36,0) 66%); }
+.sm-hero-caption{ position:absolute; z-index:1; left:clamp(14px, 3.4vw, 40px); top:50%; transform:translateY(-50%); width:min(46%, 470px); color:#f6f0dc; }
+.sm-hero-kicker{ display:block; font-size:clamp(9.5px, 1.05vw, 12.5px); letter-spacing:.2em; font-weight:700; color:var(--gold-2); margin-bottom:6px; }
+.sm-hero-title{ display:block; font-family:var(--font-serif); font-weight:800; font-size:clamp(17px, 2.7vw, 32px); line-height:1.25; letter-spacing:.01em; text-shadow:0 2px 14px rgba(0,0,0,.5); }
+.sm-hero-sub{ display:block; margin-top:7px; font-size:clamp(10.5px, 1.2vw, 14px); line-height:1.5; color:#c9e7db; }
+@media (max-width: 520px){
+  .brand-mark{ width:42px; height:42px; border-radius:10px; }
+  .sm-hero-kicker{ font-size:8.8px; letter-spacing:.12em; margin-bottom:5px; }
+  .sm-hero-title{ font-size:14.5px; line-height:1.24; }
+  .sm-hero-sub{ display:none; }
+}
+@media (prefers-color-scheme: dark){
+  .sm-hero{ border-color:var(--gold-2); }
 }
 
 /* ---------- 탭 ---------- */
@@ -1062,9 +1088,9 @@ body.modal-open{ overflow:hidden; }
   <header class="masthead">
     <div class="masthead-row">
       <div class="brand">
-        <span class="seal" aria-hidden="true">運</span>
+        <img class="brand-mark" src="../favicon.svg" width="48" height="48" alt="" aria-hidden="true">
         <div class="brand-text">
-          <p class="brand-name">Unsecheop</p>
+          <p class="brand-name">SajuMint</p>
           <p class="brand-sub">FOUR PILLARS · DAILY FORTUNE · TAROT</p>
         </div>
       </div>
@@ -1080,6 +1106,17 @@ body.modal-open{ overflow:hidden; }
     <!-- 2026-12-26 day5: SetTalk #592 landing copy + 2027 New Year fortune hook -->
     <p class="landing-hook" id="landing-hook"><span class="lh-lead">What’s on your page today?</span> Open your fortune notebook.</p>
     <p class="landing-2027" id="landing-2027-hook"><b>2027 Ding-Wei New Year fortune</b> — see your strongest months, months to protect and your 12-month flow, free from your own Four Pillars chart.</p>
+    <figure class="sm-hero" id="sajumint-hero">
+      <picture>
+        <source srcset="../assets/sajumint_hero.webp" type="image/webp">
+        <img src="../assets/sajumint_hero.png" width="1200" height="514" alt="SajuMint 2027 Ding-Wei year illustration — a crescent moon, the Goat constellation, four golden pillars and mint leaves" loading="eager" decoding="async">
+      </picture>
+      <figcaption class="sm-hero-caption">
+        <span class="sm-hero-kicker">2027 · DING-WEI YEAR · 丁未</span>
+        <span class="sm-hero-title">Read 2027 through<br>your own Four Pillars</span>
+        <span class="sm-hero-sub">Free chart · daily fortune · 3-card tarot</span>
+      </figcaption>
+    </figure>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Reading menu">
@@ -1292,7 +1329,8 @@ body.modal-open{ overflow:hidden; }
   </main>
 
   <footer class="site-foot">
-    <p>Unsecheop provides entertainment and reference content based on traditional East Asian astrology and tarot. Do not rely on it for medical, legal or financial decisions.</p>
+    <p>SajuMint provides entertainment and reference content based on traditional East Asian astrology and tarot. Do not rely on it for medical, legal or financial decisions.</p>
+    <p class="foot-meta foot-copy" id="foot-copy">© 2027 SajuMint. All rights reserved.</p>
     <p class="foot-meta">Calendar basis: 24 solar terms from apparent solar longitude (checked against Korea Astronomy and Space Science Institute term times) · 60-day cycle anchored to 2000-01-01 = 戊午 (Wu-Wu) · standard lunar calendar 1900–2100 · day and hour pillars follow the time zone and Zi-hour convention you select · true solar time correction adds longitude and the equation of time.</p>
       <p class="foot-meta" id="ga-notice">Analytics notice: this site uses Google Analytics 4 (G-52L9DR7C27), which sets cookies, to count page views and button clicks in aggregate. Your birth details are never sent — they stay in this browser. You can block analytics cookies in your browser settings. See the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
   </footer>
@@ -1332,7 +1370,7 @@ body.modal-open{ overflow:hidden; }
 
 <script>
 /* ============================================================
-   Unsecheop (EN) · CORE — Four Pillars (Saju / BaZi) calculation ·
+   SajuMint (EN) · CORE — Four Pillars (Saju / BaZi) calculation ·
    interpretive data · HTML renderers
    100% self-contained, no external requests:
    - 24 solar terms: apparent solar longitude (Meeus) with seasonal calibration
@@ -1352,7 +1390,7 @@ body.modal-open{ overflow:hidden; }
   var ELEM_SHORT = ["Wood", "Fire", "Earth", "Metal", "Water"];
   var YEAR_KEYWORDS = {"비견": "Self-direction", "겁재": "Competition · watch spending", "식신": "Expression · harvest", "상관": "Bold ideas · speak well", "편재": "Opportunity · expansion", "정재": "Steady income · savings", "편관": "Pressure → growth", "정관": "Honor · responsibility", "편인": "Deep focus · insight", "정인": "Learning · mentors"};
   var GUIDE_SAMPLE = {"toc": [["Introduction", "How to use this book · Find your Day Master", 3], ["Part 1", "The Ding-Wei Year 2027 in Overview", 4], ["Part 2", "The Ten Day Masters in 2027", 7], ["Part 3", "2027 Month-by-Month Core Calendar", 28], ["Part 4", "Five-Element Balance Practices", 31], ["Part 5", "22-Card Tarot Reading Workbook", 38], ["Appendix", "2027 One-Page Summary · Reading Notes · About", 61]], "part1": {"h": "Ding-Wei: the 44th year of the sixty-year cycle", "p": "2027 is Ding-Wei (丁未) — the heavenly stem Ding (yin fire) meeting the earthly branch Wei (yin earth). It is the 44th year of the sixty-year cycle; the previous Ding-Wei year was 1967 and the next is 2087. In Saju, the year does not begin on January 1: the Ding-Wei energy starts around Li Chun (立春, the start of spring) on February 4, 2027 and runs until early February 2028.", "page": 4}, "part3page": 28, "months": [{"pillar": "Ren-Yin · Feb 4 – Mar 5", "title": "Water and wood begin", "desc": "The year opens with Li Chun. Ren Water feeds Yin Wood: a good time for plans, learning, and planting seeds. Write the year's intentions in three sentences.", "do": "Set yearly goals, start study, make new contacts, morning walks", "avoid": "Hasty conclusions, overspending, carrying winter inertia"}, {"pillar": "Ding-Wei · Jul 7 – Aug 7", "title": "Fu-Yin month: harvest and dryness", "desc": "The month pillar repeats the year pillar. Prepared work can come to fruition, but moods, stagnation, and dryness are more likely. Pause before big decisions.", "do": "Finish and publish work, health check-up, hydration and sleep, review second-half plans", "avoid": "Impulsive contracts, moving, marriage, investments, unmanaged anger"}], "dm": {"甲": {"s": "A year to bring your talent out and turn it into results — Hurting Officer feeds Direct Wealth, so words and planning become income and reputation.", "p": "For Jia Wood, 2027 is a 'Hurting Officer generates Wealth' year. The year stem Ding is Hurting Officer; Wei's main qi Ji is Direct Wealth. Like a tall tree flowering and then bearing fruit, the expertise, ideas, and plans you have cultivated can come out into the open, and income and reputation follow. Wei also holds Ding (Hurting Officer) and Yi (Rob Wealth), so your output may involve peers, juniors, and competition.", "t": ["Choose one piece of work to publish in spring (Mar–May) in advance", "Put quotes, contracts, and amounts in writing the same day", "When angry, answer 24 hours later"], "m": ["Tidy ideas and plans; quietly build strength", "Learning, documents, and helpful advice arrive", "Widen opportunity with peers; agree on shares", "Competition sharpens your planning and talent", "Peak expression — watch your words and content", "Results and income land; check the contract", "Busy outward activity; money and duty arrive together", "Steady income, recognition, and advancement", "Pressure and spending grow; avoid risky investment", "Official papers, credentials, and procedure help you", "Rest and study to recharge", "Year-end closing and next year's design"]}, "乙": {"s": "A year when consistency becomes revenue — Eating God feeds Indirect Wealth, so gentle, steady practice turns into money and opportunity.", "p": "For Yi Wood, 2027 is an 'Eating God generates Wealth' year: Ding is Eating God and Wei's main qi Ji is Indirect Wealth. A flower or vine grows flexibly with the season and bears fruit — Yi's sensitivity, warmth, and practical touch turn directly into income. Yi hidden in Wei points to shares to be divided with peers; Indirect Wealth suggests side income, projects, and new sources beyond a salary.", "t": ["Start one side-income experiment in May–July", "Track income and expenses once a week", "Bring warm color, flowers, and sunlight into daily life"], "m": ["Mentors advise and peers help you start", "Inspiration, study, and precious alone time grow", "Balance competition and collaboration; set shares", "Your voice and ideas come into view", "Active expression; a good month to present work", "Practice turns into income; watch spending", "Stable position and rules; salary and contracts", "Opportunity with pressure; stay planned", "Responsibility, recognition, and signed agreements", "Turn pressure into learning and advice", "Rest, study, and inner substance", "Sketch next year and keep the substance"]}, "丙": {"s": "A year to share your light without overheating — Rob Wealth and Hurting Officer arrive together, so balance competition, expression, and spending.", "p": "For Bing Fire, 2027 brings Ding as Rob Wealth and Wei's Ji as Hurting Officer. The sun meets another fire: passion doubles, and the energy flows out through Earth as visible output. Peers, rivals, and collaborators make themselves known, and the urge to speak and show things your way grows.", "t": ["Document roles and shares for partnerships", "Treat water, sleep, and rest as appointments in May–July", "Cut late-night events and use morning sunlight"], "m": ["Outside pressure meets new learning", "Official position, recognition, and papers", "Ideas turn into finished output", "Learning and peer support; vitality rises", "Peak energy — watch rivalry and spending", "Expression shows; beware overheating", "Work converts into money", "Expertise and income; check the contract", "Activity and spending both grow", "Responsibility, rules, and a turn to stability", "Rest and tidy up; don't overdo it", "Wrap up and prepare for next year"]}, "丁": {"s": "A year to refine your light and leave your name on something — Friend and Eating God grow independence and creation.", "p": "For Ding Fire, 2027 is a Friend (Ding) and Eating God (Wei's Ji) year. Another flame sits beside you: self-direction, pride, and peer awareness sharpen, while Eating God shapes that light into calm, finished work. A candle lights the room with its own flame and, melting, fills the vessel (Earth).", "t": ["Build one signature that carries your name or style", "Agree on money and roles with peers in writing", "Work in the morning instead of at night; cut caffeine and alcohol"], "m": ["Official opportunity, papers, and helpful people", "Inspiration under pressure; guard your mind", "Learning and expression meet", "Inspiration and rivalry arrive; pace yourself", "Flame highest — watch spending and fatigue", "Your name shows; publish the work", "Words and skill turn into income", "Skill and side income; records matter", "Steady income and expression together", "Opportunity, responsibility, and contracts", "Official decisions and energy management", "Wrap up and prepare for next year"]}, "戊": {"s": "A year to build your foundation and raise it with peers — Direct Resource and Rob Wealth make learning and people your assets.", "p": "For Wu Earth, 2027 is Ding as Direct Resource and Wei's Ji as Rob Wealth. As firelight warms the mountain, study, documents, credentials, and senior support put down roots — and people, siblings, and peers gather on that ground to build together. Earth grows thick: trust and stability increase, but too much earth can mean stubbornness, stagnation, and silence.", "t": ["Make one qualification or course your first goal of the year", "Review partnerships, loans, and guarantees in writing before signing", "Drink water daily and walk or do cardio for 30 minutes"], "m": ["Outward activity, spending, and responsibility grow", "Steady income and official recognition", "Collaborate with peers under pressure", "Learning, recognition, and helpful documents", "Learning and support; watch overheating", "Build the base; share fairly with peers", "Make finished work with peers", "Rivalry and expression; manage emotions", "Activity and creation; manage spending", "Flexible words and opportunity", "Wealth opens; contracts and budgets", "Year-end closing and preparation"]}, "己": {"s": "A year to tend your own field and sharpen your craft — Indirect Resource and Friend grow self-study and your own lane.", "p": "For Ji Earth, 2027 is Ding as Indirect Resource and Wei's Ji as Friend. Sunlight falls on rich soil and the crop ripens. Indirect Resource is the drive to dig into what no one teaches you; Friend is the independence that makes it yours. A good year for a job change, starting something, deepening expertise, or studying for credentials.", "t": ["Choose one qualification or course to finish this year", "Create your own price list and standards", "After 30 minutes of thinking alone, ask someone"], "m": ["Steady work, income, and rules take shape", "Opportunity and pressure; don't overreach", "Responsibility and peers; sort out roles", "Turn pressure into learning", "Study, credentials, and support", "Focus on your field; avoid isolation", "Collaborate and express; watch spending", "Show your output and expertise", "Rivalry and expression; steady your emotions", "Skill turns into income", "Money and deals; keep records", "Closing and next year's plan"]}, "庚": {"s": "A year when raw ore is tempered and finds its place — Direct Officer and Direct Resource form Officer-Resource support: official recognition and advancement.", "p": "For Geng Metal, 2027 is Ding as Direct Officer and Wei's Ji as Direct Resource — Officer produces Resource, which supports the Day Master. The forge fire tempers the metal and the earth holds it. Good for exams, promotion, credentials, public service, and recognition within organizations; responsible positions may come. Yi (Direct Wealth) hidden in Wei hints at unseen results and expected reward.", "t": ["Plan exams, credentials, or promotion attempts for Feb–May", "Follow rules but put reports and agreements in writing", "Quit smoking, practice breathing, and drink water for lungs and skin"], "m": ["Ideas and side income open up", "Talent earns income", "Opportunity and documents; avoid greed", "Results and responsibility; contracts", "Busy official work; manage energy", "Promotion, credentials, and recognition", "Outside advice and peer support", "Credentials, papers, and competition", "Show your capability; avoid going it alone", "Make work with peers; watch spending", "Expression, works, and presentation", "Wrap up and design next year"]}, "辛": {"s": "A year when precision is polished into value — Indirect Officer and Indirect Resource form Officer-Resource support: turn pressure into skill.", "p": "For Xin Metal, 2027 is Ding as Indirect Officer and Wei's Ji as Indirect Resource — 'Killings produce Resource.' A jewel is tempered in fire and its brilliance is set in earth. Outside pressure and exacting standards actually sharpen your skill and raise your credentials and expertise. Yi (Indirect Wealth) hidden in Wei is an unspoken opportunity or side income.", "t": ["Break big pressure into small goals and finish one at a time", "Invest time and money in a craft or credential course", "Turn screens off an hour before bed; breathe and stretch"], "m": ["Talent and income; mind your words", "Opportunity and side income; keep records", "Steady income and learning together", "Opportunity, responsibility, and contracts", "Official work and rivalry; avoid overwork", "Turn pressure into skill; steady sensitivity", "Support and credentials; balance rivalry", "Show your expertise", "Peers and papers; watch spending", "Expression, works, and collaboration", "Ideas and presentations; rest needed", "Tidy up and prepare for next year"]}, "壬": {"s": "A year when the great river meets the sun and bears fruit — Direct Wealth and Direct Officer stand together, and the Ding-Ren combination brings opportunity through people.", "p": "For Ren Water, 2027 pairs Ding (Direct Wealth) with Wei's Ji (Direct Officer) — wealth and office together. Moreover, Ren and Ding combine (丁壬合): as the sea holds sunlight and gleams on its surface, money and position arrive through people, bonds, and contracts. Yi (Hurting Officer) hidden in Wei says words, ideas, and expression are the tools of that process.", "t": ["Review contract terms for three days before deciding", "Talk finances and goals with your partner this year", "Protect Water energy with sleep, hydration, and warm baths"], "m": ["Peers, ideas, and the year's start", "Rivalry and expression; mind your words", "Planning and responsibility together", "Talent and income; avoid greed", "Wealth opens wide; manage spending", "Opportunity for contracts, promotion, marriage", "Turn duty and pressure into learning", "Official recognition and credentials", "Advice and planning; do not hurry", "Support, peers, and recovery", "Drive peaks; watch overwork and rivalry", "Closing and next year's design"]}, "癸": {"s": "A year when dew moistens the earth and flowers bloom — Indirect Wealth and Indirect Officer bring opportunity with responsibility, and Eating God brings the balance.", "p": "For Gui Water, 2027 brings Ding as Indirect Wealth and Wei's Ji as Indirect Officer. As gentle rain moistens dry soil and wakes the seed, unexpected opportunities, side income, and movement appear together with pressure and change. Yi (Eating God) hidden in Wei is the way to handle them: through expression and skill.", "t": ["Pick at most three new opportunities and focus", "Set automatic savings and a budget to stop leaks", "Meditate 10 minutes daily and warm your body with warm water"], "m": ["Peers and expression; watch spending", "Your own voice and talent grow", "Skill and responsibility arrive together", "Steady income and skill on display", "Wealth is active; watch spending", "Opportunity and responsibility at once", "Official recognition and credentials", "Turn pressure into craft and expertise", "Support, papers, and promotion", "Advice and rivalry; manage energy", "Drive and rivalry peak; avoid overwork", "Wrap up and prepare for next year"]}}};
-  var L10N = {"brandName": "Unsecheop", "cardSub": "FOUR PILLARS · DAILY FORTUNE", "heroTitle": "2027 at a Glance", "heroKicker": " day", "kwLabel": "2027 KEYWORDS", "bestLabel": "Strongest months", "worstLabel": "Months to protect", "stat2027": "2027 outlook", "statToday": "Today", "statSupport": "Day Master support", "pts": "pts", "radarTitle": "Five Elements balance", "cardRadar": "Balance of the Five Elements", "teaser": "The free chart tells you <b>when</b>. <b>What to push and what to fold in those months</b> is in the 62-page guide — your 12-month table and month-by-month calendar.", "ctaHero": "See what to do in those months →", "badgeBalance": "Balance: ", "pvBtn": "Read 3 real sample pages of the 62-page guide", "pvBtnTag": "Free", "pvHint": "Free before you buy — Part 1 overview p.4 · your Day Master chapter p.8 · Part 3 monthly calendar p.28, exactly as they appear in the PDF.", "pvKicker": "2027 In-Depth Guide · 62-page PDF · Sample", "pvTitle": "Read 3 real pages before you buy", "pvClose": "Close preview", "pvPart1": "Part 1 · The Ding-Wei Year 2027 in Overview", "pvPart1More": "…the full opening runs for 3 pages in Part 1.", "pvPart2": "Part 2 · Your Day Master chapter", "pvMyDm": "Day Master chapter sample", "pvTips": "Three actions for 2027", "pvMonthKeys": "12-month one-line guide (from Li Chun)", "pvPart3": "Part 3 · 2027 Month-by-Month Core Calendar", "pvCalTitle": "Monthly calendar — two real sample months", "pvDo": "Do", "pvAvoid": "Avoid", "pvCalMore": "The other 10 months, each with what to do and what to avoid, fill Part 3.", "pvTocTitle": "Full contents and page numbers", "pvPriceNote": "2027 In-Depth Guide · 62-page PDF · instant download", "priceHtml": "$4.99", "pvBuy": "Get the 62-page guide — $4.99", "pvClose2": "Close and keep reading my free chart", "pvNote": "Excerpted from the actual 62-page PDF. Your Day Master summary, first paragraph, three actions and 12-month keys are the real guide text.", "fpFree": "Free reading", "fpPaid": "62-page guide", "fpRows": [["2027 arc and monthly scores", "12-month Ten Gods table + what to do and avoid each month"], ["One-line Day Master traits", "Your Day Master chapter — overview, strength-based advice, 3 actions"], ["Element counts and balancing element", "7-day and 30-day practices for your needed element"], ["Today’s 3 tarot cards", "22-card tarot workbook · 3 spreads"]], "fpCaption": "Explore the free reading first, then go deeper only if it helps.", "mLabels": ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "Unsecheop — 24 Solar Terms · Four Pillars · Daily Fortune", "cardFooter2": "What’s your Day Master? See yours free → go4910-dev.github.io/unsecheop/en/", "cardTagline": "Your pocket Saju almanac · Unsecheop", "cYou": "You", "cHourUnknown": "Hour unknown", "cTodayLabel": "TODAY'S FORTUNE", "cWealth": "Wealth", "cLove": "Love", "cCareer": "Career", "cColor": "Color", "cNum": "No.", "cDir": "Direction", "cTime": "Hours", "cSupport": "Needs support", "upLabel": "Upright", "revLabel": "Reversed", "tarotSaveBtn": "Save tarot card image", "tarotCardSub": "DAILY 3-CARD TAROT", "tarotReading": "Today’s Tarot in One Line", "tarotHint": "Hold one question in mind and read the three cards as Past, Present and Advice.", "tarotFooter1": "Unsecheop — Daily 3-Card Tarot", "tarotFooter2": "Draw your 3 cards → go4910-dev.github.io/unsecheop/en/", "tarotDisclaimer": "For reflection and entertainment", "tarotSaved": "Saved your tarot card image", "tarotSaveFail": "Could not create the image. Please use Copy tarot reading instead.", "tarotSaveBlocked": "Image download is blocked here. Please use Copy tarot reading instead.", "pihKicker": "Two lines that exist only in the 62-page guide", "pihL1Label": "Part 2 · your {dm} Day Master chapter ({p2})", "pihL1Body": "the 2027 overview, strength-based advice, three actions and your 12-month Ten Gods table. First action: “{tip}.”", "pihL2Label": "Part 3 · Month-by-month calendar ({p3})", "pihL2Body": "what to do in {best} and what to avoid in {worst}, one line per month. Sample — July, what to avoid: “{avoid}.”", "paidSub": "Instant download after checkout · one-time payment · no subscription", "tarotShareBtn": "Share & compare your tarot"};
+  var L10N = {"brandName": "SajuMint", "cardSub": "FOUR PILLARS · DAILY FORTUNE", "heroTitle": "2027 at a Glance", "heroKicker": " day", "kwLabel": "2027 KEYWORDS", "bestLabel": "Strongest months", "worstLabel": "Months to protect", "stat2027": "2027 outlook", "statToday": "Today", "statSupport": "Day Master support", "pts": "pts", "radarTitle": "Five Elements balance", "cardRadar": "Balance of the Five Elements", "teaser": "The free chart tells you <b>when</b>. <b>What to push and what to fold in those months</b> is in the 62-page guide — your 12-month table and month-by-month calendar.", "ctaHero": "See what to do in those months →", "badgeBalance": "Balance: ", "pvBtn": "Read 3 real sample pages of the 62-page guide", "pvBtnTag": "Free", "pvHint": "Free before you buy — Part 1 overview p.4 · your Day Master chapter p.8 · Part 3 monthly calendar p.28, exactly as they appear in the PDF.", "pvKicker": "2027 In-Depth Guide · 62-page PDF · Sample", "pvTitle": "Read 3 real pages before you buy", "pvClose": "Close preview", "pvPart1": "Part 1 · The Ding-Wei Year 2027 in Overview", "pvPart1More": "…the full opening runs for 3 pages in Part 1.", "pvPart2": "Part 2 · Your Day Master chapter", "pvMyDm": "Day Master chapter sample", "pvTips": "Three actions for 2027", "pvMonthKeys": "12-month one-line guide (from Li Chun)", "pvPart3": "Part 3 · 2027 Month-by-Month Core Calendar", "pvCalTitle": "Monthly calendar — two real sample months", "pvDo": "Do", "pvAvoid": "Avoid", "pvCalMore": "The other 10 months, each with what to do and what to avoid, fill Part 3.", "pvTocTitle": "Full contents and page numbers", "pvPriceNote": "2027 In-Depth Guide · 62-page PDF · instant download", "priceHtml": "$4.99", "pvBuy": "Get the 62-page guide — $4.99", "pvClose2": "Close and keep reading my free chart", "pvNote": "Excerpted from the actual 62-page PDF. Your Day Master summary, first paragraph, three actions and 12-month keys are the real guide text.", "fpFree": "Free reading", "fpPaid": "62-page guide", "fpRows": [["2027 arc and monthly scores", "12-month Ten Gods table + what to do and avoid each month"], ["One-line Day Master traits", "Your Day Master chapter — overview, strength-based advice, 3 actions"], ["Element counts and balancing element", "7-day and 30-day practices for your needed element"], ["Today’s 3 tarot cards", "22-card tarot workbook · 3 spreads"]], "fpCaption": "Explore the free reading first, then go deeper only if it helps.", "mLabels": ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "SajuMint — 24 Solar Terms · Four Pillars · Daily Fortune", "cardFooter2": "What’s your Day Master? See yours free → go4910-dev.github.io/unsecheop/en/", "cardTagline": "Your pocket Saju almanac · SajuMint", "cYou": "You", "cHourUnknown": "Hour unknown", "cTodayLabel": "TODAY'S FORTUNE", "cWealth": "Wealth", "cLove": "Love", "cCareer": "Career", "cColor": "Color", "cNum": "No.", "cDir": "Direction", "cTime": "Hours", "cSupport": "Needs support", "upLabel": "Upright", "revLabel": "Reversed", "tarotSaveBtn": "Save tarot card image", "tarotCardSub": "DAILY 3-CARD TAROT", "tarotReading": "Today’s Tarot in One Line", "tarotHint": "Hold one question in mind and read the three cards as Past, Present and Advice.", "tarotFooter1": "SajuMint — Daily 3-Card Tarot", "tarotFooter2": "Draw your 3 cards → go4910-dev.github.io/unsecheop/en/", "tarotDisclaimer": "For reflection and entertainment", "tarotSaved": "Saved your tarot card image", "tarotSaveFail": "Could not create the image. Please use Copy tarot reading instead.", "tarotSaveBlocked": "Image download is blocked here. Please use Copy tarot reading instead.", "pihKicker": "Two lines that exist only in the 62-page guide", "pihL1Label": "Part 2 · your {dm} Day Master chapter ({p2})", "pihL1Body": "the 2027 overview, strength-based advice, three actions and your 12-month Ten Gods table. First action: “{tip}.”", "pihL2Label": "Part 3 · Month-by-month calendar ({p3})", "pihL2Body": "what to do in {best} and what to avoid in {worst}, one line per month. Sample — July, what to avoid: “{avoid}.”", "paidSub": "Instant download after checkout · one-time payment · no subscription", "tarotShareBtn": "Share & compare your tarot"};
   /* ===== 2026-12-23 v2 data end ===== */
   /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
   L10N.pvLandingNote = 'Free chart: 12-month summary, chart and luck cycles. 62-page PDF: strength-based advice, practice plans and 22-card tarot.';
@@ -2379,7 +2417,7 @@ body.modal-open{ overflow:hidden; }
     var p = c.pillars;
     function gz(x) { return GAN[x.stem] + ZHI[x.branch]; }
     var lines = [];
-    lines.push('【Unsecheop — My Four Pillars (Saju / BaZi)】');
+    lines.push('【SajuMint — My Four Pillars (Saju / BaZi)】');
     lines.push('As of ' + c.today.dateStr);
     lines.push('');
     lines.push('Four Pillars  Year ' + gz(p.year) + ' · Month ' + gz(p.month) + ' · Day ' + gz(p.day) + (p.hour ? ' · Hour ' + gz(p.hour) : ' · Hour unknown (6 characters)'));
@@ -2400,7 +2438,7 @@ body.modal-open{ overflow:hidden; }
     lines.push('');
     var _shWorst = c.sewoon.worstOverall.map(function (m) { return m.full; }).join(' · ');
     lines.push('👀 My 2027 balancing element: ' + elemLabel(c.useful) + '. Months to protect: ' + _shWorst + '. What are yours? Compare your 2027 chart with mine');
-    lines.push('Unsecheop · Classical Saju (Four Pillars) reading');
+    lines.push('SajuMint · Classical Saju (Four Pillars) reading');
     return lines.join('\n');
   }
 
@@ -2417,7 +2455,7 @@ body.modal-open{ overflow:hidden; }
     return out;
   }
   function tarotShareText(draw) {
-    var lines = ['【Unsecheop — Daily 3-Card Tarot】', getToday().dateStr, ''];
+    var lines = ['【SajuMint — Daily 3-Card Tarot】', getToday().dateStr, ''];
     draw.forEach(function (d) {
       var pos = TAROT_POS[d.pos], card = TAROT_DECK[d.card];
       lines.push('[' + pos.name + '] ' + card.roman + ' ' + card.name + ' — ' + (d.reversed ? 'Reversed' : 'Upright'));
@@ -2428,7 +2466,7 @@ body.modal-open{ overflow:hidden; }
     lines.push('');
     lines.push('One line: ' + (a.reversed ? c.tipRev : c.tipUp));
     lines.push('👀 Today\'s 3-card tarot — draw yours and compare with mine');
-    lines.push('Unsecheop · Daily Tarot');
+    lines.push('SajuMint · Daily Tarot');
     return lines.join('\n');
   }
 
@@ -3031,7 +3069,7 @@ body.modal-open{ overflow:hidden; }
 </script>
 <script>
 /* ============================================================
-   Unsecheop (EN) · UI — form · tabs · tarot flip · copy/save · canvas card
+   SajuMint (EN) · UI — form · tabs · tarot flip · copy/save · canvas card
    ============================================================ */
 (function () {
   'use strict';
@@ -3328,7 +3366,7 @@ body.modal-open{ overflow:hidden; }
       var useNative = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
       if (useNative) {
         try {
-          navigator.share({ title: 'Unsecheop — My Four Pillars chart', text: calc.shareText, url: shareUrl }).catch(function () {});
+          navigator.share({ title: 'SajuMint — My Four Pillars chart', text: calc.shareText, url: shareUrl }).catch(function () {});
         } catch (e) {
           copyText(shareText, 'Copied your reading with the link — paste it to share', 'manual-copy');
         }
@@ -3884,7 +3922,7 @@ body.modal-open{ overflow:hidden; }
       var canShare = (typeof navigator !== 'undefined' && navigator && typeof navigator.share === 'function');
       if (canShare) {
         try {
-          navigator.share({ title: 'Unsecheop — Daily 3-Card Tarot', text: S.tarotShareText(state.tarot), url: tUrl }).catch(function () {});
+          navigator.share({ title: 'SajuMint — Daily 3-Card Tarot', text: S.tarotShareText(state.tarot), url: tUrl }).catch(function () {});
         } catch (e) {
           copyText(tShareText, 'Copied your tarot reading with the link — paste it to share', 'manual-copy-tarot');
         }
