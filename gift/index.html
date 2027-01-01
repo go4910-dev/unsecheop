@@ -119,7 +119,35 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
 .share-btns a.btn{ display:inline-block; text-decoration:none; text-align:center; }
 .sharebox label{ display:block; font-size:11.5px; font-weight:700; color:var(--ink-2); margin:6px 0 3px; }
 .sharebox .notice{ margin:6px 0; }
+/* 2027-01-01 global: non-Korean buyers get a folded share panel (summary = one quiet line) */
+.sharefold summary{ cursor:pointer; font-size:13px; font-weight:700; color:var(--gold-text); }
+.sharefold[open] summary{ margin-bottom:6px; }
+.share-extra{ margin:4px 0 0; font-weight:700; color:var(--gold-text); }
+.code-hint{ margin:4px 0 0; }
+.tz-checkoutnote{ margin:6px 0 2px; font-weight:700; color:var(--gold-text); }
 .share-preview{ width:100%; font:inherit; font-size:12.5px; line-height:1.55; color:var(--ink-2); border:1px solid var(--line); border-radius:8px; background:#fffaf0; padding:8px 10px; resize:vertical; min-height:88px; }
+/* 2027-01-01 선물팩(N개 코드) 목록 패널 — 한 줄에 코드·버튼·받는 분 이름/번호 */
+.packbox{ border:1px solid var(--gold); border-radius:10px; background:#fffdf7; padding:12px 14px; margin:0 0 12px; }
+.packbox .pack-title{ display:block; font-size:14.5px; font-family:var(--font-serif); }
+.pack-top{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 6px; }
+.pack-top .btn{ width:auto; flex:0 0 auto; }
+.packbox .notice{ margin:6px 0; }
+.pack-list{ list-style:none; margin:8px 0 0; padding:0; }
+.pack-row{ border:1px solid var(--line); border-radius:10px; background:#fffaf0; padding:8px 10px; margin:0 0 8px; }
+.pack-line{ display:flex; flex-wrap:wrap; align-items:center; gap:6px 8px; }
+.pack-no{ flex:0 0 auto; font-size:11.5px; font-weight:700; color:var(--gold-text); min-width:1.6em; }
+.pack-code{ flex:1 1 auto; min-width:0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:13px; font-weight:700; letter-spacing:.02em; white-space:nowrap; overflow-x:auto; }
+.pack-btns{ display:flex; flex-wrap:wrap; gap:6px; flex:0 1 auto; }
+.pack-btns .btn{ width:auto; flex:0 0 auto; padding:6px 10px; font-size:12.5px; }
+.pack-btns a.btn{ display:inline-block; text-align:center; text-decoration:none; }
+.pack-rcp-row{ display:flex; flex-wrap:wrap; gap:6px 8px; margin:6px 0 0; }
+.pack-rcp-f{ flex:1 1 130px; min-width:0; display:block; margin:0; }
+.pack-rcp-f span{ display:block; font-size:11px; font-weight:700; color:var(--ink-2); margin:0 0 2px; }
+.pack-rcp-f .inp{ padding:7px 9px; font-size:13.5px; }
+@media (max-width:560px){
+  .pack-code{ font-size:12.5px; }
+  .pack-rcp-f{ flex:1 1 100%; }
+}
 .small{ font-size:12px; color:var(--muted); }
 .confirm-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
 .confirm-item{ border:1px solid var(--line); border-radius:9px; background:#fffdf7; padding:8px 11px; }
@@ -2720,7 +2748,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "받는 분께 보낼 메시지를 복사해요.",
       shareNativeTip: "문자·메신저 등 이 폰의 공유 화면을 열어요.",
       shareNativeTitle: "2027 선물 사주 리포트",
-      shareMsg: "2027년 선물 사주 보내요 🎁\n아래 링크 들어가서 선물 코드랑 생년월일시 넣으면 바로 열려!\n코드: {code}"
+      shareMsg: "2027년 선물 사주 보내요 🎁\n아래 링크 들어가서 선물 코드랑 생년월일시 넣으면 바로 열려!\n코드: {code}",
+      packTitle: "선물 코드 {n}개를 찾았어요",
+      packNote: "아래 코드를 한 장씩 나눠 보내세요. 한 코드는 한 사람만 쓸 수 있고, 받는 분은 코드와 생년월일만 넣으면 바로 열려요.",
+      packRowNote: "이름·번호를 적어 두면 그 줄의 문자·문구·CSV에 함께 담겨요.",
+      packCopy: "복사",
+      packCopied: "코드를 복사했어요.",
+      packCopyFail: "복사가 안 됐어요. 코드를 길게 눌러 복사해 주세요.",
+      packMsgCopy: "문구 복사",
+      packMsgCopied: "보낼 문구를 복사했어요.",
+      packUse: "이 코드로 보기",
+      packUseDone: "이 코드를 ‘선물 코드’ 칸에 넣었어요. 생년월일을 넣고 열어 보세요.",
+      packAllCopy: "코드 전체 복사",
+      packCsv: "CSV로 받기",
+      packCsvTip: "엑셀에서 열 수 있는 CSV 파일로 저장해요.",
+      packCsvDone: "CSV 파일을 저장했어요. 안 열리면 ‘코드 전체 복사’를 눌러 주세요.",
+      packCsvFallback: "다운로드가 안 되면 ‘코드 전체 복사’를 눌러 주세요.",
+      packSms: "문자로 보내기",
+      packNameLabel: "받는 분 이름 (선택)",
+      packNamePlaceholder: "예: 김하늘",
+      packPhoneLabel: "휴대폰 번호 (선택)",
+      packPhonePlaceholder: "010-1234-5678",
+      packMsg: "{name}2027년 선물 사주 보내요 🎁\n링크를 누르면 선물 코드가 미리 들어가 있어요. 생년월일시만 넣으면 바로 열려!\n코드: {code}",
+      packMsgName: "{name}님,\n",
+      shareFoldToggle: "받는 분께 보내기 (선물로 보낼 때)",
+      shareX: "X(트위터)로 보내기",
+      shareXTip: "X(트위터)가 열리고, 선물 코드와 링크가 담긴 글이 들어가요.",
+      shareWechatNote: "복사한 문구를 카카오톡·문자에 붙여넣어 보내세요.",
+      codeHintGumroad: "그로블로 결제하셨다면 아래 주문번호로 코드를 찾아보세요."
     },
     en: {
       title: "2027 Gift Saju Report",
@@ -2817,7 +2872,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "Copies the message you'll send them.",
       shareNativeTip: "Opens your phone's share menu — messages, chat apps and more.",
       shareNativeTitle: "2027 Gift Saju Report",
-      shareMsg: "Here's a 2027 saju reading as a gift 🎁\nOpen the link, enter this gift code and your birth date and time, and it's all yours.\nCode: {code}"
+      shareMsg: "Here's a 2027 saju reading as a gift 🎁\nOpen the link, enter this gift code and your birth date and time, and it's all yours.\nCode: {code}",
+      packTitle: "Found {n} gift codes",
+      packNote: "Send one code to each person below. Each code works for one person only — they just enter the code and their birth date, and the reading opens.",
+      packRowNote: "Add a name or phone number and it goes into that row's text message, gift message and CSV.",
+      packCopy: "Copy",
+      packCopied: "Code copied.",
+      packCopyFail: "Couldn't copy. Press and hold the code to copy it.",
+      packMsgCopy: "Copy message",
+      packMsgCopied: "Gift message copied.",
+      packUse: "Use this code",
+      packUseDone: "Put this code in the Gift code field. Add a birth date and open the reading.",
+      packAllCopy: "Copy all codes",
+      packCsv: "Download CSV",
+      packCsvTip: "Save the codes as a CSV file you can open in Excel.",
+      packCsvDone: "CSV file saved. If it doesn't open, tap Copy all codes.",
+      packCsvFallback: "If the download doesn't start, tap Copy all codes.",
+      packSms: "Send by SMS",
+      packNameLabel: "Recipient name (optional)",
+      packNamePlaceholder: "e.g. Emma",
+      packPhoneLabel: "Phone number (optional)",
+      packPhonePlaceholder: "010-1234-5678",
+      packMsg: "{name}Here's a 2027 saju reading as a gift 🎁\nTap the link and the gift code is already filled in — just add your birth date and time.\nCode: {code}",
+      packMsgName: "{name},\n",
+      shareFoldToggle: "Gifting this? Send the code to them",
+      shareX: "Post on X",
+      shareXTip: "Opens X with a post holding the gift code and link.",
+      shareWechatNote: "Paste the copied message into WeChat to send it.",
+      codeHintGumroad: "Paid on Gumroad? Enter the gift code from your purchase email or receipt right here."
     },
     ja: {
       title: "2027年 ギフト四柱推命レポート",
@@ -2914,7 +2996,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "受け取る方に送るメッセージをコピーします。",
       shareNativeTip: "SMSやメッセージアプリなど、この端末の共有画面を開きます。",
       shareNativeTitle: "2027年 ギフト四柱推命レポート",
-      shareMsg: "2027年の四柱推命レポートをプレゼント 🎁\nリンクを開いて、ギフトコードと生年月日・出生時刻を入れるとすぐ読めます。\nコード: {code}"
+      shareMsg: "2027年の四柱推命レポートをプレゼント 🎁\nリンクを開いて、ギフトコードと生年月日・出生時刻を入れるとすぐ読めます。\nコード: {code}",
+      packTitle: "ギフトコードを{n}個見つけました",
+      packNote: "下のコードを1人に1つずつ送ってください。1つのコードは1人だけが使えます。受け取った方はコードと生年月日を入れるだけで開けます。",
+      packRowNote: "名前・電話番号を入れておくと、その行のSMS・メッセージ・CSVに一緒に入ります。",
+      packCopy: "コピー",
+      packCopied: "コードをコピーしました。",
+      packCopyFail: "コピーできませんでした。コードを長押ししてコピーしてください。",
+      packMsgCopy: "メッセージをコピー",
+      packMsgCopied: "送るメッセージをコピーしました。",
+      packUse: "このコードで見る",
+      packUseDone: "このコードを「ギフトコード」欄に入れました。生年月日を入れて開いてみてください。",
+      packAllCopy: "コードをすべてコピー",
+      packCsv: "CSVでダウンロード",
+      packCsvTip: "Excelで開けるCSVファイルとして保存します。",
+      packCsvDone: "CSVファイルを保存しました。開けないときは「コードをすべてコピー」を押してください。",
+      packCsvFallback: "ダウンロードできないときは「コードをすべてコピー」を押してください。",
+      packSms: "SMSで送る",
+      packNameLabel: "受け取る方のお名前（任意）",
+      packNamePlaceholder: "例：さくら",
+      packPhoneLabel: "電話番号（任意）",
+      packPhonePlaceholder: "090-1234-5678",
+      packMsg: "{name}2027年の四柱推命レポートをプレゼント 🎁\nリンクを開くとギフトコードが入力済みです。生年月日・出生時刻を入れるだけで読めます。\nコード: {code}",
+      packMsgName: "{name}さん、\n",
+      shareFoldToggle: "ギフトとして送る方はこちら",
+      shareX: "Xでシェア",
+      shareXTip: "X（旧Twitter）が開き、ギフトコードとリンクが入った投稿が用意されます。",
+      shareWechatNote: "コピーした文面をLINEやSMSに貼り付けて送ってください。",
+      codeHintGumroad: "Gumroadで購入した方は、購入メール・レシートに書かれたギフトコードをここに入力してください。"
     },
     "zh-TW": {
       title: "2027 贈禮八字報告",
@@ -3011,7 +3120,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "複製要傳給對方的訊息。",
       shareNativeTip: "開啟手機的分享選單（訊息、通訊 App 等）。",
       shareNativeTitle: "2027 贈禮八字報告",
-      shareMsg: "送你一份 2027 年八字報告 🎁\n打開連結，輸入禮物代碼和出生年月日時，馬上就能看囉。\n代碼：{code}"
+      shareMsg: "送你一份 2027 年八字報告 🎁\n打開連結，輸入禮物代碼和出生年月日時，馬上就能看囉。\n代碼：{code}",
+      packTitle: "找到 {n} 個禮物代碼了",
+      packNote: "請把下面的代碼一人一個分送出去。一個代碼只能給一個人用，對方只要輸入代碼和生日就能馬上打開。",
+      packRowNote: "填上名字或手機，會一起放進這一列的簡訊、訊息和 CSV 裡。",
+      packCopy: "複製",
+      packCopied: "已複製代碼。",
+      packCopyFail: "複製失敗。請長按代碼後再複製。",
+      packMsgCopy: "複製訊息",
+      packMsgCopied: "已複製要傳的訊息。",
+      packUse: "用這個代碼看",
+      packUseDone: "已把這個代碼填入「禮物代碼」欄位。輸入生日就能打開。",
+      packAllCopy: "複製全部代碼",
+      packCsv: "下載 CSV",
+      packCsvTip: "存成可用 Excel 開啟的 CSV 檔。",
+      packCsvDone: "已存好 CSV 檔。打不開時請按「複製全部代碼」。",
+      packCsvFallback: "無法下載時，請按「複製全部代碼」。",
+      packSms: "用簡訊傳送",
+      packNameLabel: "收禮人名字（選填）",
+      packNamePlaceholder: "例：怡君",
+      packPhoneLabel: "手機號碼（選填）",
+      packPhonePlaceholder: "0912-345-678",
+      packMsg: "{name}送你一份 2027 年八字報告 🎁\n打開連結，禮物代碼已經幫你填好，只要輸入生日就能馬上看到。\n代碼：{code}",
+      packMsgName: "{name}，\n",
+      shareFoldToggle: "要當禮物送人？把代碼傳給對方",
+      shareX: "分享到 X",
+      shareXTip: "會開啟 X，並帶入含禮物代碼與連結的貼文。",
+      shareWechatNote: "複製好的訊息貼到 LINE 或簡訊裡傳給對方。",
+      codeHintGumroad: "在 Gumroad 付款的話，把購買郵件或收據上的禮物代碼貼到這裡就好。"
     },
     "zh-CN": {
       title: "2027 赠礼八字报告",
@@ -3108,7 +3244,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "复制发给对方的消息，可以直接粘贴到微信。",
       shareNativeTip: "打开手机的分享菜单（短信、聊天应用等）。",
       shareNativeTitle: "2027 赠礼八字报告",
-      shareMsg: "送你一份 2027 年八字报告 🎁\n打开链接，输入礼物代码和出生年月日时，马上就能看到啦。\n代码：{code}"
+      shareMsg: "送你一份 2027 年八字报告 🎁\n打开链接，输入礼物代码和出生年月日时，马上就能看到啦。\n代码：{code}",
+      packTitle: "找到 {n} 个礼物代码了",
+      packNote: "请把下面的代码一人一个分发出去。一个代码只能给一个人用，对方只要输入代码和生日就能马上打开。",
+      packRowNote: "填上名字或手机号，会一起放进这一行的短信、文案和 CSV 里。",
+      packCopy: "复制",
+      packCopied: "已复制代码。",
+      packCopyFail: "复制失败。请长按代码后再复制。",
+      packMsgCopy: "复制文案",
+      packMsgCopied: "已复制要发送的文案。",
+      packUse: "用这个代码查看",
+      packUseDone: "已把这个代码填进「礼物代码」栏。输入生日就能打开。",
+      packAllCopy: "复制全部代码",
+      packCsv: "下载 CSV",
+      packCsvTip: "保存成可用 Excel 打开的 CSV 文件。",
+      packCsvDone: "CSV 文件已保存。打不开时请点「复制全部代码」。",
+      packCsvFallback: "无法下载时，请点「复制全部代码」。",
+      packSms: "用短信发送",
+      packNameLabel: "收礼人名字（选填）",
+      packNamePlaceholder: "例：小雨",
+      packPhoneLabel: "手机号（选填）",
+      packPhonePlaceholder: "138-1234-5678",
+      packMsg: "{name}送你一份 2027 年八字报告 🎁\n打开链接，礼物代码已经帮你填好，只要输入生日就能马上看到。\n代码：{code}",
+      packMsgName: "{name}，\n",
+      shareFoldToggle: "要当礼物送人？把代码发给对方",
+      shareX: "分享到 X",
+      shareXTip: "会打开 X，并带入含礼物代码和链接的帖子。",
+      shareWechatNote: "复制后到微信里长按粘贴发送。",
+      codeHintGumroad: "在 Gumroad 付款的话，把购买邮件或收据上的礼物代码填到这里就行。"
     },
     ru: {
       title: "Подарочный отчёт Саджу 2027",
@@ -3205,7 +3368,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "Копирует сообщение для получателя.",
       shareNativeTip: "Откроет меню «Поделиться» на телефоне: SMS, мессенджеры и другое.",
       shareNativeTitle: "Подарочный отчёт Саджу 2027",
-      shareMsg: "Дарю тебе персональный отчёт саджу на 2027 год 🎁\nОткрой ссылку, введи подарочный код и дату с временем рождения — и отчёт сразу откроется.\nКод: {code}"
+      shareMsg: "Дарю тебе персональный отчёт саджу на 2027 год 🎁\nОткрой ссылку, введи подарочный код и дату с временем рождения — и отчёт сразу откроется.\nКод: {code}",
+      packTitle: "Найдено подарочных кодов: {n}",
+      packNote: "Отправьте ниже по одному коду каждому человеку. Один код — только для одного человека: получателю достаточно ввести код и дату рождения, и отчёт сразу откроется.",
+      packRowNote: "Укажите имя или телефон — они попадут в SMS, сообщение и CSV этой строки.",
+      packCopy: "Копировать",
+      packCopied: "Код скопирован.",
+      packCopyFail: "Не удалось скопировать. Нажмите и удерживайте код, чтобы скопировать.",
+      packMsgCopy: "Копировать сообщение",
+      packMsgCopied: "Текст сообщения скопирован.",
+      packUse: "Открыть с этим кодом",
+      packUseDone: "Код вставлен в поле «Подарочный код». Введите дату рождения и открывайте отчёт.",
+      packAllCopy: "Копировать все коды",
+      packCsv: "Скачать CSV",
+      packCsvTip: "Сохранить коды в CSV-файл, который открывается в Excel.",
+      packCsvDone: "CSV-файл сохранён. Если не открывается, нажмите «Копировать все коды».",
+      packCsvFallback: "Если скачивание не началось, нажмите «Копировать все коды».",
+      packSms: "Отправить SMS",
+      packNameLabel: "Имя получателя (необязательно)",
+      packNamePlaceholder: "например, Анна",
+      packPhoneLabel: "Номер телефона (необязательно)",
+      packPhonePlaceholder: "+7 900 123-45-67",
+      packMsg: "{name}Дарю тебе персональный отчёт саджу на 2027 год 🎁\nОткрой ссылку — подарочный код уже подставлен, осталось ввести дату и время рождения.\nКод: {code}",
+      packMsgName: "{name},\n",
+      shareFoldToggle: "Дарите это? Отправьте код получателю",
+      shareX: "Поделиться в X",
+      shareXTip: "Откроется X с готовым постом, в котором код и ссылка.",
+      shareWechatNote: "Вставьте скопированный текст в WeChat и отправьте.",
+      codeHintGumroad: "Купили на Gumroad? Введите здесь подарочный код из письма о покупке или чека."
     },
     hi: {
       title: "2027 उपहार साजू रिपोर्ट",
@@ -3302,7 +3492,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       shareCopyTip: "उन्हें भेजने वाला मैसेज कॉपी करता है।",
       shareNativeTip: "फ़ोन का शेयर मेन्यू खोलता है — SMS, चैट ऐप वगैरह।",
       shareNativeTitle: "2027 उपहार साजू रिपोर्ट",
-      shareMsg: "2027 की आपकी साजू रिपोर्ट, एक छोटा-सा उपहार 🎁\nलिंक खोलें, उपहार कोड और अपनी जन्म तारीख-समय डालें — रिपोर्ट तुरंत खुल जाएगी।\nकोड: {code}"
+      shareMsg: "2027 की आपकी साजू रिपोर्ट, एक छोटा-सा उपहार 🎁\nलिंक खोलें, उपहार कोड और अपनी जन्म तारीख-समय डालें — रिपोर्ट तुरंत खुल जाएगी।\nकोड: {code}",
+      packTitle: "{n} उपहार कोड मिल गए",
+      packNote: "नीचे दिए हर कोड को एक-एक करके लोगों को भेजें। एक कोड सिर्फ़ एक ही व्यक्ति के लिए है — उसे कोड और जन्म तारीख डालते ही रिपोर्ट खुल जाएगी।",
+      packRowNote: "नाम या फ़ोन नंबर लिखेंगे तो वह इस पंक्ति के SMS, मैसेज और CSV में साथ जाएगा।",
+      packCopy: "कॉपी करें",
+      packCopied: "कोड कॉपी हो गया।",
+      packCopyFail: "कॉपी नहीं हुआ। कोड को दबाकर रखें और कॉपी करें।",
+      packMsgCopy: "मैसेज कॉपी करें",
+      packMsgCopied: "भेजने का मैसेज कॉपी हो गया।",
+      packUse: "इस कोड से देखें",
+      packUseDone: "यह कोड 'उपहार कोड' फ़ील्ड में डाल दिया गया है। जन्म तारीख डालकर खोलें।",
+      packAllCopy: "सारे कोड कॉपी करें",
+      packCsv: "CSV डाउनलोड करें",
+      packCsvTip: "Excel में खुलने वाली CSV फ़ाइल के रूप में सेव करें।",
+      packCsvDone: "CSV फ़ाइल सेव हो गई। न खुले तो 'सारे कोड कॉपी करें' दबाएँ।",
+      packCsvFallback: "डाउनलोड न हो तो 'सारे कोड कॉपी करें' दबाएँ।",
+      packSms: "SMS से भेजें",
+      packNameLabel: "पाने वाले का नाम (ज़रूरी नहीं)",
+      packNamePlaceholder: "जैसे: प्रिया",
+      packPhoneLabel: "फ़ोन नंबर (ज़रूरी नहीं)",
+      packPhonePlaceholder: "98765 43210",
+      packMsg: "{name}2027 की आपकी साजू रिपोर्ट, एक छोटा-सा उपहार 🎁\nलिंक खोलें — उपहार कोड पहले से भरा हुआ है, बस जन्म तारीख-समय डालें।\nकोड: {code}",
+      packMsgName: "{name},\n",
+      shareFoldToggle: "यह उपहार में दे रहे हैं? कोड भेजें",
+      shareX: "X पर शेयर करें",
+      shareXTip: "X खुलेगा और उपहार कोड व लिंक वाली पोस्ट तैयार होगी।",
+      shareWechatNote: "कॉपी किया मैसेज WeChat में पेस्ट करके भेजें।",
+      codeHintGumroad: "Gumroad से खरीदा है? खरीद ईमेल या रसीद में दिया उपहार कोड यहीं डालें।"
     }
   };
 
@@ -3403,7 +3620,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "선물 사주 받기 — ₩4,900",
       buySub: "그로블 100% 한국어 결제(카카오페이·네이버페이·카드) · 그로블로 결제하신 뒤 아래 '주문번호로 코드 찾기'에 주문번호만 넣으면 1회성 코드가 바로 입력돼요. 받는 분이 페이지에 코드와 생년월일시를 넣으면 맞춤 리포트가 열려요.",
-      refundLine: "구매일로부터 7일 이내, 코드 미사용 시 100% 환불 (코드로 리포트 생성이 완료된 경우만 사용으로 봅니다) · 생성 오류·코드 미도착·중복 결제도 100% 환불"
+      refundLine: "구매일로부터 7일 이내, 코드 미사용 시 100% 환불 (코드로 리포트 생성이 완료된 경우만 사용으로 봅니다) · 생성 오류·코드 미도착·중복 결제도 100% 환불",
+      checkoutNote: ""
     },
     en: {
       kicker: "FREE TEASER",
@@ -3433,7 +3651,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "Get the gift saju report — $4.99",
       buySub: "Pay on Gumroad · your gift code arrives by email right after purchase. The recipient enters the code and their birth date on the gift page to open their own report.",
-      refundLine: "Within 7 days · 100% refund if the code is unused · also 100% refund for generation errors, a missing code or a double charge"
+      refundLine: "Within 7 days · 100% refund if the code is unused · also 100% refund for generation errors, a missing code or a double charge",
+      checkoutNote: "Next screen is Gumroad's checkout in English · Card, Apple Pay, Google Pay or PayPal"
     },
     ja: {
       kicker: "無料お試し",
@@ -3463,7 +3682,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "ギフト四柱推命レポートを購入 — ¥780",
       buySub: "Gumroadで決済 · 購入後すぐにギフトコードがメールで届きます。受け取る方がページでコードと生年月日時を入力すると、専用レポートが開きます。",
-      refundLine: "7日以内・コード未使用なら100%返金 · 作成エラー・コード未着・二重決済も100%返金"
+      refundLine: "7日以内・コード未使用なら100%返金 · 作成エラー・コード未着・二重決済も100%返金",
+      checkoutNote: "次の画面は英語の決済ページ（Gumroad）です。Visa / Mastercard / AMEX・Apple Pay・Google Pay・PayPal が使えます。JCBカードは直接入力できないので、Apple Pay または Visa / Mastercard をご利用ください。"
     },
     'zh-TW': {
       kicker: "免費試閱",
@@ -3493,7 +3713,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "取得贈禮八字報告 — $4.99",
       buySub: "Gumroad 結帳 · 付款後禮物代碼會立即寄到信箱。收禮人輸入代碼與出生日期時間，即可開啟專屬報告。",
-      refundLine: "7 天內・代碼未使用可 100% 退款 · 產生錯誤、未收到代碼、重複扣款也 100% 退款"
+      refundLine: "7 天內・代碼未使用可 100% 退款 · 產生錯誤、未收到代碼、重複扣款也 100% 退款",
+      checkoutNote: "結帳頁是 Gumroad 的英文頁面 · 可用信用卡、Apple Pay、Google Pay、PayPal"
     },
     'zh-CN': {
       kicker: "免费试看",
@@ -3523,7 +3744,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "获取赠礼八字报告 — $4.99",
       buySub: "Gumroad 结算 · 付款后礼物代码会立即发送到邮箱。收礼人输入代码与出生日期时间，即可打开专属报告。",
-      refundLine: "7 天内・代码未使用可 100% 退款 · 生成出错、未收到代码、重复扣款也 100% 退款"
+      refundLine: "7 天内・代码未使用可 100% 退款 · 生成出错、未收到代码、重复扣款也 100% 退款",
+      checkoutNote: "接下来的页面是 Gumroad 的英文结算页 · 可用信用卡（Visa / Mastercard）与 PayPal（暂不支持支付宝、微信支付）"
     },
     ru: {
       kicker: "БЕСПЛАТНЫЙ ПРОСМОТР",
@@ -3553,7 +3775,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "Получить подарочный отчёт — $4.99",
       buySub: "Оплата на Gumroad · подарочный код сразу придёт на почту. Получатель введёт код и дату рождения на странице — и отчёт откроется.",
-      refundLine: "7 дней · 100% возврат, если код не использован · также 100% при ошибке создания, неполучении кода или двойном списании"
+      refundLine: "7 дней · 100% возврат, если код не использован · также 100% при ошибке создания, неполучении кода или двойном списании",
+      checkoutNote: "Следующая страница — английская касса Gumroad · Карта Visa / Mastercard или PayPal (карты, выпущенные в России, сейчас не принимаются)"
     },
     hi: {
       kicker: "मुफ़्त झलक",
@@ -3583,7 +3806,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       ],
       buyCta: "उपहार साजू रिपोर्ट पाएँ — $4.99",
       buySub: "Gumroad पर भुगतान · खरीदते ही उपहार कोड ईमेल पर आ जाएगा। पाने वाला पेज पर कोड और जन्म तारीख-समय डालकर अपनी रिपोर्ट खोलेगा।",
-      refundLine: "7 दिन के भीतर · कोड इस्तेमाल से पहले 100% रिफ़ंड · बनने में गड़बड़ी, कोड न मिलना या दो बार भुगतान पर भी 100% रिफ़ंड"
+      refundLine: "7 दिन के भीतर · कोड इस्तेमाल से पहले 100% रिफ़ंड · बनने में गड़बड़ी, कोड न मिलना या दो बार भुगतान पर भी 100% रिफ़ंड",
+      checkoutNote: "Next screen is Gumroad's checkout in English · Pay by UPI in INR, card or PayPal"
     }
   };
 
@@ -3676,7 +3900,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     report: null,           // {payload, meta, calc, reportId, savedAt}
     history: [],
     pv: null,               // free teaser state ({year,month,day,hour,gender,shown,calc,err})
-    groble: { open: false, order: '', busy: false, msg: null, kind: null, foundCode: null },  // 2026-12-31 Groble 주문 조회 (order number → code) · foundCode = 공유용으로 확인된 1회성 코드 · 2027-01-01 이메일 입력칸 제거(주문번호만)
+    groble: { open: false, order: '', busy: false, msg: null, kind: null, foundCode: null, foundCodes: null, recipients: null, packMsg: null },  // 2026-12-31 Groble 주문 조회 (order number → code) · foundCode = 공유용으로 확인된 1회성 코드 · 2027-01-01 이메일 입력칸 제거(주문번호만) · 2027-01-01 선물팩: foundCodes[N] = 코드 목록(N≥2) · recipients[i] = {name, phone} · packMsg = 팩 패널 안내 {ok, text}
     prefill: null            // 2027-01-01 SOLAPI 문자 딥링크 ?code=…&name=… 자동 입력 표시 { code: bool, name: bool } | null
   };
 
@@ -3752,11 +3976,17 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
      email field is optional ("선택") — the email on the order is often an account
      address the buyer does not remember (first real order 2027010120371778953).
      So the buyer looks the one-time code up with ONLY the Groble order number:
-       POST /api/groble/claim-code { merchant_uid } → { ok, code }
+       POST /api/groble/claim-code { merchant_uid } → { ok, code, codes[], count }
      (order-number guessing is throttled server-side: 429 → T.grobleRateLimited)
-     and the code is filled into the gift code field above. Nothing about the
-     birth data changes; the rest of the flow is the same redeem call. */
+     Single gift (1 code): the code is filled into the gift code field above (unchanged).
+     Gift pack (N≥2 codes, 2027-01-01): #f-code is NOT filled — the pack list panel
+     (#pack-panel) lists every code with per-row copy / message / use / sms and a CSV
+     download. Nothing about the birth data changes; the rest is the same redeem call. */
   function grobleLookupHTML(T) {
+    /* 2027-01-01 global: Groble is a Korean-only checkout (KRW, 카드·카카오페이·네이버페이); the other
+       6 languages buy on Gumroad, so their order lookup box is not shown at all — codeHintHTML(T)
+       gives them the one-line "enter the code from your Gumroad email" hint instead. */
+    if (st.lang !== 'ko') return '';
     var g = st.groble;
     var msg = g.msg ? '<div class="notice ' + (g.kind === 'ok' ? 'ok' : 'err') + '" id="groble-msg">' + esc(g.msg) + '</div>' : '';
     return '<details class="groble no-print" id="groble-box"' + (g.open ? ' open' : '') + '>' +
@@ -3769,13 +3999,18 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       '</details>';
   }
 
+  function codeHintHTML(T) {
+    if (st.lang === 'ko') return '';
+    return '<p class="small code-hint" id="code-hint-gumroad">' + esc(T.codeHintGumroad) + '</p>';
+  }
+
   function onGrobleFind() {
     var T = t();
     var g = st.groble;
     if (g.busy) return;
     g.order = (el('f-gorder').value || '').trim();
     if (!g.order) { g.msg = T.grobleErrReq; g.kind = 'err'; renderEntry(); return; }
-    g.busy = true; g.msg = null; g.kind = null; g.foundCode = null;
+    g.busy = true; g.msg = null; g.kind = null; g.foundCode = null; g.foundCodes = null; g.recipients = null; g.packMsg = null;
     renderEntry();
     var p;
     try {
@@ -3789,13 +4024,32 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     }).then(function (r) {
       var d = r.data || {};
       g.busy = false;
-      if (r.status === 200 && d.ok && d.code) {
-        st.code = d.code;
-        g.foundCode = d.code;
-        g.msg = T.grobleFound; g.kind = 'ok'; g.open = true;
-        renderEntry();
-        try { var c = el('f-code'); if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' }); } catch (e2) {}
-        return;
+      if (r.status === 200 && d.ok) {
+        /* codes[] (new worker) or code (older worker) → one list for both gift kinds */
+        var foundCodes = [];
+        if (typeof d.codes !== 'undefined' && d.codes && typeof d.codes.length === 'number') {
+          for (var ci = 0; ci < d.codes.length; ci++) { if (typeof d.codes[ci] === 'string' && d.codes[ci]) foundCodes.push(d.codes[ci]); }
+        }
+        if (!foundCodes.length && typeof d.code === 'string' && d.code) foundCodes = [d.code];
+        if (foundCodes.length === 1) {
+          /* single gift — exactly the old behaviour: fill #f-code + share panel */
+          st.code = foundCodes[0];
+          g.foundCode = foundCodes[0]; g.foundCodes = null; g.recipients = null; g.packMsg = null;
+          g.msg = T.grobleFound; g.kind = 'ok'; g.open = true;
+          renderEntry();
+          try { var c = el('f-code'); if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' }); } catch (e2) {}
+          return;
+        }
+        if (foundCodes.length > 1) {
+          /* gift pack — list panel instead of filling #f-code (buyer picks a code) */
+          g.foundCode = null; g.foundCodes = foundCodes; g.msg = null; g.kind = null; g.open = true;
+          g.recipients = [];
+          for (var ri = 0; ri < foundCodes.length; ri++) g.recipients.push({ name: '', phone: '' });
+          g.packMsg = null;
+          renderEntry();
+          try { var pn = el('pack-panel'); if (pn && pn.scrollIntoView) pn.scrollIntoView({ block: 'start' }); } catch (e3) {}
+          return;
+        }
       }
       g.msg = r.status === 404 ? T.grobleNotFound
         : (r.status === 403 ? T.grobleRefunded
@@ -3837,10 +4091,25 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   function smsShareHref(msg) {
     return 'sms:' + (shareIsIOS() ? '&' : '?') + 'body=' + encodeURIComponent(msg);
   }
+  /* the code the share panel talks about:
+     - the code confirmed by a Groble order lookup (foundCode, all languages) -> open panel (unchanged)
+     - 2027-01-01 global: in the 6 non-Korean languages a Gumroad buyer (or a ?code= deep link)
+       has no Groble order lookup, so a code entered in #f-code (6..64 chars) also opens the
+       panel — folded (<details>) so a recipient who opened a ?code= link only sees one quiet line. */
+  function shareUsableCode() {
+    var g = st.groble;
+    if (g && g.foundCode) return String(g.foundCode);
+    if (st.lang !== 'ko') {
+      var typed = String(st.code || '').trim();
+      if (typed.length >= 6 && typed.length <= 64) return typed;
+    }
+    return '';
+  }
   function sharePanelHTML(T) {
     var g = st.groble;
-    if (!g || !g.foundCode) return '';
-    var code = String(g.foundCode);
+    var code = shareUsableCode();
+    if (!code) return '';
+    var fromLookup = !!(g && g.foundCode);
     var lang = st.lang;
     var link = shareGiftLink(lang);
     var core = shareMessageCore(lang, code);
@@ -3854,6 +4123,10 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       btns += a('share-sms', smsShareHref(full), T.shareSms, T.shareSmsTip, false);
     } else if (lang === 'ja' || lang === 'zh-TW') {
       btns += a('share-line', 'https://line.me/R/msg/text/?' + encodeURIComponent(full), T.shareLine, T.shareLineTip, true);
+      if (lang === 'ja') {
+        /* 2027-01-01 global: X is the second sharing channel in Japan (after LINE) */
+        btns += a('share-x', 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(full), T.shareX, T.shareXTip, true);
+      }
     } else if (lang === 'en' || lang === 'hi') {
       btns += a('share-wa', 'https://wa.me/?text=' + encodeURIComponent(full), T.shareWa, T.shareWaTip, true);
       btns += a('share-sms', smsShareHref(full), T.shareSms, T.shareSmsTip, false);
@@ -3867,14 +4140,34 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     if (hasNative) {
       btns += '<button class="btn small ghost share-btn" type="button" id="share-native" title="' + esc(T.shareNativeTip) + '">' + esc(T.shareNative) + '</button>';
     }
-    return '<div class="sharebox no-print" id="gift-share">' +
-      '<b class="share-title" id="share-title">' + esc(T.shareTitle) + '</b>' +
+    /* zh-CN has no messenger button (WeChat has no share URL) — one fixed line tells how to paste */
+    var extra = (lang === 'zh-CN')
+      ? '<p class="small share-extra" id="share-extra-note">' + esc(T.shareWechatNote) + '</p>'
+      : '';
+    var inner = '<b class="share-title" id="share-title">' + esc(T.shareTitle) + '</b>' +
       '<p class="small" id="share-note" style="margin:2px 0 0">' + esc(T.shareNote) + '</p>' +
       '<div class="share-btns" id="share-btns">' + btns + '</div>' +
+      extra +
       '<div class="notice ok" id="share-copy-status" hidden></div>' +
       '<label for="share-msg-preview">' + esc(T.sharePreviewLabel) + '</label>' +
-      '<textarea class="share-preview" id="share-msg-preview" readonly rows="4">' + esc(full) + '</textarea>' +
-      '</div>';
+      '<textarea class="share-preview" id="share-msg-preview" readonly rows="4">' + esc(full) + '</textarea>';
+    if (fromLookup) {
+      return '<div class="sharebox no-print" id="gift-share">' + inner + '</div>';
+    }
+    return '<details class="sharebox sharefold no-print" id="gift-share">' +
+      '<summary id="share-fold-toggle">' + esc(T.shareFoldToggle) + '</summary>' +
+      inner + '</details>';
+  }
+  function bindSharePanel() {
+    if (el('share-copy')) el('share-copy').addEventListener('click', onShareCopy);
+    if (el('share-native')) el('share-native').addEventListener('click', onShareNative);
+  }
+  /* re-render only the share slot (typing in #f-code must not rebuild the input itself) */
+  function refreshSharePanel() {
+    var slot = el('share-slot');
+    if (!slot) return;
+    slot.innerHTML = sharePanelHTML(t());
+    bindSharePanel();
   }
   function fallbackCopyText() {
     try {
@@ -3906,14 +4199,12 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     box.hidden = false;
   }
   function onShareCopy() {
-    var g = st.groble;
-    var code = (g && g.foundCode) || st.code;
+    var code = shareUsableCode();
     if (!code) return;
     shareCopyText(shareMessage(st.lang, code), function (ok) { showShareStatus(ok); });
   }
   function onShareNative() {
-    var g = st.groble;
-    var code = (g && g.foundCode) || st.code;
+    var code = shareUsableCode();
     if (!code) return;
     var T = t();
     try {
@@ -3922,6 +4213,237 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
         if (p && typeof p.catch === 'function') p.catch(function () {});
       }
     } catch (e) {}
+  }
+
+  /* ---------- gift pack list (2027-01-01) ----------
+     A Groble PACK order (2..100 codes) is NOT auto-filled into #f-code: the buyer gets
+     a list of every code, one row per recipient. Each row carries optional recipient
+     name / phone inputs; they apply live to that row's SMS link
+     (sms:<digits>?body=...), its gift message (copy) and its deep link
+     (.../gift/?lang=ko&code=<code>&name=<name> — the same shape the SOLAPI text uses,
+     so /gift/ pre-fills code + name on load) and are saved with the CSV
+     (no,code,link,recipient_name,recipient_phone).
+     Nothing is stored on the server: names / phones stay in memory only, like the codes.
+     Row actions: [copy] [copy message] [use this code] ([send by SMS] for ko/en/hi).
+     [use this code] puts the code into #f-code and runs the normal confirm -> redeem
+     flow with that one code; the other codes stay unused. */
+  function packRecipientName(raw) {
+    var s = String(raw === null || raw === undefined ? '' : raw);
+    if (s.length > 200) s = s.slice(0, 200);
+    s = s.replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (s.length > 40) s = s.slice(0, 40);
+    return s;
+  }
+  function packRecipientPhoneDigits(raw) {
+    var s = String(raw === null || raw === undefined ? '' : raw).trim();
+    if (!s || s.length > 40) return '';
+    var plus = s.charAt(0) === '+';
+    var digits = s.replace(/\D/g, '');
+    if (!digits) return '';
+    /* +82 / 82 (Korea) -> 0... so either way of writing a Korean number gives one sms: number */
+    if (plus && digits.indexOf('82') === 0) digits = '0' + digits.slice(2);
+    else if (!plus && /^82\d{9,10}$/.test(digits)) digits = '0' + digits.slice(2);
+    if (digits.length < 7 || digits.length > 15) return '';
+    return digits;
+  }
+  function packGiftLink(lang, code, name) {
+    var url = shareGiftLink(lang) + '&code=' + encodeURIComponent(String(code || ''));
+    var nm = packRecipientName(name);
+    if (nm) url += '&name=' + encodeURIComponent(nm);
+    return url;
+  }
+  function packMessage(lang, code, name) {
+    var T = TX[lang] || TX.ko;
+    var nm = packRecipientName(name);
+    var greet = '';
+    if (nm) greet = String(T.packMsgName || '').replace(/\{name\}/g, function () { return nm; });
+    var body = String(T.packMsg || T.shareMsg || '')
+      .replace(/\{name\}/g, function () { return greet; })
+      .replace(/\{code\}/g, function () { return String(code || ''); });
+    return body + '\n' + packGiftLink(lang, code, nm);
+  }
+  function packSmsHref(lang, code, name, phone) {
+    var digits = packRecipientPhoneDigits(phone);
+    var msg = packMessage(lang, code, name);
+    return 'sms:' + digits + (shareIsIOS() ? '&' : '?') + 'body=' + encodeURIComponent(msg);
+  }
+  /* one CSV cell: quote when needed and defuse spreadsheet formulas (= + - @ ...) */
+  function packCsvCell(raw) {
+    var s = String(raw === null || raw === undefined ? '' : raw);
+    if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+    if (/[",\r\n]/.test(s)) s = '"' + s.replace(/"/g, '""') + '"';
+    return s;
+  }
+  function packCsvText(codes, lang) {
+    var g = st.groble || {};
+    var out = ['no,code,link,recipient_name,recipient_phone'];
+    for (var i = 0; i < codes.length; i++) {
+      var r = (g.recipients && g.recipients[i]) || {};
+      var nm = packRecipientName(r.name);
+      var ph = packRecipientPhoneDigits(r.phone);
+      out.push([String(i + 1), String(codes[i] || ''), packGiftLink(lang, codes[i], nm), nm, ph].map(packCsvCell).join(','));
+    }
+    return out.join('\r\n') + '\r\n';
+  }
+  function packCsvFilename(n) {
+    var d = new Date();
+    return 'sajumint_gift_codes_' + String(n) + '_' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + '.csv';
+  }
+  /* clipboard copy for arbitrary text (pack rows): Clipboard API -> off-screen textarea */
+  function fallbackCopyAny(text) {
+    try {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.left = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      try { ta.select(); ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+      var ok = !!(document.execCommand && document.execCommand('copy'));
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e2) { return false; }
+  }
+  function copyText(text, cb) {
+    try {
+      var nav = global.navigator || {};
+      if (nav.clipboard && typeof nav.clipboard.writeText === 'function') {
+        nav.clipboard.writeText(text).then(function () { cb(true); }, function () { cb(fallbackCopyAny(text)); });
+        return;
+      }
+    } catch (e) {}
+    cb(fallbackCopyAny(text));
+  }
+  function showPackStatus(ok, text) {
+    var g = st.groble;
+    g.packMsg = { ok: !!ok, text: String(text || '') };
+    var box = el('pack-status');
+    if (box) { box.textContent = g.packMsg.text; box.className = 'notice ' + (ok ? 'ok' : 'err'); box.hidden = false; }
+  }
+  function updatePackRowLinks(i) {
+    var g = st.groble;
+    if (!g || !g.foundCodes || !g.foundCodes[i]) return;
+    var r = (g.recipients && g.recipients[i]) || {};
+    var a = el('pack-sms-' + i);
+    if (a) a.setAttribute('href', packSmsHref(st.lang, g.foundCodes[i], r.name, r.phone));
+  }
+  function onPackRecipientInput(ev) {
+    var tEl = ev && ev.target;
+    if (!tEl) return;
+    var i = parseInt(tEl.getAttribute('data-i') || '-1', 10);
+    var f = tEl.getAttribute('data-f') || '';
+    var g = st.groble;
+    if (!g.foundCodes || i < 0 || i >= g.foundCodes.length) return;
+    if (!g.recipients) g.recipients = [];
+    if (!g.recipients[i]) g.recipients[i] = { name: '', phone: '' };
+    if (f === 'name' || f === 'phone') g.recipients[i][f] = tEl.value;
+    updatePackRowLinks(i);
+  }
+  function onPackListClick(ev) {
+    var tEl = ev && ev.target;
+    while (tEl && tEl !== ev.currentTarget && !(tEl.getAttribute && tEl.getAttribute('data-act'))) tEl = tEl.parentNode;
+    if (!tEl || tEl === ev.currentTarget || !tEl.getAttribute) return;
+    var act = tEl.getAttribute('data-act');
+    var i = parseInt(tEl.getAttribute('data-i') || '-1', 10);
+    var g = st.groble;
+    var codes = g.foundCodes || [];
+    var code = codes[i];
+    if (!code) return;
+    var T = t();
+    var r = (g.recipients && g.recipients[i]) || {};
+    if (act === 'pack-copy') {
+      copyText(code, function (ok) { showPackStatus(ok, ok ? T.packCopied : T.packCopyFail); });
+    } else if (act === 'pack-msg') {
+      copyText(packMessage(st.lang, code, r.name), function (ok) { showPackStatus(ok, ok ? T.packMsgCopied : T.packCopyFail); });
+    } else if (act === 'pack-use') {
+      st.code = code;
+      g.foundCode = null;          /* single-gift share panel stays hidden for packs */
+      showPackStatus(true, T.packUseDone);
+      renderEntry();
+      try { var c = el('f-code'); if (c && c.scrollIntoView) c.scrollIntoView({ block: 'center' }); } catch (e) {}
+    }
+  }
+  function onPackCopyAll() {
+    var g = st.groble;
+    var codes = g.foundCodes || [];
+    if (!codes.length) return;
+    var T = t();
+    copyText(codes.join('\n'), function (ok) { showPackStatus(ok, ok ? T.packCopied : T.packCopyFail); });
+  }
+  function onPackCsv() {
+    var g = st.groble;
+    var codes = g.foundCodes || [];
+    if (!codes.length) return;
+    var T = t();
+    var url = '';
+    try {
+      var text = packCsvText(codes, st.lang);
+      var blob = new Blob(['\ufeff' + text], { type: 'text/csv;charset=utf-8' });
+      url = (global.URL || global.webkitURL).createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.setAttribute('download', packCsvFilename(codes.length));
+      a.style.display = 'none';
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () {
+        try { document.body.removeChild(a); } catch (e) {}
+        try { (global.URL || global.webkitURL).revokeObjectURL(url); } catch (e2) {}
+      }, 1500);
+      showPackStatus(true, T.packCsvDone);
+    } catch (e3) {
+      showPackStatus(false, T.packCsvFallback);
+    }
+  }
+  function packPanelHTML(T) {
+    var g = st.groble;
+    var codes = (g && g.foundCodes) ? g.foundCodes : [];
+    if (!codes || codes.length < 2) return '';
+    var lang = st.lang;
+    var rows = '';
+    for (var i = 0; i < codes.length; i++) {
+      var code = codes[i];
+      var r = (g.recipients && g.recipients[i]) || { name: '', phone: '' };
+      var sms = '';
+      if (lang === 'ko' || lang === 'en' || lang === 'hi') {
+        sms = '<a class="btn small ghost pack-btn" id="pack-sms-' + i + '" href="' + esc(packSmsHref(lang, code, r.name, r.phone)) + '">' + esc(T.packSms) + '</a>';
+      }
+      rows += '<li class="pack-row" data-i="' + i + '">' +
+        '<div class="pack-line">' +
+        '<span class="pack-no">' + (i + 1) + '</span>' +
+        '<code class="pack-code">' + esc(code) + '</code>' +
+        '<span class="pack-btns">' +
+        '<button class="btn small ghost pack-btn" type="button" data-act="pack-copy" data-i="' + i + '">' + esc(T.packCopy) + '</button>' +
+        '<button class="btn small ghost pack-btn" type="button" data-act="pack-msg" data-i="' + i + '">' + esc(T.packMsgCopy) + '</button>' +
+        '<button class="btn small ghost pack-btn" type="button" data-act="pack-use" data-i="' + i + '">' + esc(T.packUse) + '</button>' +
+        sms +
+        '</span></div>' +
+        '<div class="pack-rcp-row">' +
+        '<label class="pack-rcp-f"><span>' + esc(T.packNameLabel) + '</span>' +
+        '<input class="inp pack-rcp" data-f="name" data-i="' + i + '" type="text" maxlength="40" autocomplete="off" placeholder="' + esc(T.packNamePlaceholder) + '" value="' + esc(r.name) + '"></label>' +
+        '<label class="pack-rcp-f"><span>' + esc(T.packPhoneLabel) + '</span>' +
+        '<input class="inp pack-rcp" data-f="phone" data-i="' + i + '" type="tel" inputmode="tel" maxlength="24" autocomplete="off" placeholder="' + esc(T.packPhonePlaceholder) + '" value="' + esc(r.phone) + '"></label>' +
+        '</div>' +
+        '</li>';
+    }
+    var title = String(T.packTitle || '').replace(/\{n\}/g, function () { return String(codes.length); });
+    var msg = g.packMsg
+      ? '<div class="notice ' + (g.packMsg.ok ? 'ok' : 'err') + '" id="pack-status">' + esc(g.packMsg.text) + '</div>'
+      : '<div class="notice ok" id="pack-status" hidden></div>';
+    return '<div class="packbox no-print" id="pack-panel">' +
+      '<b class="pack-title" id="pack-title">' + esc(title) + '</b>' +
+      '<p class="small" id="pack-note" style="margin:2px 0 0">' + esc(T.packNote) + '</p>' +
+      '<p class="small" id="pack-rcp-note" style="margin:4px 0 0">' + esc(T.packRowNote) + '</p>' +
+      '<div class="pack-top">' +
+      '<button class="btn small ghost" type="button" id="pack-copy-all">' + esc(T.packAllCopy) + '</button>' +
+      '<button class="btn small ghost" type="button" id="pack-csv" title="' + esc(T.packCsvTip) + '">' + esc(T.packCsv) + '</button>' +
+      '</div>' +
+      msg +
+      '<ol class="pack-list" id="pack-list">' + rows + '</ol>' +
+      '</div>';
   }
 
   /* ---------- entry view ---------- */
@@ -3953,9 +4475,11 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       '<div class="notice">' + esc(T.codeNotice) + '</div>' +
       '<div class="field"><label for="f-code">' + esc(T.codeLabel) + '</label>' +
       '<input class="inp code-inp" id="f-code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' + esc(T.codePlaceholder) + '" value="' + esc(st.code) + '"></div>' +
+      codeHintHTML(T) +
       prefillNoticeHTML(T) +
       grobleLookupHTML(T) +
-      sharePanelHTML(T) +
+      packPanelHTML(T) +
+      '<div id="share-slot">' + sharePanelHTML(T) + '</div>' +
       '<div class="field"><label for="f-name">' + T.nameLabel + '</label>' +
       '<input class="inp" id="f-name" type="text" autocomplete="off" maxlength="40" placeholder="' + esc(T.namePlaceholder) + '" value="' + esc(st.name) + '"></div>' +
       '<div class="field"><label>' + esc(T.dateLabel) + '</label>' +
@@ -3987,7 +4511,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     el('entry-card').innerHTML = html;
 
     // listeners
-    el('f-code').addEventListener('input', function (e) { st.code = e.target.value; });
+    el('f-code').addEventListener('input', function (e) { st.code = e.target.value; refreshSharePanel(); });
     el('f-name').addEventListener('input', function (e) { st.name = e.target.value; });
     el('f-cal').addEventListener('change', function (e) { st.cal = e.target.value; });
     el('f-year').addEventListener('change', function (e) { st.year = parseInt(e.target.value, 10); renderEntry(); });
@@ -3997,11 +4521,23 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     el('f-gender').addEventListener('change', function (e) { st.gender = e.target.value; });
     el('btn-next').addEventListener('click', onNext);
     if (el('btn-retry')) el('btn-retry').addEventListener('click', onRetry);
-    el('f-gorder').addEventListener('input', function (e) { st.groble.order = e.target.value; });
-    el('btn-groble-find').addEventListener('click', onGrobleFind);
-    el('groble-box').addEventListener('toggle', function () { st.groble.open = el('groble-box').open; });
-    if (el('share-copy')) el('share-copy').addEventListener('click', onShareCopy);
-    if (el('share-native')) el('share-native').addEventListener('click', onShareNative);
+    if (el('f-gorder')) {
+      el('f-gorder').addEventListener('input', function (e) { st.groble.order = e.target.value; });
+      el('btn-groble-find').addEventListener('click', onGrobleFind);
+      el('groble-box').addEventListener('toggle', function () { st.groble.open = el('groble-box').open; });
+    }
+    /* 2027-01-01 global: the share panel (now inside #share-slot) is re-bound here and by
+       refreshSharePanel() whenever the code field changes */
+    bindSharePanel();
+    /* 2027-01-01 gift pack list: buttons delegated on #pack-list (rebuilt every render),
+       top buttons bound directly, recipient name/phone inputs update the row's links */
+    if (el('pack-copy-all')) el('pack-copy-all').addEventListener('click', onPackCopyAll);
+    if (el('pack-csv')) el('pack-csv').addEventListener('click', onPackCsv);
+    if (el('pack-list')) {
+      el('pack-list').addEventListener('click', onPackListClick);
+      var packInputs = el('pack-list').querySelectorAll('input.pack-rcp');
+      for (var pki = 0; pki < packInputs.length; pki++) packInputs[pki].addEventListener('input', onPackRecipientInput);
+    }
     renderTeaserCard();
   }
 
@@ -4086,6 +4622,9 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     var TT = TEASER[st.lang] || TEASER.ko;
     return '' +
       '<a class="btn tz-buy" id="teaser-buy" href="' + esc(giftBuyUrl(st.lang)) + '" target="_blank" rel="noopener">' + esc(TT.buyCta) + '</a>' +
+      /* 2027-01-01 global: one localised line right under the buy button: the checkout is in
+         English on Gumroad + which payment methods work (JA: JCB cannot be typed in directly) */
+      (TT.checkoutNote ? '<p class="small tz-checkoutnote" id="teaser-checkout-note">' + esc(TT.checkoutNote) + '</p>' : '') +
       '<p class="small tz-buysub">' + esc(TT.buySub) + '</p>' +
       '<p class="small tz-refund" id="teaser-refund">' + esc(TT.refundLine) + '</p>';
   }
@@ -4508,6 +5047,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   function setLang(lang) {
     st.lang = normLang(lang);
     lsSet(LANG_KEY, st.lang);
+    st.groble.packMsg = null;   /* a status message is written in the old language — drop it */
     updateLangButtons();
     renderStatic();
     if (st.view === 'confirm') renderConfirm();
@@ -4622,6 +5162,10 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     buyUrl: giftBuyUrl,
     shareMessage: shareMessage,
     shareGiftLink: shareGiftLink,
+    packMessage: packMessage,
+    packGiftLink: packGiftLink,
+    packCsvText: packCsvText,
+    packRecipientPhoneDigits: packRecipientPhoneDigits,
     prefillOf: function () { return st.prefill; },
     pageTitle: function (lang) { return PAGE_TITLE[lang] || PAGE_TITLE.ko; }
   };
