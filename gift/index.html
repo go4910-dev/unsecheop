@@ -64,6 +64,14 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
 .groble .field{ margin:0 0 8px; }
 .groble .notice{ margin:8px 0; }
 .groble .btn{ width:auto; }
+.sharebox{ border:1px solid var(--gold); border-radius:10px; background:#fffdf7; padding:12px 14px; margin:0 0 12px; }
+.sharebox .share-title{ display:block; font-size:14.5px; font-family:var(--font-serif); }
+.share-btns{ display:flex; flex-wrap:wrap; gap:8px; margin:10px 0 6px; }
+.share-btns .btn{ width:auto; flex:0 0 auto; }
+.share-btns a.btn{ display:inline-block; text-decoration:none; text-align:center; }
+.sharebox label{ display:block; font-size:11.5px; font-weight:700; color:var(--ink-2); margin:6px 0 3px; }
+.sharebox .notice{ margin:6px 0; }
+.share-preview{ width:100%; font:inherit; font-size:12.5px; line-height:1.55; color:var(--ink-2); border:1px solid var(--line); border-radius:8px; background:#fffaf0; padding:8px 10px; resize:vertical; min-height:88px; }
 .small{ font-size:12px; color:var(--muted); }
 .confirm-grid{ display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; margin:12px 0; }
 .confirm-item{ border:1px solid var(--line); border-radius:9px; background:#fffdf7; padding:8px 11px; }
@@ -2639,7 +2647,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "그로블 주문번호와 이메일을 확인해 주세요.",
       grobleRefunded: "환불된 주문이에요. 이 주문에서는 코드를 받을 수 없어요.",
       grobleErrReq: "그로블 주문번호와 결제한 이메일을 모두 입력해 주세요.",
-      grobleErrNet: "통신 오류가 났어요. 잠시 후 다시 시도해 주세요."
+      grobleErrNet: "통신 오류가 났어요. 잠시 후 다시 시도해 주세요.",
+      shareTitle: "받는 분께 바로 보내기",
+      shareNote: "문자나 메신저로 선물 코드와 링크를 보내 보세요. 코드는 링크가 아니라 메시지 안에만 있어요.",
+      shareSms: "문자로 선물 보내기",
+      shareLine: "LINE으로 보내기",
+      shareWa: "WhatsApp으로 보내기",
+      shareTg: "Telegram으로 보내기",
+      shareCopy: "선물 링크·문구 복사",
+      shareNative: "다른 앱으로 공유하기",
+      shareCopied: "복사했어요. 받는 분께 붙여넣어 보내 주세요.",
+      shareCopyFail: "복사가 안 됐어요. 아래 문구를 길게 눌러 복사해 주세요.",
+      sharePreviewLabel: "받는 분께 보낼 메시지",
+      shareSmsTip: "문자 앱이 열리고, 선물 코드와 링크가 적힌 메시지가 미리 들어가요.",
+      shareLineTip: "LINE이 열리고, 선물 코드와 링크가 담긴 메시지가 들어가요.",
+      shareWaTip: "WhatsApp이 열리고, 선물 코드와 링크가 담긴 메시지가 들어가요.",
+      shareTgTip: "Telegram이 열리고, 선물 코드와 링크가 담긴 메시지가 들어가요.",
+      shareCopyTip: "받는 분께 보낼 메시지를 복사해요.",
+      shareNativeTip: "문자·메신저 등 이 폰의 공유 화면을 열어요.",
+      shareNativeTitle: "2027 선물 사주 리포트",
+      shareMsg: "2027년 선물 사주 보내요 🎁\n아래 링크 들어가서 선물 코드랑 생년월일시 넣으면 바로 열려!\n코드: {code}"
     },
     en: {
       title: "2027 Gift Saju Report",
@@ -2716,7 +2743,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "Please check your Groble order number and email.",
       grobleRefunded: "This order was refunded, so no code can be issued for it.",
       grobleErrReq: "Enter both your Groble order number and the email used at checkout.",
-      grobleErrNet: "Something went wrong. Please try again in a moment."
+      grobleErrNet: "Something went wrong. Please try again in a moment.",
+      shareTitle: "Send it to them now",
+      shareNote: "Text or message them the gift code and link. The code is only in the message, not in the link, so only the person you send it to sees it.",
+      shareSms: "Send by text message",
+      shareLine: "Send on LINE",
+      shareWa: "Share on WhatsApp",
+      shareTg: "Send on Telegram",
+      shareCopy: "Copy gift link & message",
+      shareNative: "Share via another app",
+      shareCopied: "Copied — paste it into a message to them.",
+      shareCopyFail: "Couldn't copy. Press and hold the message below to copy it.",
+      sharePreviewLabel: "Message to send",
+      shareSmsTip: "Opens your messaging app with the gift code and link filled in.",
+      shareLineTip: "Opens LINE with the gift code and link ready to send.",
+      shareWaTip: "Opens WhatsApp with the gift code and link ready to send.",
+      shareTgTip: "Opens Telegram with the gift code and link ready to send.",
+      shareCopyTip: "Copies the message you'll send them.",
+      shareNativeTip: "Opens your phone's share menu — messages, chat apps and more.",
+      shareNativeTitle: "2027 Gift Saju Report",
+      shareMsg: "Here's a 2027 saju reading as a gift 🎁\nOpen the link, enter this gift code and your birth date and time, and it's all yours.\nCode: {code}"
     },
     ja: {
       title: "2027年 ギフト四柱推命レポート",
@@ -2793,7 +2839,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "Grobleの注文番号とメールアドレスをご確認ください。",
       grobleRefunded: "返金済みの注文です。この注文ではコードを受け取れません。",
       grobleErrReq: "Grobleの注文番号と決済したメールアドレスの両方を入力してください。",
-      grobleErrNet: "通信エラーが起きました。しばらくしてからもう一度お試しください。"
+      grobleErrNet: "通信エラーが起きました。しばらくしてからもう一度お試しください。",
+      shareTitle: "受け取る方へそのまま送る",
+      shareNote: "SMSやメッセージアプリで、ギフトコードとリンクを送れます。コードはリンクではなくメッセージ本文にだけ書いてあります。",
+      shareSms: "SMSで送る",
+      shareLine: "LINEで送る",
+      shareWa: "WhatsAppで送る",
+      shareTg: "Telegramで送る",
+      shareCopy: "ギフトのリンクと文面をコピー",
+      shareNative: "ほかのアプリで共有",
+      shareCopied: "コピーしました。受け取る方に貼り付けて送ってください。",
+      shareCopyFail: "コピーできませんでした。下の文面を長押ししてコピーしてください。",
+      sharePreviewLabel: "受け取る方に送るメッセージ",
+      shareSmsTip: "SMSアプリが開き、ギフトコードとリンク入りの文面が入ります。",
+      shareLineTip: "LINEが開き、ギフトコードとリンク入りのメッセージが入ります。",
+      shareWaTip: "WhatsAppが開き、ギフトコードとリンク入りのメッセージが入ります。",
+      shareTgTip: "Telegramが開き、ギフトコードとリンク入りのメッセージが入ります。",
+      shareCopyTip: "受け取る方に送るメッセージをコピーします。",
+      shareNativeTip: "SMSやメッセージアプリなど、この端末の共有画面を開きます。",
+      shareNativeTitle: "2027年 ギフト四柱推命レポート",
+      shareMsg: "2027年の四柱推命レポートをプレゼント 🎁\nリンクを開いて、ギフトコードと生年月日・出生時刻を入れるとすぐ読めます。\nコード: {code}"
     },
     "zh-TW": {
       title: "2027 贈禮八字報告",
@@ -2870,7 +2935,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "請確認 Groble 訂單編號與電子郵件。",
       grobleRefunded: "此訂單已退款，無法取得代碼。",
       grobleErrReq: "請同時輸入 Groble 訂單編號與付款用的電子郵件。",
-      grobleErrNet: "發生通訊錯誤，請稍後再試。"
+      grobleErrNet: "發生通訊錯誤，請稍後再試。",
+      shareTitle: "直接傳給對方",
+      shareNote: "用訊息或通訊軟體把禮物代碼和連結傳給對方。代碼只寫在訊息裡、不會放進連結，只有收到訊息的人才看得到。",
+      shareSms: "用簡訊傳送",
+      shareLine: "用 LINE 傳送",
+      shareWa: "用 WhatsApp 傳送",
+      shareTg: "用 Telegram 傳送",
+      shareCopy: "複製禮物連結和訊息",
+      shareNative: "用其他 App 分享",
+      shareCopied: "已複製，貼到訊息裡傳給對方吧。",
+      shareCopyFail: "沒有複製成功，請長按下方訊息手動複製。",
+      sharePreviewLabel: "要傳給對方的訊息",
+      shareSmsTip: "開啟簡訊 App，並帶入禮物代碼和連結的訊息。",
+      shareLineTip: "開啟 LINE，並帶入禮物代碼和連結的訊息。",
+      shareWaTip: "開啟 WhatsApp，並帶入禮物代碼和連結的訊息。",
+      shareTgTip: "開啟 Telegram，並帶入禮物代碼和連結的訊息。",
+      shareCopyTip: "複製要傳給對方的訊息。",
+      shareNativeTip: "開啟手機的分享選單（訊息、通訊 App 等）。",
+      shareNativeTitle: "2027 贈禮八字報告",
+      shareMsg: "送你一份 2027 年八字報告 🎁\n打開連結，輸入禮物代碼和出生年月日時，馬上就能看囉。\n代碼：{code}"
     },
     "zh-CN": {
       title: "2027 赠礼八字报告",
@@ -2947,7 +3031,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "请确认 Groble 订单号与邮箱。",
       grobleRefunded: "该订单已退款，无法取得代码。",
       grobleErrReq: "请同时输入 Groble 订单号和付款用的邮箱。",
-      grobleErrNet: "通讯出错，请稍后再试。"
+      grobleErrNet: "通讯出错，请稍后再试。",
+      shareTitle: "直接发给对方",
+      shareNote: "用短信或聊天软件把礼物代码和链接发给对方。代码只写在消息里、不放进链接，只有收到消息的人能看见。",
+      shareSms: "用短信发送",
+      shareLine: "用 LINE 发送",
+      shareWa: "用 WhatsApp 发送",
+      shareTg: "用 Telegram 发送",
+      shareCopy: "复制礼物链接和文案（微信可用）",
+      shareNative: "用其他应用分享",
+      shareCopied: "已复制，粘贴到消息里发给对方就好。",
+      shareCopyFail: "没有复制成功，请长按下方文案手动复制。",
+      sharePreviewLabel: "发给对方的消息",
+      shareSmsTip: "打开短信应用，并填入礼物代码和链接。",
+      shareLineTip: "打开 LINE，并填入礼物代码和链接。",
+      shareWaTip: "打开 WhatsApp，并填入礼物代码和链接。",
+      shareTgTip: "打开 Telegram，并填入礼物代码和链接。",
+      shareCopyTip: "复制发给对方的消息，可以直接粘贴到微信。",
+      shareNativeTip: "打开手机的分享菜单（短信、聊天应用等）。",
+      shareNativeTitle: "2027 赠礼八字报告",
+      shareMsg: "送你一份 2027 年八字报告 🎁\n打开链接，输入礼物代码和出生年月日时，马上就能看到啦。\n代码：{code}"
     },
     ru: {
       title: "Подарочный отчёт Саджу 2027",
@@ -3024,7 +3127,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "Проверьте номер заказа Groble и почту.",
       grobleRefunded: "Этот заказ возвращён, код по нему недоступен.",
       grobleErrReq: "Введите и номер заказа Groble, и почту, указанную при оплате.",
-      grobleErrNet: "Ошибка связи. Попробуйте ещё раз чуть позже."
+      grobleErrNet: "Ошибка связи. Попробуйте ещё раз чуть позже.",
+      shareTitle: "Отправить получателю",
+      shareNote: "Отправьте подарочный код и ссылку в SMS или мессенджере. Код есть только в тексте сообщения, а не в ссылке, — его увидит лишь тот, кому вы его отправите.",
+      shareSms: "Отправить по SMS",
+      shareLine: "Отправить в LINE",
+      shareWa: "Отправить в WhatsApp",
+      shareTg: "Отправить в Telegram",
+      shareCopy: "Скопировать ссылку и текст",
+      shareNative: "Поделиться через другое приложение",
+      shareCopied: "Скопировано. Вставьте в сообщение получателю.",
+      shareCopyFail: "Не удалось скопировать. Нажмите и удерживайте текст ниже, чтобы скопировать вручную.",
+      sharePreviewLabel: "Сообщение для получателя",
+      shareSmsTip: "Откроет приложение SMS с готовым текстом и ссылкой.",
+      shareLineTip: "Откроет LINE с готовым текстом и ссылкой.",
+      shareWaTip: "Откроет WhatsApp с готовым текстом и ссылкой.",
+      shareTgTip: "Откроет Telegram с готовым текстом и ссылкой.",
+      shareCopyTip: "Копирует сообщение для получателя.",
+      shareNativeTip: "Откроет меню «Поделиться» на телефоне: SMS, мессенджеры и другое.",
+      shareNativeTitle: "Подарочный отчёт Саджу 2027",
+      shareMsg: "Дарю тебе персональный отчёт саджу на 2027 год 🎁\nОткрой ссылку, введи подарочный код и дату с временем рождения — и отчёт сразу откроется.\nКод: {code}"
     },
     hi: {
       title: "2027 उपहार साजू रिपोर्ट",
@@ -3101,7 +3223,26 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       grobleNotFound: "कृपया Groble ऑर्डर नंबर और ईमेल जाँचें।",
       grobleRefunded: "यह ऑर्डर रिफ़ंड हो चुका है, इसलिए कोड नहीं मिलेगा।",
       grobleErrReq: "कृपया Groble ऑर्डर नंबर और भुगतान में डाला ईमेल — दोनों दर्ज करें।",
-      grobleErrNet: "कनेक्शन में गड़बड़ी हुई। कृपया थोड़ी देर बाद फिर कोशिश करें।"
+      grobleErrNet: "कनेक्शन में गड़बड़ी हुई। कृपया थोड़ी देर बाद फिर कोशिश करें।",
+      shareTitle: "सीधे उन्हें भेजें",
+      shareNote: "उपहार कोड और लिंक SMS या मैसेज ऐप से भेज दें। कोड सिर्फ़ मैसेज में है, लिंक में नहीं — इसलिए सिर्फ़ जिसे आप भेजेंगे, उसे ही दिखेगा।",
+      shareSms: "SMS से भेजें",
+      shareLine: "LINE पर भेजें",
+      shareWa: "WhatsApp पर भेजें",
+      shareTg: "Telegram पर भेजें",
+      shareCopy: "गिफ़्ट लिंक और मैसेज कॉपी करें",
+      shareNative: "दूसरे ऐप से शेयर करें",
+      shareCopied: "कॉपी हो गया। अब इसे मैसेज में पेस्ट करके भेज दें।",
+      shareCopyFail: "कॉपी नहीं हुआ। नीचे दिए मैसेज को दबाकर रखें और कॉपी करें।",
+      sharePreviewLabel: "उन्हें भेजने वाला मैसेज",
+      shareSmsTip: "मैसेज ऐप खुलेगा और उपहार कोड व लिंक वाला मैसेज पहले से भरा होगा।",
+      shareLineTip: "LINE खुलेगा और उपहार कोड व लिंक वाला मैसेज तैयार मिलेगा।",
+      shareWaTip: "WhatsApp खुलेगा और उपहार कोड व लिंक वाला मैसेज तैयार मिलेगा।",
+      shareTgTip: "Telegram खुलेगा और उपहार कोड व लिंक वाला मैसेज तैयार मिलेगा।",
+      shareCopyTip: "उन्हें भेजने वाला मैसेज कॉपी करता है।",
+      shareNativeTip: "फ़ोन का शेयर मेन्यू खोलता है — SMS, चैट ऐप वगैरह।",
+      shareNativeTitle: "2027 उपहार साजू रिपोर्ट",
+      shareMsg: "2027 की आपकी साजू रिपोर्ट, एक छोटा-सा उपहार 🎁\nलिंक खोलें, उपहार कोड और अपनी जन्म तारीख-समय डालें — रिपोर्ट तुरंत खुल जाएगी।\nकोड: {code}"
     }
   };
 
@@ -3475,7 +3616,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     report: null,           // {payload, meta, calc, reportId, savedAt}
     history: [],
     pv: null,               // free teaser state ({year,month,day,hour,gender,shown,calc,err})
-    groble: { open: false, order: '', email: '', busy: false, msg: null, kind: null }  // 2026-12-31 Groble 주문 조회 (order number + email → code)
+    groble: { open: false, order: '', email: '', busy: false, msg: null, kind: null, foundCode: null }  // 2026-12-31 Groble 주문 조회 (order number + email → code) · foundCode = 공유용으로 확인된 1회성 코드
   };
 
   /* ---------- storage helpers (private mode safe) ---------- */
@@ -3574,7 +3715,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     g.order = (el('f-gorder').value || '').trim();
     g.email = (el('f-gemail').value || '').trim();
     if (!g.order || !g.email) { g.msg = T.grobleErrReq; g.kind = 'err'; renderEntry(); return; }
-    g.busy = true; g.msg = null; g.kind = null;
+    g.busy = true; g.msg = null; g.kind = null; g.foundCode = null;
     renderEntry();
     var p;
     try {
@@ -3590,6 +3731,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       g.busy = false;
       if (r.status === 200 && d.ok && d.code) {
         st.code = d.code;
+        g.foundCode = d.code;
         g.msg = T.grobleFound; g.kind = 'ok'; g.open = true;
         renderEntry();
         try { var c = el('f-code'); if (c && c.scrollIntoView) c.scrollIntoView({ block: 'nearest' }); } catch (e2) {}
@@ -3603,6 +3745,122 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     }, function () {
       g.busy = false; g.msg = T.grobleErrNet; g.kind = 'err'; renderEntry();
     });
+  }
+
+  /* ---------- gift share (2027-01-01) ----------
+     Free hand-off after a Groble order lookup succeeds: the buyer sends the one-time
+     code + gift page link to the recipient through their own SMS / chat app.
+     The code is NEVER put in a URL — the link only carries ?lang=… and the code
+     travels in the message text, so opening the link cannot consume the code and
+     the code never shows up in link previews or query logs. */
+  function shareGiftLink(lang) {
+    var base = '';
+    try {
+      var loc = global.location || {};
+      base = String(loc.origin || '') + String(loc.pathname || '');
+      base = base.replace(/index\.html$/i, '');
+    } catch (e) { base = ''; }
+    if (!/^https?:\/\//.test(base)) base = 'https://go4910-dev.github.io/unsecheop/gift/';
+    return base + '?lang=' + encodeURIComponent(lang);
+  }
+  function shareMessageCore(lang, code) {
+    var T = TX[lang] || TX.ko;
+    return String(T.shareMsg || '').replace(/\{code\}/g, String(code || ''));
+  }
+  function shareMessage(lang, code) {
+    return shareMessageCore(lang, code) + '\n' + shareGiftLink(lang);
+  }
+  function shareIsIOS() {
+    try { return /iPad|iPhone|iPod/.test(String((global.navigator && global.navigator.userAgent) || '')); } catch (e) { return false; }
+  }
+  function smsShareHref(msg) {
+    return 'sms:' + (shareIsIOS() ? '&' : '?') + 'body=' + encodeURIComponent(msg);
+  }
+  function sharePanelHTML(T) {
+    var g = st.groble;
+    if (!g || !g.foundCode) return '';
+    var code = String(g.foundCode);
+    var lang = st.lang;
+    var link = shareGiftLink(lang);
+    var core = shareMessageCore(lang, code);
+    var full = core + '\n' + link;
+    function a(id, href, label, tip, blank) {
+      return '<a class="btn small share-btn" id="' + id + '" href="' + esc(href) + '"' +
+        (blank ? ' target="_blank" rel="noopener"' : '') + ' title="' + esc(tip) + '">' + esc(label) + '</a>';
+    }
+    var btns = '';
+    if (lang === 'ko') {
+      btns += a('share-sms', smsShareHref(full), T.shareSms, T.shareSmsTip, false);
+    } else if (lang === 'ja' || lang === 'zh-TW') {
+      btns += a('share-line', 'https://line.me/R/msg/text/?' + encodeURIComponent(full), T.shareLine, T.shareLineTip, true);
+    } else if (lang === 'en' || lang === 'hi') {
+      btns += a('share-wa', 'https://wa.me/?text=' + encodeURIComponent(full), T.shareWa, T.shareWaTip, true);
+      btns += a('share-sms', smsShareHref(full), T.shareSms, T.shareSmsTip, false);
+    } else if (lang === 'ru') {
+      btns += a('share-tg', 'https://t.me/share/url?url=' + encodeURIComponent(link) + '&text=' + encodeURIComponent(core), T.shareTg, T.shareTgTip, true);
+      btns += a('share-wa', 'https://wa.me/?text=' + encodeURIComponent(full), T.shareWa, T.shareWaTip, true);
+    }
+    btns += '<button class="btn small ghost share-btn" type="button" id="share-copy" title="' + esc(T.shareCopyTip) + '">' + esc(T.shareCopy) + '</button>';
+    var hasNative = false;
+    try { hasNative = !!(global.navigator && typeof global.navigator.share === 'function'); } catch (e) {}
+    if (hasNative) {
+      btns += '<button class="btn small ghost share-btn" type="button" id="share-native" title="' + esc(T.shareNativeTip) + '">' + esc(T.shareNative) + '</button>';
+    }
+    return '<div class="sharebox no-print" id="gift-share">' +
+      '<b class="share-title" id="share-title">' + esc(T.shareTitle) + '</b>' +
+      '<p class="small" id="share-note" style="margin:2px 0 0">' + esc(T.shareNote) + '</p>' +
+      '<div class="share-btns" id="share-btns">' + btns + '</div>' +
+      '<div class="notice ok" id="share-copy-status" hidden></div>' +
+      '<label for="share-msg-preview">' + esc(T.sharePreviewLabel) + '</label>' +
+      '<textarea class="share-preview" id="share-msg-preview" readonly rows="4">' + esc(full) + '</textarea>' +
+      '</div>';
+  }
+  function fallbackCopyText() {
+    try {
+      var ta = el('share-msg-preview');
+      if (ta) {
+        ta.focus();
+        try { ta.select(); ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+        return !!(document.execCommand && document.execCommand('copy'));
+      }
+    } catch (e) {}
+    return false;
+  }
+  function shareCopyText(text, cb) {
+    try {
+      var nav = global.navigator || {};
+      if (nav.clipboard && typeof nav.clipboard.writeText === 'function') {
+        nav.clipboard.writeText(text).then(function () { cb(true); }, function () { cb(fallbackCopyText()); });
+        return;
+      }
+    } catch (e) {}
+    cb(fallbackCopyText());
+  }
+  function showShareStatus(ok) {
+    var T = t();
+    var box = el('share-copy-status');
+    if (!box) return;
+    box.textContent = ok ? T.shareCopied : T.shareCopyFail;
+    box.className = 'notice ' + (ok ? 'ok' : 'err');
+    box.hidden = false;
+  }
+  function onShareCopy() {
+    var g = st.groble;
+    var code = (g && g.foundCode) || st.code;
+    if (!code) return;
+    shareCopyText(shareMessage(st.lang, code), function (ok) { showShareStatus(ok); });
+  }
+  function onShareNative() {
+    var g = st.groble;
+    var code = (g && g.foundCode) || st.code;
+    if (!code) return;
+    var T = t();
+    try {
+      if (global.navigator && typeof global.navigator.share === 'function') {
+        var p = global.navigator.share({ title: T.shareNativeTitle, text: shareMessage(st.lang, code) });
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      }
+    } catch (e) {}
   }
 
   /* ---------- entry view ---------- */
@@ -3623,6 +3881,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       '<div class="field"><label for="f-code">' + esc(T.codeLabel) + '</label>' +
       '<input class="inp code-inp" id="f-code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' + esc(T.codePlaceholder) + '" value="' + esc(st.code) + '"></div>' +
       grobleLookupHTML(T) +
+      sharePanelHTML(T) +
       '<div class="field"><label for="f-name">' + T.nameLabel + '</label>' +
       '<input class="inp" id="f-name" type="text" autocomplete="off" maxlength="40" placeholder="' + esc(T.namePlaceholder) + '" value="' + esc(st.name) + '"></div>' +
       '<div class="field"><label>' + esc(T.dateLabel) + '</label>' +
@@ -3668,6 +3927,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     el('f-gemail').addEventListener('input', function (e) { st.groble.email = e.target.value; });
     el('btn-groble-find').addEventListener('click', onGrobleFind);
     el('groble-box').addEventListener('toggle', function () { st.groble.open = el('groble-box').open; });
+    if (el('share-copy')) el('share-copy').addEventListener('click', onShareCopy);
+    if (el('share-native')) el('share-native').addEventListener('click', onShareNative);
     renderTeaserCard();
   }
 
@@ -4256,6 +4517,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     _PRICE: GIFT_PRICE,
     _PAGE_TITLE: PAGE_TITLE,
     buyUrl: giftBuyUrl,
+    shareMessage: shareMessage,
+    shareGiftLink: shareGiftLink,
     pageTitle: function (lang) { return PAGE_TITLE[lang] || PAGE_TITLE.ko; }
   };
 
