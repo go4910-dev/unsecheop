@@ -69,12 +69,13 @@
 html{ -webkit-text-size-adjust:100%; }
 body{ margin:0; min-height:100vh; color:var(--ink); background:radial-gradient(1200px 600px at 50% -10%, #f8f1df 0%, var(--paper) 55%, #e6dbc2 100%); font-family:var(--font-sans); font-size:15px; line-height:1.7; }
 .gwrap{ max-width:920px; margin:0 auto; padding:18px 14px 70px; }
-.gtop{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:6px 4px 14px; }
-.gbrand{ display:flex; align-items:center; gap:8px; }
-.gbrand img{ width:28px; height:28px; border-radius:7px; display:block; }
-.gbrand b{ font-family:var(--font-serif); font-size:20px; letter-spacing:.02em; }
-.gbrand span{ font-size:11px; letter-spacing:.18em; color:var(--gold-text); font-weight:700; }
-.glang{ display:inline-flex; flex-wrap:wrap; justify-content:flex-end; border:1px solid var(--line-strong); border-radius:12px; overflow:hidden; background:#fffaf0; max-width:560px; }
+/* 2027-01-01: 561~800px(폴더블·큰 휴대폰)에서 상단바가 한 줄로 버티느라 브랜드 '사주민트'가 '사주민/트'로 쪼개지던 문제 — 상단바는 자리가 모자라면 언어 바를 아래 줄로 내려쓰고, 브랜드 낱말은 절대 줄바꿈되지 않게 한다 */
+.gtop{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px 10px; padding:6px 4px 14px; }
+.gbrand{ display:flex; align-items:center; gap:8px; min-width:0; flex:1 1 auto; }
+.gbrand img{ width:28px; height:28px; border-radius:7px; display:block; flex:0 0 auto; }
+.gbrand b{ font-family:var(--font-serif); font-size:20px; letter-spacing:.02em; white-space:nowrap; flex:0 0 auto; }
+.gbrand span{ font-size:11px; letter-spacing:.18em; color:var(--gold-text); font-weight:700; min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.glang{ display:inline-flex; flex-wrap:wrap; justify-content:flex-end; border:1px solid var(--line-strong); border-radius:12px; overflow:hidden; background:#fffaf0; max-width:560px; flex:0 0 auto; }
 .glang button{ appearance:none; border:0; background:transparent; padding:5px 10px; font:inherit; font-size:12px; font-weight:700; color:var(--muted); cursor:pointer; }
 .glang button.on{ background:var(--gold); color:#fff; }
 .gcard{ background:var(--paper-3); border:1px solid var(--line); border-radius:14px; box-shadow:0 1px 0 rgba(255,255,255,.6) inset, 0 18px 36px -26px rgba(48,34,10,.55); padding:22px 22px 24px; margin:0 0 16px; }
@@ -181,11 +182,16 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   .confirm-grid{ grid-template-columns:1fr; }
   h1{ font-size:22px; }
   /* #1538 390px 확인: 로고 옆 부제가 세로로 눌리던 문제 — 상단바를 두 줄로 접는다 */
-  .gtop{ flex-wrap:wrap; align-items:flex-start; gap:8px; }
-  .gbrand{ flex:1 1 100%; align-items:baseline; }
+  .gtop{ align-items:flex-start; gap:8px; }
+  .gbrand{ flex:1 1 100%; }
   .glang{ max-width:100%; justify-content:flex-start; }
   /* #1564: 390px에서 고정 툴바가 화면 1/4을 가려 제목을 덮던 문제 — 모바일에선 고정 해제 */
   .report-toolbar{ position:static; }
+}
+@media (max-width:380px){
+  /* 360px대: 로고+브랜드+부제를 한 줄에 두기 위해 부제 자간·크기만 살짝 줄인다(브랜드 낱말은 그대로) */
+  .gbrand{ gap:6px; }
+  .gbrand span{ font-size:10.5px; letter-spacing:.12em; }
 }
 @media print{
   body{ background:#fff !important; }
