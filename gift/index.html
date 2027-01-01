@@ -104,6 +104,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
 .notice{ font-size:12.5px; color:var(--ink-2); background:#fffaf0; border:1px dashed var(--gold); border-radius:9px; padding:9px 12px; margin:12px 0; }
 .notice.err{ border-color:var(--red); background:#fbeee8; color:var(--red-2); }
 .notice.ok{ border-color:var(--green); background:var(--green-soft); color:var(--green); }
+/* 2027-01-01 SOLAPI 문자 딥링크(?code=…&name=…) 자동 입력 안내 — 코드 칸 바로 아래 */
+#prefill-notice{ margin:8px 0 12px; font-weight:700; }
 .groble{ border:1px dashed var(--line-strong); border-radius:10px; background:#fffaf0; padding:8px 12px; margin:0 0 12px; }
 .groble summary{ cursor:pointer; font-size:13px; font-weight:700; color:var(--gold-text); }
 .groble[open] summary{ margin-bottom:6px; }
@@ -2630,6 +2632,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "선물 코드",
       codePlaceholder: "예: ABCD-EFGH-IJKL",
       codeNotice: "선물 코드를 입력해 주세요. 코드는 한 번만 사용할 수 있습니다.",
+      prefillNotice: "선물 코드가 자동으로 입력됐어요. 생년월일만 넣고 열어 보세요!",
+      prefillNameNotice: "받는 분 이름이 자동으로 입력됐어요. 선물 코드와 생년월일을 넣고 열어 보세요!",
       nameLabel: "이름 <span class=\"hint\">(선택)</span>",
       namePlaceholder: "받는 분 이름 (표지에 표시돼요)",
       calLabel: "양력 / 음력",
@@ -2725,6 +2729,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "Gift code",
       codePlaceholder: "e.g. ABCD-EFGH-IJKL",
       codeNotice: "Enter your gift code. The code can be used only once.",
+      prefillNotice: "Your gift code is already filled in. Just add the birth date and open your report!",
+      prefillNameNotice: "The recipient's name is already filled in. Add the gift code and birth date to open the report!",
       nameLabel: "Name <span class=\"hint\">(optional)</span>",
       namePlaceholder: "Recipient name (shown on the cover)",
       calLabel: "Calendar",
@@ -2820,6 +2826,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "ギフトコード",
       codePlaceholder: "例：ABCD-EFGH-IJKL",
       codeNotice: "ギフトコードを入力してください。コードは1回のみ使用できます。",
+      prefillNotice: "ギフトコードはもう入力済みです。生年月日を入れるだけで開けます！",
+      prefillNameNotice: "お名前はもう入力済みです。ギフトコードと生年月日を入れて開いてください！",
       nameLabel: "お名前 <span class=\"hint\">（任意）</span>",
       namePlaceholder: "受け取る方のお名前（表紙に表示）",
       calLabel: "暦",
@@ -2915,6 +2923,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "禮物代碼",
       codePlaceholder: "例：ABCD-EFGH-IJKL",
       codeNotice: "請輸入禮物代碼。代碼只能使用一次。",
+      prefillNotice: "禮物代碼已經自動填好了。只要填上出生年月日，就能馬上打開！",
+      prefillNameNotice: "收件人姓名已經自動填好了。填上禮物代碼和出生年月日，就能打開報告！",
       nameLabel: "姓名 <span class=\"hint\">（選填）</span>",
       namePlaceholder: "收禮人姓名（顯示於封面）",
       calLabel: "曆法",
@@ -3010,6 +3020,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "礼物代码",
       codePlaceholder: "例：ABCD-EFGH-IJKL",
       codeNotice: "请输入礼物代码。代码只能使用一次。",
+      prefillNotice: "礼物代码已经自动填好了。只要填上出生年月日，就能马上打开！",
+      prefillNameNotice: "收件人姓名已经自动填好了。填上礼物代码和出生年月日，就能打开报告！",
       nameLabel: "姓名 <span class=\"hint\">（选填）</span>",
       namePlaceholder: "收礼人姓名（显示在封面）",
       calLabel: "历法",
@@ -3105,6 +3117,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "Подарочный код",
       codePlaceholder: "напр. ABCD-EFGH-IJKL",
       codeNotice: "Введите подарочный код. Код можно использовать только один раз.",
+      prefillNotice: "Подарочный код уже подставлен. Осталось указать дату рождения — и отчёт откроется!",
+      prefillNameNotice: "Имя получателя уже подставлено. Укажите подарочный код и дату рождения, чтобы открыть отчёт!",
       nameLabel: "Имя <span class=\"hint\">(необязательно)</span>",
       namePlaceholder: "Имя получателя (будет на обложке)",
       calLabel: "Календарь",
@@ -3200,6 +3214,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       codeLabel: "गिफ़्ट कोड",
       codePlaceholder: "जैसे ABCD-EFGH-IJKL",
       codeNotice: "गिफ़्ट कोड डालें। यह कोड सिर्फ़ एक बार इस्तेमाल हो सकता है।",
+      prefillNotice: "गिफ़्ट कोड अपने-आप भर गया है। बस जन्म तिथि डालें और रिपोर्ट खोलें!",
+      prefillNameNotice: "प्राप्तकर्ता का नाम अपने-आप भर गया है। रिपोर्ट खोलने के लिए गिफ़्ट कोड और जन्म तिथि डालें!",
       nameLabel: "नाम <span class=\"hint\">(वैकल्पिक)</span>",
       namePlaceholder: "पाने वाले का नाम (कवर पर दिखेगा)",
       calLabel: "कैलेंडर",
@@ -3660,7 +3676,8 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     report: null,           // {payload, meta, calc, reportId, savedAt}
     history: [],
     pv: null,               // free teaser state ({year,month,day,hour,gender,shown,calc,err})
-    groble: { open: false, order: '', busy: false, msg: null, kind: null, foundCode: null }  // 2026-12-31 Groble 주문 조회 (order number → code) · foundCode = 공유용으로 확인된 1회성 코드 · 2027-01-01 이메일 입력칸 제거(주문번호만)
+    groble: { open: false, order: '', busy: false, msg: null, kind: null, foundCode: null },  // 2026-12-31 Groble 주문 조회 (order number → code) · foundCode = 공유용으로 확인된 1회성 코드 · 2027-01-01 이메일 입력칸 제거(주문번호만)
+    prefill: null            // 2027-01-01 SOLAPI 문자 딥링크 ?code=…&name=… 자동 입력 표시 { code: bool, name: bool } | null
   };
 
   /* ---------- storage helpers (private mode safe) ---------- */
@@ -3908,6 +3925,18 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   }
 
   /* ---------- entry view ---------- */
+  /* 2027-01-01 SOLAPI SMS deep link: the text message opens
+     /gift/?lang=ko&code=<code>[&name=<name>]. On load the code / recipient name are
+     pre-filled into #f-code / #f-name and this green notice tells the recipient to
+     just add the birth date. The free share button (#gift-share) keeps its policy:
+     the code travels in the message body, never in a URL. */
+  function prefillNoticeHTML(T) {
+    if (!st.prefill) return '';
+    if (st.prefill.code) return '<div class="notice ok" id="prefill-notice" role="status">' + esc(T.prefillNotice) + '</div>';
+    if (st.prefill.name) return '<div class="notice ok" id="prefill-notice" role="status">' + esc(T.prefillNameNotice) + '</div>';
+    return '';
+  }
+
   function renderEntry() {
     var T = t();
     var years = [], mons = [], days = [];
@@ -3924,6 +3953,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       '<div class="notice">' + esc(T.codeNotice) + '</div>' +
       '<div class="field"><label for="f-code">' + esc(T.codeLabel) + '</label>' +
       '<input class="inp code-inp" id="f-code" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="' + esc(T.codePlaceholder) + '" value="' + esc(st.code) + '"></div>' +
+      prefillNoticeHTML(T) +
       grobleLookupHTML(T) +
       sharePanelHTML(T) +
       '<div class="field"><label for="f-name">' + T.nameLabel + '</label>' +
@@ -4499,11 +4529,32 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     try {
       var q = (global.location.search || '').replace(/^\?/, '').split('&');
       for (var i = 0; i < q.length; i++) {
-        var kv = q[i].split('=');
-        if (decodeURIComponent(kv[0]) === name) return decodeURIComponent((kv[1] || '').replace(/\+/g, ' '));
+        if (!q[i]) continue;
+        var at = q[i].indexOf('=');
+        var k = at >= 0 ? q[i].slice(0, at) : q[i];
+        var v = at >= 0 ? q[i].slice(at + 1) : '';
+        var key = '';
+        try { key = decodeURIComponent(k.replace(/\+/g, ' ')); } catch (e1) { key = k; }
+        if (key === name) {
+          try { return decodeURIComponent(v.replace(/\+/g, ' ')); } catch (e2) { return v; }
+        }
       }
     } catch (e) {}
     return '';
+  }
+
+  /* deep-link prefill values — trimmed, length-capped, control characters removed */
+  function sanitizePrefillCode(raw) {
+    var s = String(raw === null || raw === undefined ? '' : raw).trim();
+    if (!s || s.length > 64) return '';
+    return s;
+  }
+  function sanitizePrefillName(raw) {
+    var s = String(raw === null || raw === undefined ? '' : raw);
+    if (s.length > 200) s = s.slice(0, 200);
+    s = s.replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim();
+    if (s.length > 40) s = s.slice(0, 40);
+    return s;
   }
 
   /* ---------- init ---------- */
@@ -4523,6 +4574,15 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     }
     var hist = lsGet(REPORTS_KEY) || [];
     st.history = Array.isArray(hist) ? hist : [];
+
+    // SOLAPI SMS deep link (2027-01-01): ?code=…[&name=…] pre-fills the entry form
+    var qCode = sanitizePrefillCode(readParam('code'));
+    var qName = sanitizePrefillName(readParam('name'));
+    if (qCode || qName) {
+      st.prefill = { code: !!qCode, name: !!qName };
+      if (qCode) st.code = qCode;
+      if (qName) st.name = qName;
+    }
 
     LANGS.forEach(function (l) {
       var b = el('lang-' + l);
@@ -4562,6 +4622,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     buyUrl: giftBuyUrl,
     shareMessage: shareMessage,
     shareGiftLink: shareGiftLink,
+    prefillOf: function () { return st.prefill; },
     pageTitle: function (lang) { return PAGE_TITLE[lang] || PAGE_TITLE.ko; }
   };
 
