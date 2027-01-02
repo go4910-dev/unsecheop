@@ -4957,7 +4957,9 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     if (!calc) { calc = null; }
     var meta = {
       name: pending.input.name || '',
-      from: st.from || readParam('from') || '',
+      /* 2027-01-02: ?from=groble is the Groble-redirect arrival flag, NOT a sender name —
+         never print it as "From: groble" on the report cover */
+      from: (String(st.from || readParam('from') || '').toLowerCase() === 'groble' ? '' : (st.from || readParam('from') || '')),
       greeting: st.greeting || readParam('msg') || '',
       birthDisplay: pending.display
     };
