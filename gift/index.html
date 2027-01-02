@@ -3,6 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<script>
+/* SajuMint /gift/ GA4 fail-closed privacy gate (2027-01-02, M3)
+   - Runs synchronously at the very top of <head>, BEFORE any third-party script or
+     external subresource, and dynamically inserts gtag.js only after the URL is clean.
+   - Query ALLOWLIST REBUILD (not a blocklist): utm_* (5 standard + 4 GA4 extras), lang,
+     ad click IDs (gclid/dclid/gbraid/wbraid/gclsrc/_gl/fbclid/msclkid/ttclid/twclid/
+     li_fat_id/yclid/igshid). Everything else (code, name, msg, from, open, …) is dropped.
+     Keys are decoded before matching, so case variants / %-encoded keys / ; separators
+     cannot smuggle a non-allowlisted parameter through.
+   - Hash fragment is dropped too (/gift/ has no in-page anchors).
+   - The original decoded query is kept ONLY in the runtime variable
+     window.__SM_GIFT_PARAMS__ (never history.state / session history); gift_ui.js
+     readParam() reads it first. Reloading after cleaning has no code/name (trade-off).
+   - Fail-closed: if cleaning or history.replaceState throws (SecurityError, …),
+     window.__SM_GA_SAFE__ stays false and GA4 is never loaded.
+   - Capture-phase guard: outbound share links carry the gift code in their href
+     (LINE/X/WhatsApp/Telegram/sms); their click event is stopped before GA4 Enhanced
+     Measurement "click" can read link_url (normal navigation is NOT prevented). */
+(function () {
+  var ALLOW = /^(utm_source|utm_medium|utm_campaign|utm_term|utm_content|utm_id|utm_source_platform|utm_creative_format|utm_marketing_tactic|lang|gclid|dclid|gbraid|wbraid|gclsrc|_gl|fbclid|msclkid|ttclid|twclid|li_fat_id|yclid|igshid)$/;
+  var TID = 'G-52L9DR7C27';
+  var raw = '';
+  var orig = {};
+  try { raw = String((window.location && window.location.search) || ''); } catch (e) { raw = ''; }
+  var parts = raw.replace(/^\?/, '').split(/[&;]/);
+  var i, at, rk, rv, dk, dv;
+  for (i = 0; i < parts.length; i++) {
+    if (!parts[i]) continue;
+    at = parts[i].indexOf('=');
+    rk = at >= 0 ? parts[i].slice(0, at) : parts[i];
+    rv = at >= 0 ? parts[i].slice(at + 1) : '';
+    dk = rk; dv = rv;
+    try { dk = decodeURIComponent(rk.replace(/\+/g, ' ')); } catch (e1) {}
+    try { dv = decodeURIComponent(rv.replace(/\+/g, ' ')); } catch (e2) {}
+    if (dk && !Object.prototype.hasOwnProperty.call(orig, dk)) orig[dk] = dv;
+  }
+  window.__SM_GIFT_PARAMS__ = orig;
+  window.__SM_GA_SAFE__ = false;
+  try {
+    var keep = [];
+    var seen = {};
+    var bad = /[&#;\u0000-\u001f\u007f]/;
+    for (var j = 0; j < parts.length; j++) {
+      if (!parts[j]) continue;
+      var at2 = parts[j].indexOf('=');
+      var k2 = at2 >= 0 ? parts[j].slice(0, at2) : parts[j];
+      var v2 = at2 >= 0 ? parts[j].slice(at2 + 1) : '';
+      var kd = k2, vd = v2;
+      try { kd = decodeURIComponent(k2.replace(/\+/g, ' ')); } catch (e3) {}
+      try { vd = decodeURIComponent(v2.replace(/\+/g, ' ')); } catch (e4) {}
+      if (!ALLOW.test(kd)) continue;
+      if (bad.test(kd) || bad.test(vd)) continue;
+      if (Object.prototype.hasOwnProperty.call(seen, kd)) continue;
+      seen[kd] = true;
+      keep.push(encodeURIComponent(kd) + '=' + encodeURIComponent(vd));
+    }
+    var clean = window.location.pathname + (keep.length ? '?' + keep.join('&') : '');
+    window.history.replaceState(null, '', clean);
+    window.__SM_GA_SAFE__ = true;
+  } catch (e5) {
+    window.__SM_GA_SAFE__ = false;
+  }
+  if (window.__SM_GA_SAFE__ === true) {
+    try {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', TID, { send_page_view: false });
+      var sc = document.createElement('script');
+      sc.async = true;
+      sc.src = 'https://www.googletagmanager.com/gtag/js?id=' + TID;
+      (document.head || document.getElementsByTagName('head')[0]).appendChild(sc);
+    } catch (e6) {}
+    try {
+      var guard = function (ev) {
+        try {
+          var t = ev.target;
+          var a = t && t.closest ? t.closest('a[data-sm-private-link]') : null;
+          if (a) ev.stopImmediatePropagation();
+        } catch (e7) {}
+      };
+      document.addEventListener('click', guard, true);
+      document.addEventListener('auxclick', guard, true);
+    } catch (e8) {}
+  }
+})();
+</script>
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#f2ead8">
 <link rel="icon" type="image/svg+xml" href="../favicon.svg">
@@ -293,6 +381,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   </div>
 
   <p class="gfoot" id="page-foot"></p>
+  <p class="gfoot" id="ga-notice">방문 통계 안내: 이 페이지는 Google Analytics 4(G-52L9DR7C27)를 쿠키와 함께 사용해 페이지 조회와 버튼 클릭을 집계합니다. 주소에 붙은 선물 코드·받는 분 이름·메시지 등은 분석 전에 제거되어 Google로 전송되지 않습니다. 이름과 생년월일시 원문은 서버로 전송되지 않습니다. 브라우저 설정에서 분석 쿠키를 차단할 수 있습니다. 자세한 내용은 Google 개인정보처리방침(https://policies.google.com/privacy)을 참고하세요.</p>
 </div>
 
 <!-- Shared public helpers (no paid content here) -->
@@ -3554,6 +3643,18 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   var ELEM_EN = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
   var LANGS = ['ko', 'en', 'ja', 'zh-TW', 'zh-CN', 'ru', 'hi'];
   var LANG_HTML = { ko: 'ko', en: 'en', ja: 'ja', 'zh-TW': 'zh-Hant', 'zh-CN': 'zh-Hans', ru: 'ru', hi: 'hi' };
+  /* 2027-01-02 M1~M3 analytics notice (#ga-notice, right under #page-foot). The static
+     HTML carries the page-language text; language switches re-render it from here so a
+     ko page opened with ?lang=en never shows a Korean leftover. */
+  var GA_NOTICE = {
+    ko: "방문 통계 안내: 이 페이지는 Google Analytics 4(G-52L9DR7C27)를 쿠키와 함께 사용해 페이지 조회와 버튼 클릭을 집계합니다. 주소에 붙은 선물 코드·받는 분 이름·메시지 등은 분석 전에 제거되어 Google로 전송되지 않습니다. 이름과 생년월일시 원문은 서버로 전송되지 않습니다. 브라우저 설정에서 분석 쿠키를 차단할 수 있습니다. 자세한 내용은 Google 개인정보처리방침(https://policies.google.com/privacy)을 참고하세요.",
+    en: "Analytics notice: this page uses Google Analytics 4 (G-52L9DR7C27) with cookies to count page views and button clicks in aggregate. Gift codes, recipient names, messages and other values in the address are removed before analytics, so they are not sent to Google. Your name and original birth date and time are not sent to our server. You can block analytics cookies in your browser settings. See the Google Privacy Policy (https://policies.google.com/privacy).",
+    ja: "アクセス解析について：このページは Google Analytics 4（G-52L9DR7C27）を Cookie とともに使用し、ページビューとボタンのクリックを集計しています。 URL に付いたギフトコード・お名前・メッセージなどは分析の前に取り除かれ、Google には送信されません。 お名前と生年月日・出生時刻の原文はサーバーに送信されません。Cookie はブラウザの設定で拒否できます。 詳しくは Google プライバシー ポリシー（https://policies.google.com/privacy）をご覧ください。",
+    'zh-TW': "流量統計說明：本頁面使用 Google Analytics 4（G-52L9DR7C27）與 Cookie 來統計頁面瀏覽與按鈕點擊次數。 網址中的禮物代碼、收禮人姓名、訊息等會在分析前移除，不會傳送給 Google。 您的姓名與原始出生年月日時不會傳送到伺服器。您可以在瀏覽器設定中封鎖分析 Cookie。 詳見 Google 隱私權政策（https://policies.google.com/privacy）。",
+    'zh-CN': "流量统计说明：本页面使用 Google Analytics 4（G-52L9DR7C27）与 Cookie 来统计页面浏览与按钮点击次数。 网址中的礼物代码、收礼人姓名、留言等会在分析前移除，不会发送给 Google。 您的姓名与原始出生年月日时不会发送到服务器。您可以在浏览器设置中屏蔽分析 Cookie。 详见 Google 隐私权政策（https://policies.google.com/privacy）。",
+    ru: "Уведомление об аналитике: эта страница использует Google Analytics 4 (G-52L9DR7C27) с файлами cookie, чтобы подсчитывать просмотры страниц и нажатия кнопок в сводном виде. Подарочные коды, имена получателей, сообщения и другие параметры из адреса удаляются до аналитики и не передаются в Google. Ваше имя и исходные дата и время рождения не отправляются на наш сервер. Вы можете заблокировать аналитические cookie в настройках браузера. Подробнее — в Политике конфиденциальности Google (https://policies.google.com/privacy).",
+    hi: "एनालिटिक्स सूचना: यह पेज Google Analytics 4 (G-52L9DR7C27) का उपयोग कुकीज़ के साथ करता है ताकि पेज व्यू और बटन क्लिक का समग्र रूप से आकलन किया जा सके। पते में दिए गिफ़्ट कोड, प्राप्तकर्ता का नाम, संदेश आदि एनालिटिक्स से पहले हटा दिए जाते हैं, इसलिए वे Google को नहीं भेजे जाते। आपका नाम और मूल जन्म तारीख व समय हमारे सर्वर पर नहीं भेजे जाते। आप ब्राउज़र सेटिंग्स में एनालिटिक्स कुकीज़ ब्लॉक कर सकते हैं। अधिक जानकारी: Google गोपनीयता नीति (https://policies.google.com/privacy)।",
+  };
   function normLang(lang) {
     if (lang && LANGS.indexOf(lang) >= 0) return lang;
     var s = String(lang || '').toLowerCase().replace('_', '-');
@@ -4212,7 +4313,9 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
     var core = shareMessageCore(lang, code);
     var full = core + '\n' + link;
     function a(id, href, label, tip, blank) {
-      return '<a class="btn small share-btn" id="' + id + '" href="' + esc(href) + '"' +
+      /* data-sm-private-link: href carries the gift code/message — the gate's capture-phase
+         guard keeps GA4 Enhanced Measurement "click" from sending this link_url. */
+      return '<a class="btn small share-btn" id="' + id + '" data-sm-private-link="1" href="' + esc(href) + '"' +
         (blank ? ' target="_blank" rel="noopener"' : '') + ' title="' + esc(tip) + '">' + esc(label) + '</a>';
     }
     var btns = '';
@@ -4506,7 +4609,7 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
       var r = (g.recipients && g.recipients[i]) || { name: '', phone: '' };
       var sms = '';
       if (lang === 'ko' || lang === 'en' || lang === 'hi') {
-        sms = '<a class="btn small ghost pack-btn" id="pack-sms-' + i + '" href="' + esc(packSmsHref(lang, code, r.name, r.phone)) + '">' + esc(T.packSms) + '</a>';
+        sms = '<a class="btn small ghost pack-btn" id="pack-sms-' + i + '" data-sm-private-link="1" href="' + esc(packSmsHref(lang, code, r.name, r.phone)) + '">' + esc(T.packSms) + '</a>';
       }
       rows += '<li class="pack-row" data-i="' + i + '">' +
         '<div class="pack-line">' +
@@ -5159,6 +5262,10 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   function renderStatic() {
     var T = t();
     el('page-foot').textContent = T.privacy + ' · ' + T.disclaimer;
+    try {
+      var gn = el('ga-notice');
+      if (gn) gn.textContent = GA_NOTICE[st.lang] || GA_NOTICE.ko;
+    } catch (eg) {}
     /* 2026-12-31 SajuMint rebrand: Korean shows 사주민트, other languages SajuMint */
     try {
       var brand = document.querySelector('.gbrand b');
@@ -5167,8 +5274,19 @@ h2{ font-family:var(--font-serif); font-size:19px; margin:0 0 8px; }
   }
 
   function readParam(name) {
+    /* 2027-01-02 GA4 fail-closed gate (gift_page.template.html <head>): the original query
+       was stripped from the address bar before any third-party script loads. Read the
+       stripped values from the in-memory map first (window.__SM_GIFT_PARAMS__ — never
+       history.state); fall back to location.search when the gate did not run. */
     try {
-      var q = (global.location.search || '').replace(/^\?/, '').split('&');
+      var mem = global.__SM_GIFT_PARAMS__;
+      if (mem && typeof mem === 'object' && Object.prototype.hasOwnProperty.call(mem, name)) {
+        var mv = mem[name];
+        return mv === null || mv === undefined ? '' : String(mv);
+      }
+    } catch (e0) {}
+    try {
+      var q = (global.location.search || '').replace(/^\?/, '').split(/[&;]/);
       for (var i = 0; i < q.length; i++) {
         if (!q[i]) continue;
         var at = q[i].indexOf('=');
