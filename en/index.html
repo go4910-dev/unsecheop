@@ -224,7 +224,7 @@ a{ color:inherit; }
   background:linear-gradient(90deg, rgba(5,22,28,.90) 0%, rgba(6,28,32,.72) 30%, rgba(7,34,36,.18) 52%, rgba(7,34,36,0) 66%); }
 .sm-hero-caption{ position:absolute; z-index:1; left:clamp(14px, 3.4vw, 40px); top:50%; transform:translateY(-50%); width:min(46%, 470px); color:#f6f0dc; }
 .sm-hero-kicker{ display:block; font-size:clamp(9.5px, 1.05vw, 12.5px); letter-spacing:.2em; font-weight:700; color:var(--gold-2); margin-bottom:6px; }
-.sm-hero-title{ display:block; font-family:var(--font-serif); font-weight:800; font-size:clamp(17px, 2.7vw, 32px); line-height:1.25; letter-spacing:.01em; text-shadow:0 2px 14px rgba(0,0,0,.5); }
+.sm-hero-title{ display:block; margin:0; font-family:var(--font-serif); font-weight:800; font-size:clamp(17px, 2.7vw, 32px); line-height:1.25; letter-spacing:.01em; text-shadow:0 2px 14px rgba(0,0,0,.5); }
 .sm-hero-sub{ display:block; margin-top:7px; font-size:clamp(10.5px, 1.2vw, 14px); line-height:1.5; color:#c9e7db; }
 @media (max-width: 520px){
   .brand-mark{ width:42px; height:42px; border-radius:10px; }
@@ -1113,7 +1113,7 @@ body.modal-open{ overflow:hidden; }
       </picture>
       <figcaption class="sm-hero-caption">
         <span class="sm-hero-kicker">2027 · DING-WEI YEAR · 丁未</span>
-        <span class="sm-hero-title">Read 2027 through<br>your own Four Pillars</span>
+        <h1 class="sm-hero-title">Read 2027 through<br>your own Four Pillars</h1>
         <span class="sm-hero-sub">Free chart · daily fortune · 3-card tarot</span>
       </figcaption>
     </figure>
@@ -1390,7 +1390,7 @@ body.modal-open{ overflow:hidden; }
   var ELEM_SHORT = ["Wood", "Fire", "Earth", "Metal", "Water"];
   var YEAR_KEYWORDS = {"비견": "Self-direction", "겁재": "Competition · watch spending", "식신": "Expression · harvest", "상관": "Bold ideas · speak well", "편재": "Opportunity · expansion", "정재": "Steady income · savings", "편관": "Pressure → growth", "정관": "Honor · responsibility", "편인": "Deep focus · insight", "정인": "Learning · mentors"};
   var GUIDE_SAMPLE = {"toc": [["Introduction", "How to use this book · Find your Day Master", 3], ["Part 1", "The Ding-Wei Year 2027 in Overview", 4], ["Part 2", "The Ten Day Masters in 2027", 7], ["Part 3", "2027 Month-by-Month Core Calendar", 28], ["Part 4", "Five-Element Balance Practices", 31], ["Part 5", "22-Card Tarot Reading Workbook", 38], ["Appendix", "2027 One-Page Summary · Reading Notes · About", 61]], "part1": {"h": "Ding-Wei: the 44th year of the sixty-year cycle", "p": "2027 is Ding-Wei (丁未) — the heavenly stem Ding (yin fire) meeting the earthly branch Wei (yin earth). It is the 44th year of the sixty-year cycle; the previous Ding-Wei year was 1967 and the next is 2087. In Saju, the year does not begin on January 1: the Ding-Wei energy starts around Li Chun (立春, the start of spring) on February 4, 2027 and runs until early February 2028.", "page": 4}, "part3page": 28, "months": [{"pillar": "Ren-Yin · Feb 4 – Mar 5", "title": "Water and wood begin", "desc": "The year opens with Li Chun. Ren Water feeds Yin Wood: a good time for plans, learning, and planting seeds. Write the year's intentions in three sentences.", "do": "Set yearly goals, start study, make new contacts, morning walks", "avoid": "Hasty conclusions, overspending, carrying winter inertia"}, {"pillar": "Ding-Wei · Jul 7 – Aug 7", "title": "Fu-Yin month: harvest and dryness", "desc": "The month pillar repeats the year pillar. Prepared work can come to fruition, but moods, stagnation, and dryness are more likely. Pause before big decisions.", "do": "Finish and publish work, health check-up, hydration and sleep, review second-half plans", "avoid": "Impulsive contracts, moving, marriage, investments, unmanaged anger"}], "dm": {"甲": {"s": "A year to bring your talent out and turn it into results — Hurting Officer feeds Direct Wealth, so words and planning become income and reputation.", "p": "For Jia Wood, 2027 is a 'Hurting Officer generates Wealth' year. The year stem Ding is Hurting Officer; Wei's main qi Ji is Direct Wealth. Like a tall tree flowering and then bearing fruit, the expertise, ideas, and plans you have cultivated can come out into the open, and income and reputation follow. Wei also holds Ding (Hurting Officer) and Yi (Rob Wealth), so your output may involve peers, juniors, and competition.", "t": ["Choose one piece of work to publish in spring (Mar–May) in advance", "Put quotes, contracts, and amounts in writing the same day", "When angry, answer 24 hours later"], "m": ["Tidy ideas and plans; quietly build strength", "Learning, documents, and helpful advice arrive", "Widen opportunity with peers; agree on shares", "Competition sharpens your planning and talent", "Peak expression — watch your words and content", "Results and income land; check the contract", "Busy outward activity; money and duty arrive together", "Steady income, recognition, and advancement", "Pressure and spending grow; avoid risky investment", "Official papers, credentials, and procedure help you", "Rest and study to recharge", "Year-end closing and next year's design"]}, "乙": {"s": "A year when consistency becomes revenue — Eating God feeds Indirect Wealth, so gentle, steady practice turns into money and opportunity.", "p": "For Yi Wood, 2027 is an 'Eating God generates Wealth' year: Ding is Eating God and Wei's main qi Ji is Indirect Wealth. A flower or vine grows flexibly with the season and bears fruit — Yi's sensitivity, warmth, and practical touch turn directly into income. Yi hidden in Wei points to shares to be divided with peers; Indirect Wealth suggests side income, projects, and new sources beyond a salary.", "t": ["Start one side-income experiment in May–July", "Track income and expenses once a week", "Bring warm color, flowers, and sunlight into daily life"], "m": ["Mentors advise and peers help you start", "Inspiration, study, and precious alone time grow", "Balance competition and collaboration; set shares", "Your voice and ideas come into view", "Active expression; a good month to present work", "Practice turns into income; watch spending", "Stable position and rules; salary and contracts", "Opportunity with pressure; stay planned", "Responsibility, recognition, and signed agreements", "Turn pressure into learning and advice", "Rest, study, and inner substance", "Sketch next year and keep the substance"]}, "丙": {"s": "A year to share your light without overheating — Rob Wealth and Hurting Officer arrive together, so balance competition, expression, and spending.", "p": "For Bing Fire, 2027 brings Ding as Rob Wealth and Wei's Ji as Hurting Officer. The sun meets another fire: passion doubles, and the energy flows out through Earth as visible output. Peers, rivals, and collaborators make themselves known, and the urge to speak and show things your way grows.", "t": ["Document roles and shares for partnerships", "Treat water, sleep, and rest as appointments in May–July", "Cut late-night events and use morning sunlight"], "m": ["Outside pressure meets new learning", "Official position, recognition, and papers", "Ideas turn into finished output", "Learning and peer support; vitality rises", "Peak energy — watch rivalry and spending", "Expression shows; beware overheating", "Work converts into money", "Expertise and income; check the contract", "Activity and spending both grow", "Responsibility, rules, and a turn to stability", "Rest and tidy up; don't overdo it", "Wrap up and prepare for next year"]}, "丁": {"s": "A year to refine your light and leave your name on something — Friend and Eating God grow independence and creation.", "p": "For Ding Fire, 2027 is a Friend (Ding) and Eating God (Wei's Ji) year. Another flame sits beside you: self-direction, pride, and peer awareness sharpen, while Eating God shapes that light into calm, finished work. A candle lights the room with its own flame and, melting, fills the vessel (Earth).", "t": ["Build one signature that carries your name or style", "Agree on money and roles with peers in writing", "Work in the morning instead of at night; cut caffeine and alcohol"], "m": ["Official opportunity, papers, and helpful people", "Inspiration under pressure; guard your mind", "Learning and expression meet", "Inspiration and rivalry arrive; pace yourself", "Flame highest — watch spending and fatigue", "Your name shows; publish the work", "Words and skill turn into income", "Skill and side income; records matter", "Steady income and expression together", "Opportunity, responsibility, and contracts", "Official decisions and energy management", "Wrap up and prepare for next year"]}, "戊": {"s": "A year to build your foundation and raise it with peers — Direct Resource and Rob Wealth make learning and people your assets.", "p": "For Wu Earth, 2027 is Ding as Direct Resource and Wei's Ji as Rob Wealth. As firelight warms the mountain, study, documents, credentials, and senior support put down roots — and people, siblings, and peers gather on that ground to build together. Earth grows thick: trust and stability increase, but too much earth can mean stubbornness, stagnation, and silence.", "t": ["Make one qualification or course your first goal of the year", "Review partnerships, loans, and guarantees in writing before signing", "Drink water daily and walk or do cardio for 30 minutes"], "m": ["Outward activity, spending, and responsibility grow", "Steady income and official recognition", "Collaborate with peers under pressure", "Learning, recognition, and helpful documents", "Learning and support; watch overheating", "Build the base; share fairly with peers", "Make finished work with peers", "Rivalry and expression; manage emotions", "Activity and creation; manage spending", "Flexible words and opportunity", "Wealth opens; contracts and budgets", "Year-end closing and preparation"]}, "己": {"s": "A year to tend your own field and sharpen your craft — Indirect Resource and Friend grow self-study and your own lane.", "p": "For Ji Earth, 2027 is Ding as Indirect Resource and Wei's Ji as Friend. Sunlight falls on rich soil and the crop ripens. Indirect Resource is the drive to dig into what no one teaches you; Friend is the independence that makes it yours. A good year for a job change, starting something, deepening expertise, or studying for credentials.", "t": ["Choose one qualification or course to finish this year", "Create your own price list and standards", "After 30 minutes of thinking alone, ask someone"], "m": ["Steady work, income, and rules take shape", "Opportunity and pressure; don't overreach", "Responsibility and peers; sort out roles", "Turn pressure into learning", "Study, credentials, and support", "Focus on your field; avoid isolation", "Collaborate and express; watch spending", "Show your output and expertise", "Rivalry and expression; steady your emotions", "Skill turns into income", "Money and deals; keep records", "Closing and next year's plan"]}, "庚": {"s": "A year when raw ore is tempered and finds its place — Direct Officer and Direct Resource form Officer-Resource support: official recognition and advancement.", "p": "For Geng Metal, 2027 is Ding as Direct Officer and Wei's Ji as Direct Resource — Officer produces Resource, which supports the Day Master. The forge fire tempers the metal and the earth holds it. Good for exams, promotion, credentials, public service, and recognition within organizations; responsible positions may come. Yi (Direct Wealth) hidden in Wei hints at unseen results and expected reward.", "t": ["Plan exams, credentials, or promotion attempts for Feb–May", "Follow rules but put reports and agreements in writing", "Quit smoking, practice breathing, and drink water for lungs and skin"], "m": ["Ideas and side income open up", "Talent earns income", "Opportunity and documents; avoid greed", "Results and responsibility; contracts", "Busy official work; manage energy", "Promotion, credentials, and recognition", "Outside advice and peer support", "Credentials, papers, and competition", "Show your capability; avoid going it alone", "Make work with peers; watch spending", "Expression, works, and presentation", "Wrap up and design next year"]}, "辛": {"s": "A year when precision is polished into value — Indirect Officer and Indirect Resource form Officer-Resource support: turn pressure into skill.", "p": "For Xin Metal, 2027 is Ding as Indirect Officer and Wei's Ji as Indirect Resource — 'Killings produce Resource.' A jewel is tempered in fire and its brilliance is set in earth. Outside pressure and exacting standards actually sharpen your skill and raise your credentials and expertise. Yi (Indirect Wealth) hidden in Wei is an unspoken opportunity or side income.", "t": ["Break big pressure into small goals and finish one at a time", "Invest time and money in a craft or credential course", "Turn screens off an hour before bed; breathe and stretch"], "m": ["Talent and income; mind your words", "Opportunity and side income; keep records", "Steady income and learning together", "Opportunity, responsibility, and contracts", "Official work and rivalry; avoid overwork", "Turn pressure into skill; steady sensitivity", "Support and credentials; balance rivalry", "Show your expertise", "Peers and papers; watch spending", "Expression, works, and collaboration", "Ideas and presentations; rest needed", "Tidy up and prepare for next year"]}, "壬": {"s": "A year when the great river meets the sun and bears fruit — Direct Wealth and Direct Officer stand together, and the Ding-Ren combination brings opportunity through people.", "p": "For Ren Water, 2027 pairs Ding (Direct Wealth) with Wei's Ji (Direct Officer) — wealth and office together. Moreover, Ren and Ding combine (丁壬合): as the sea holds sunlight and gleams on its surface, money and position arrive through people, bonds, and contracts. Yi (Hurting Officer) hidden in Wei says words, ideas, and expression are the tools of that process.", "t": ["Review contract terms for three days before deciding", "Talk finances and goals with your partner this year", "Protect Water energy with sleep, hydration, and warm baths"], "m": ["Peers, ideas, and the year's start", "Rivalry and expression; mind your words", "Planning and responsibility together", "Talent and income; avoid greed", "Wealth opens wide; manage spending", "Opportunity for contracts, promotion, marriage", "Turn duty and pressure into learning", "Official recognition and credentials", "Advice and planning; do not hurry", "Support, peers, and recovery", "Drive peaks; watch overwork and rivalry", "Closing and next year's design"]}, "癸": {"s": "A year when dew moistens the earth and flowers bloom — Indirect Wealth and Indirect Officer bring opportunity with responsibility, and Eating God brings the balance.", "p": "For Gui Water, 2027 brings Ding as Indirect Wealth and Wei's Ji as Indirect Officer. As gentle rain moistens dry soil and wakes the seed, unexpected opportunities, side income, and movement appear together with pressure and change. Yi (Eating God) hidden in Wei is the way to handle them: through expression and skill.", "t": ["Pick at most three new opportunities and focus", "Set automatic savings and a budget to stop leaks", "Meditate 10 minutes daily and warm your body with warm water"], "m": ["Peers and expression; watch spending", "Your own voice and talent grow", "Skill and responsibility arrive together", "Steady income and skill on display", "Wealth is active; watch spending", "Opportunity and responsibility at once", "Official recognition and credentials", "Turn pressure into craft and expertise", "Support, papers, and promotion", "Advice and rivalry; manage energy", "Drive and rivalry peak; avoid overwork", "Wrap up and prepare for next year"]}}};
-  var L10N = {"brandName": "SajuMint", "cardSub": "FOUR PILLARS · DAILY FORTUNE", "heroTitle": "2027 at a Glance", "heroKicker": " day", "kwLabel": "2027 KEYWORDS", "bestLabel": "Strongest months", "worstLabel": "Months to protect", "stat2027": "2027 outlook", "statToday": "Today", "statSupport": "Day Master support", "pts": "pts", "radarTitle": "Five Elements balance", "cardRadar": "Balance of the Five Elements", "teaser": "The free chart tells you <b>when</b>. <b>What to push and what to fold in those months</b> is in the 62-page guide — your 12-month table and month-by-month calendar.", "ctaHero": "See what to do in those months →", "badgeBalance": "Balance: ", "pvBtn": "Read 3 real sample pages of the 62-page guide", "pvBtnTag": "Free", "pvHint": "Free before you buy — Part 1 overview p.4 · your Day Master chapter p.8 · Part 3 monthly calendar p.28, exactly as they appear in the PDF.", "pvKicker": "2027 In-Depth Guide · 62-page PDF · Sample", "pvTitle": "Read 3 real pages before you buy", "pvClose": "Close preview", "pvPart1": "Part 1 · The Ding-Wei Year 2027 in Overview", "pvPart1More": "…the full opening runs for 3 pages in Part 1.", "pvPart2": "Part 2 · Your Day Master chapter", "pvMyDm": "Day Master chapter sample", "pvTips": "Three actions for 2027", "pvMonthKeys": "12-month one-line guide (from Li Chun)", "pvPart3": "Part 3 · 2027 Month-by-Month Core Calendar", "pvCalTitle": "Monthly calendar — two real sample months", "pvDo": "Do", "pvAvoid": "Avoid", "pvCalMore": "The other 10 months, each with what to do and what to avoid, fill Part 3.", "pvTocTitle": "Full contents and page numbers", "pvPriceNote": "2027 In-Depth Guide · 62-page PDF · instant download", "priceHtml": "$4.99", "pvBuy": "Get the 62-page guide — $4.99", "pvClose2": "Close and keep reading my free chart", "pvNote": "Excerpted from the actual 62-page PDF. Your Day Master summary, first paragraph, three actions and 12-month keys are the real guide text.", "fpFree": "Free reading", "fpPaid": "62-page guide", "fpRows": [["2027 arc and monthly scores", "12-month Ten Gods table + what to do and avoid each month"], ["One-line Day Master traits", "Your Day Master chapter — overview, strength-based advice, 3 actions"], ["Element counts and balancing element", "7-day and 30-day practices for your needed element"], ["Today’s 3 tarot cards", "22-card tarot workbook · 3 spreads"]], "fpCaption": "Explore the free reading first, then go deeper only if it helps.", "mLabels": ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "SajuMint — 24 Solar Terms · Four Pillars · Daily Fortune", "cardFooter2": "What’s your Day Master? See yours free → go4910-dev.github.io/unsecheop/en/", "cardTagline": "Your pocket Saju almanac · SajuMint", "cYou": "You", "cHourUnknown": "Hour unknown", "cTodayLabel": "TODAY'S FORTUNE", "cWealth": "Wealth", "cLove": "Love", "cCareer": "Career", "cColor": "Color", "cNum": "No.", "cDir": "Direction", "cTime": "Hours", "cSupport": "Needs support", "upLabel": "Upright", "revLabel": "Reversed", "tarotSaveBtn": "Save tarot card image", "tarotCardSub": "DAILY 3-CARD TAROT", "tarotReading": "Today’s Tarot in One Line", "tarotHint": "Hold one question in mind and read the three cards as Past, Present and Advice.", "tarotFooter1": "SajuMint — Daily 3-Card Tarot", "tarotFooter2": "Draw your 3 cards → go4910-dev.github.io/unsecheop/en/", "tarotDisclaimer": "For reflection and entertainment", "tarotSaved": "Saved your tarot card image", "tarotSaveFail": "Could not create the image. Please use Copy tarot reading instead.", "tarotSaveBlocked": "Image download is blocked here. Please use Copy tarot reading instead.", "pihKicker": "Two lines that exist only in the 62-page guide", "pihL1Label": "Part 2 · your {dm} Day Master chapter ({p2})", "pihL1Body": "the 2027 overview, strength-based advice, three actions and your 12-month Ten Gods table. First action: “{tip}.”", "pihL2Label": "Part 3 · Month-by-month calendar ({p3})", "pihL2Body": "what to do in {best} and what to avoid in {worst}, one line per month. Sample — July, what to avoid: “{avoid}.”", "paidSub": "Instant download after checkout · one-time payment · no subscription", "tarotShareBtn": "Share & compare your tarot"};
+  var L10N = {"brandName": "SajuMint", "cardTypeKicker": "2027 SAJU TYPE CARD", "cardTypeHook": "What's your saju type for 2027?", "cardSub": "FOUR PILLARS · DAILY FORTUNE", "heroTitle": "2027 at a Glance", "heroKicker": " day", "kwLabel": "2027 KEYWORDS", "bestLabel": "Strongest months", "worstLabel": "Months to protect", "stat2027": "2027 outlook", "statToday": "Today", "statSupport": "Day Master support", "pts": "pts", "radarTitle": "Five Elements balance", "cardRadar": "Balance of the Five Elements", "teaser": "The free chart tells you <b>when</b>. <b>What to push and what to fold in those months</b> is in the 62-page guide — your 12-month table and month-by-month calendar.", "ctaHero": "See what to do in those months →", "badgeBalance": "Balance: ", "pvBtn": "Read 3 real sample pages of the 62-page guide", "pvBtnTag": "Free", "pvHint": "Free before you buy — Part 1 overview p.4 · your Day Master chapter p.8 · Part 3 monthly calendar p.28, exactly as they appear in the PDF.", "pvKicker": "2027 In-Depth Guide · 62-page PDF · Sample", "pvTitle": "Read 3 real pages before you buy", "pvClose": "Close preview", "pvPart1": "Part 1 · The Ding-Wei Year 2027 in Overview", "pvPart1More": "…the full opening runs for 3 pages in Part 1.", "pvPart2": "Part 2 · Your Day Master chapter", "pvMyDm": "Day Master chapter sample", "pvTips": "Three actions for 2027", "pvMonthKeys": "12-month one-line guide (from Li Chun)", "pvPart3": "Part 3 · 2027 Month-by-Month Core Calendar", "pvCalTitle": "Monthly calendar — two real sample months", "pvDo": "Do", "pvAvoid": "Avoid", "pvCalMore": "The other 10 months, each with what to do and what to avoid, fill Part 3.", "pvTocTitle": "Full contents and page numbers", "pvPriceNote": "2027 In-Depth Guide · 62-page PDF · instant download", "priceHtml": "$4.99", "pvBuy": "Get the 62-page guide — $4.99", "pvClose2": "Close and keep reading my free chart", "pvNote": "Excerpted from the actual 62-page PDF. Your Day Master summary, first paragraph, three actions and 12-month keys are the real guide text.", "fpFree": "Free reading", "fpPaid": "62-page guide", "fpRows": [["2027 arc and monthly scores", "12-month Ten Gods table + what to do and avoid each month"], ["One-line Day Master traits", "Your Day Master chapter — overview, strength-based advice, 3 actions"], ["Element counts and balancing element", "7-day and 30-day practices for your needed element"], ["Today’s 3 tarot cards", "22-card tarot workbook · 3 spreads"]], "fpCaption": "Explore the free reading first, then go deeper only if it helps.", "mLabels": ["Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec", "Jan"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide", "cardFooter1": "SajuMint — 24 Solar Terms · Four Pillars · Daily Fortune", "cardFooter2": "What’s your Day Master? See yours free → go4910-dev.github.io/unsecheop/en/", "cardTagline": "Your pocket Saju almanac · SajuMint", "cYou": "You", "cHourUnknown": "Hour unknown", "cTodayLabel": "TODAY'S FORTUNE", "cWealth": "Wealth", "cLove": "Love", "cCareer": "Career", "cColor": "Color", "cNum": "No.", "cDir": "Direction", "cTime": "Hours", "cSupport": "Needs support", "upLabel": "Upright", "revLabel": "Reversed", "tarotSaveBtn": "Save tarot card image", "tarotCardSub": "DAILY 3-CARD TAROT", "tarotReading": "Today’s Tarot in One Line", "tarotHint": "Hold one question in mind and read the three cards as Past, Present and Advice.", "tarotFooter1": "SajuMint — Daily 3-Card Tarot", "tarotFooter2": "Draw your 3 cards → go4910-dev.github.io/unsecheop/en/", "tarotDisclaimer": "For reflection and entertainment", "tarotSaved": "Saved your tarot card image", "tarotSaveFail": "Could not create the image. Please use Copy tarot reading instead.", "tarotSaveBlocked": "Image download is blocked here. Please use Copy tarot reading instead.", "pihKicker": "Two lines that exist only in the 62-page guide", "pihL1Label": "Part 2 · your {dm} Day Master chapter ({p2})", "pihL1Body": "the 2027 overview, strength-based advice, three actions and your 12-month Ten Gods table. First action: “{tip}.”", "pihL2Label": "Part 3 · Month-by-month calendar ({p3})", "pihL2Body": "what to do in {best} and what to avoid in {worst}, one line per month. Sample — July, what to avoid: “{avoid}.”", "paidSub": "Instant download after checkout · one-time payment · no subscription", "tarotShareBtn": "Share & compare your tarot"};
   /* ===== 2026-12-23 v2 data end ===== */
   /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
   L10N.pvLandingNote = 'Free chart: 12-month summary, chart and luck cycles. 62-page PDF: strength-based advice, practice plans and 22-card tarot.';
@@ -2866,11 +2866,11 @@ body.modal-open{ overflow:hidden; }
   function renderShareCard() {
     return '<article class="paper-card" id="card-share">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">傳</span><h2>Share Your Reading</h2><span class="sec-rule"></span></div>' +
-      '<p class="body">Copy your chart and today\'s fortune as text, or save a result card image. Share it and compare your 2027 element and months to protect with a friend\'s.</p>' +
+      '<p class="body">Save a <b>type card</b> with your Day Master type, 2027 keywords, strongest months and months to protect. Your birth date, four pillars and name are never put on the card. Share it and compare your 2027 elements and months with a friend\'s.</p>' +
       '<div class="share-row">' +
       '<button class="btn-ghost" type="button" id="btn-copy-saju">Copy result text</button>' +
       '<button class="btn-ghost btn-share-cta" type="button" id="btn-share-saju">Share &amp; compare your 2027</button>' +
-      '<button class="btn-ghost" type="button" id="btn-save-card">Save card image (PNG)</button>' +
+      '<button class="btn-ghost" type="button" id="btn-save-card">Save type card image (PNG)</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy" hidden></div>' +
       '</article>';
@@ -3520,6 +3520,17 @@ body.modal-open{ overflow:hidden; }
   }
 
 
+  /* 2027-01-02 privacy-safe "type card" (share card v2).
+     Included : day-master archetype (type name), 3 trait keywords, one-line character
+                summary, 2027 keywords, best / caution months (month names only),
+                brand + CTA link.
+     Excluded : the four pillars, birth date & time, name, gender, raw scores, saju hash.
+     Do NOT draw c.chartList / c.dayGanji / c.today / c.counts in this card. */
+  function shareCardFirstSentence(s) {
+    var t = String(s || '').replace(/\s+/g, ' ').trim();
+    var m = t.match(/^[\s\S]*?[。！？]/) || t.match(/^[\s\S]*?[.!?](?=\s|$)/);
+    return (m ? m[0] : t);
+  }
   function drawShareCard(c) {
     var W = 540, H = 800, DPR = 2;
     var cv = document.createElement('canvas');
@@ -3530,188 +3541,141 @@ body.modal-open{ overflow:hidden; }
     var L = S.L10N || {};
     var serif = '"Hahmlet","Nanum Myeongjo","Noto Serif KR","Batang",serif';
     var sans = 'Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
-    var ES = S.ELEM_SHORT || S.ELEM_KO;
+    var stem = (c.profile && c.profile.stem) || { title: '', desc: '', keys: [] };
 
+    // paper + double frame (same look as v1)
     ctx.fillStyle = '#f4ecda'; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = 'rgba(120,95,50,0.05)'; ctx.lineWidth = 1;
     for (var gy = 0; gy < H; gy += 5) { ctx.beginPath(); ctx.moveTo(0, gy + 0.5); ctx.lineTo(W, gy + 0.5); ctx.stroke(); }
     ctx.strokeStyle = '#1c1a16'; ctx.lineWidth = 2.5; ctx.strokeRect(16, 16, W - 32, H - 32);
     ctx.strokeStyle = '#b28a3c'; ctx.lineWidth = 1; ctx.strokeRect(24, 24, W - 48, H - 48);
 
-    // 인장 + 제목
+    // header: seal + brand + card kind + year
     ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, 34, 44, 44, 5); ctx.fill();
     ctx.fillStyle = '#fdf3df'; ctx.font = '700 25px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText('運', 60, 57);
     ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
     ctx.fillStyle = '#1c1a16'; ctx.font = '800 29px ' + serif; ctx.fillText(L.brandName || '', 94, 64);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.cardSub || '', 95, 82);
-    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(c.today.dateStr, W - 38, 56);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(c.today.ganji + ' day · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 38, 75);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.cardTypeKicker || '', 95, 82);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#b3372a'; ctx.font = '800 20px ' + serif; ctx.fillText('2027', W - 38, 62);
     line(ctx, 38, 94, W - 38, 94, '#b28a3c', 1);
 
-    // 히어로 헤드라인: 일간 아키타입 + 2027 한 줄 총평
+    /* ---- layout: measure first, then place the block centred between header and frame ---- */
     ctx.textAlign = 'left';
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 10px ' + sans;
-    ctx.fillText('2027 · ' + c.dayGanji + (L.heroKicker || ''), 38, 113);
-    ctx.fillStyle = '#1c1a16'; ctx.font = '800 20px ' + serif;
-    ctx.fillText(fitText(ctx, c.profile.stem.title, W - 76), 38, 137);
-    var gs = S.GUIDE_SAMPLE && S.GUIDE_SAMPLE.dm ? S.GUIDE_SAMPLE.dm[S.GAN[c.dayStem]] : null;
-    if (gs && gs.s) {
-      ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
-      wrapText(ctx, gs.s, 38, 156, W - 76, 15.5, 2);
+    ctx.font = '800 25px ' + serif;
+    var titleLines = wrapLines(ctx, stem.title, W - 76, 2);
+    var keys = (stem.keys || []).slice(0, 3);
+    var badges = S.yearBadges ? S.yearBadges(c) : [];
+    ctx.font = '700 10.5px ' + sans;
+    var rows = [], curRow = [], curW = 0, maxW = W - 76;
+    for (var bi = 0; bi < badges.length && rows.length < 2; bi++) {
+      var btxt = String(badges[bi]);
+      var bw = ctx.measureText(btxt).width + 18;
+      if (bw > maxW) continue;
+      if (curRow.length && curW + bw > maxW) { rows.push(curRow); curRow = []; curW = 0; }
+      if (rows.length >= 2) break;
+      curRow.push({ t: btxt, w: bw }); curW += bw + 5;
     }
-    line(ctx, 38, 190, W - 38, 190, '#cdbc95', 1);
+    if (curRow.length && rows.length < 2) rows.push(curRow);
+    ctx.font = '700 13px ' + sans;
+    var ctaLines = wrapLines(ctx, L.cardFooter2 || '', W - 136, 2);
+    var CTA_H = 18 + ctaLines.length * 18;
 
-    // 명식표 네 기둥
-    var x0 = 38, gap = 9, bw = (W - 76 - gap * 3) / 4, by = 198, bh = 178;
-    for (var i = 0; i < 4; i++) {
-      var it = c.chartList[i];
-      var bx = x0 + i * (bw + gap);
-      var isDay = it.key === 'day';
-      ctx.fillStyle = isDay ? '#fffaf0' : '#f7f0e0';
-      roundRect(ctx, bx, by, bw, bh, 4); ctx.fill();
-      ctx.strokeStyle = isDay ? '#b3372a' : '#9c8a63';
-      ctx.lineWidth = isDay ? 2 : 1.2;
-      roundRect(ctx, bx, by, bw, bh, 4); ctx.stroke();
-      var cx = bx + bw / 2;
-      ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-      ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
-      ctx.fillText(it.label, cx, by + 18);
-      if (isDay) {
-        ctx.fillStyle = '#b3372a'; roundRect(ctx, bx + bw - 25, by + 5, 20, 13, 2); ctx.fill();
-        ctx.fillStyle = '#fdf3df'; ctx.font = '700 8.5px ' + sans; ctx.fillText(L.cYou || '', bx + bw - 15, by + 14.5);
+    var yHook = 122, yTitle = 160, TITLE_LH = 32;
+    var yChips = yTitle + (titleLines.length - 1) * TITLE_LH + 16;
+    var SUM_H = 92, ySum = yChips + 24 + 28;
+    var yKwLab = ySum + SUM_H + 32, yKwRow = yKwLab + 11, KW_LH = 25;
+    var yMon = yKwRow + rows.length * KW_LH + 22, MON_H = 108;
+    var yFoot = yMon + MON_H + 30, yCta = yFoot + 18;
+    var yF1 = yCta + CTA_H + 24, yTag = yF1 + 18;
+    var shift = Math.floor((H - 24 - (yTag + 6)) / 2);
+    if (shift > 0) {
+      yHook += shift; yTitle += shift; yChips += shift; ySum += shift; yKwLab += shift;
+      yKwRow += shift; yMon += shift; yFoot += shift; yCta += shift; yF1 += shift; yTag += shift;
+    }
+
+    // hook line (question / empathy)
+    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 13.5px ' + sans;
+    ctx.fillText(fitText(ctx, L.cardTypeHook || '', W - 76), 38, yHook);
+
+    // archetype (type) title — up to 2 lines
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 25px ' + serif;
+    for (var ti = 0; ti < titleLines.length; ti++) ctx.fillText(titleLines[ti], 38, yTitle + ti * TITLE_LH);
+
+    // trait keyword chips (3)
+    var kx = 38, ky = yChips;
+    for (var ki = 0; ki < keys.length; ki++) {
+      var kt = String(keys[ki]);
+      ctx.font = '700 13px ' + sans;
+      var kw = ctx.measureText(kt).width + 22;
+      if (kx + kw > W - 38) break;
+      ctx.fillStyle = '#fbf6ea'; roundRect(ctx, kx, ky, kw, 22, 11); ctx.fill();
+      ctx.strokeStyle = '#b3372a'; ctx.lineWidth = 1; roundRect(ctx, kx, ky, kw, 22, 11); ctx.stroke();
+      ctx.fillStyle = '#b3372a'; ctx.font = '700 13px ' + sans; ctx.textAlign = 'center';
+      ctx.fillText(kt, kx + kw / 2, ky + 16);
+      kx += kw + 6;
+    }
+    ctx.textAlign = 'left';
+
+    // one-line character summary
+    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, ySum, W - 76, SUM_H, 6); ctx.fill();
+    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, ySum, W - 76, SUM_H, 6); ctx.stroke();
+    ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, ySum + 14, 4, SUM_H - 28, 2); ctx.fill();
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 15px ' + serif;
+    var sumText = shareCardFirstSentence(stem.desc);
+    var sumLines = wrapLines(ctx, sumText, W - 112, 3);
+    var sumY = ySum + (SUM_H + 15) / 2 - (sumLines.length - 1) * 11;
+    for (var si2 = 0; si2 < sumLines.length; si2++) {
+      var sLine = sumLines[si2];
+      if (si2 === sumLines.length - 1 && sumLines.length === 3 && sumLines.join(' ').length < sumText.length - 2) sLine = fitText(ctx, sLine + '…', W - 112);
+      ctx.fillText(sLine, 56, sumY + si2 * 22);
+    }
+
+    // 2027 keywords
+    ctx.fillStyle = '#766b58'; ctx.font = '700 9.5px ' + sans; ctx.textAlign = 'left';
+    ctx.fillText(L.kwLabel || '', 38, yKwLab);
+    for (var ri = 0; ri < rows.length; ri++) {
+      var cxp = 38, ry2 = yKwRow + ri * KW_LH;
+      for (var ci2 = 0; ci2 < rows[ri].length; ci2++) {
+        var it = rows[ri][ci2];
+        var dark = (ri === 0 && ci2 === 0);
+        ctx.fillStyle = dark ? '#1c1a16' : '#fbf6ea';
+        roundRect(ctx, cxp, ry2, it.w, 20, 10); ctx.fill();
+        ctx.strokeStyle = dark ? '#1c1a16' : '#b28a3c'; ctx.lineWidth = 1;
+        roundRect(ctx, cxp, ry2, it.w, 20, 10); ctx.stroke();
+        ctx.fillStyle = dark ? '#fdf3df' : '#4b4436'; ctx.font = '700 10.5px ' + sans; ctx.textAlign = 'left';
+        ctx.fillText(it.t, cxp + 9, ry2 + 14);
+        cxp += it.w + 5;
       }
-      if (it.empty) {
-        ctx.fillStyle = '#a3987e'; ctx.font = '700 30px ' + serif;
-        ctx.fillText('時', cx, by + 92);
-        ctx.font = '500 9.5px ' + sans; ctx.fillText(L.cHourUnknown || '', cx, by + 112);
-        continue;
-      }
-      var se = S.GAN_ELEM[it.stem], be = S.ZHI_ELEM[it.branch];
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, S.godShort(it.stemGod), bw - 6), cx, by + 36);
-      ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 40px ' + serif;
-      ctx.fillText(S.GAN[it.stem], cx, by + 78);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
-      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 93);
-      line(ctx, bx + 10, by + 102, bx + bw - 10, by + 102, '#d6c8a5', 1);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 6), cx, by + 116);
-      ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 40px ' + serif;
-      ctx.fillText(S.ZHI[it.branch], cx, by + 158);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
-      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 172);
     }
 
-    // 오행 레이더 + 가로 막대
-    var maxC = Math.max.apply(null, c.counts); if (maxC < 1) maxC = 1;
-    var cX = 92, cY = 448, R = 34;
-    var ang = [-90, -18, 54, 126, 198];
-    var rpt = function (i, r) { var a = ang[i] * Math.PI / 180; return [cX + r * Math.cos(a), cY + r * Math.sin(a)]; };
-    var ring = function (scale) {
-      ctx.beginPath();
-      for (var k = 0; k < 5; k++) { var p = rpt(k, R * scale); if (k === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); }
-      ctx.closePath(); ctx.stroke();
-    };
-    ctx.strokeStyle = '#cdbc95'; ctx.lineWidth = 0.9; ring(1);
-    ctx.strokeStyle = '#ded0ae'; ctx.lineWidth = 0.7; ring(0.66); ring(0.33);
-    for (var ai = 0; ai < 5; ai++) { var pe = rpt(ai, R); line(ctx, cX, cY, pe[0], pe[1], '#d6c8a5', 0.8); }
-    ctx.beginPath();
-    for (var di = 0; di < 5; di++) {
-      var pr = rpt(di, R * Math.max(0.14, c.counts[di] / maxC));
-      if (di === 0) ctx.moveTo(pr[0], pr[1]); else ctx.lineTo(pr[0], pr[1]);
-    }
-    ctx.closePath();
-    ctx.fillStyle = 'rgba(179,55,42,0.20)'; ctx.fill();
-    ctx.strokeStyle = '#b3372a'; ctx.lineWidth = 1.8; ctx.stroke();
-    for (var ci = 0; ci < 5; ci++) {
-      var pc = rpt(ci, R * Math.max(0.14, c.counts[ci] / maxC));
-      ctx.fillStyle = '#b3372a'; roundRect(ctx, pc[0] - 2.3, pc[1] - 2.3, 4.6, 4.6, 2.3); ctx.fill();
-    }
-    var llab = [[cX, cY - R - 8], [cX + 47, cY - 12], [cX + 30, cY + R + 11], [cX - 30, cY + R + 11], [cX - 47, cY - 12]];
-    for (var li = 0; li < 5; li++) {
-      ctx.textAlign = 'center'; ctx.fillStyle = EL_COLORS[li]; ctx.font = '700 8.5px ' + sans;
-      ctx.fillText(ES[li] + ' ' + c.counts[li], llab[li][0], llab[li][1]);
-    }
-    var rx0 = 164, rx1 = W - 38;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#1c1a16'; ctx.font = '700 13px ' + serif;
-    ctx.fillText(L.cardRadar || L.radarTitle || '', rx0, 401);
-    for (var ei = 0; ei < 5; ei++) {
-      var ry = 416 + ei * 14;
-      ctx.textAlign = 'left'; ctx.fillStyle = EL_COLORS[ei]; ctx.font = '700 10.5px ' + sans;
-      ctx.fillText(ES[ei] + ' ' + c.counts[ei], rx0, ry + 3);
-      var tx = rx0 + 76, tw = rx1 - tx - 30;
-      ctx.fillStyle = '#e6dcc4'; roundRect(ctx, tx, ry - 3, tw, 6, 3); ctx.fill();
-      var fw = Math.round(tw * c.counts[ei] / maxC);
-      if (fw > 0) { ctx.fillStyle = EL_COLORS[ei]; roundRect(ctx, tx, ry - 3, fw, 6, 3); ctx.fill(); }
-      ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '600 9.5px ' + sans;
-      ctx.fillText(Math.round(c.counts[ei] / c.totalChars * 100) + '%', rx1, ry + 3);
-    }
-    var ui = S.ELEM_INFO[c.useful];
-    ctx.textAlign = 'left'; ctx.fillStyle = '#4b4436'; ctx.font = '600 10px ' + sans;
-    ctx.fillText(fitText(ctx, (L.cSupport || '') + ' ' + ES[c.useful] + ' · ' + ui.colorName + ' · ' + ui.dir, rx1 - rx0), rx0, 493);
-
-    // 2027 키워드 배지
-    ctx.fillStyle = '#766b58'; ctx.font = '700 9px ' + sans; ctx.textAlign = 'left';
-    ctx.fillText((L.kwLabel || ''), 38, 512);
-    var bList = S.yearBadges ? S.yearBadges(c) : [];
-    var bx2 = 38, byy = 517, bh2 = 19;
-    for (var bi = 0; bi < bList.length; bi++) {
-      var bt = bList[bi];
-      ctx.font = '700 10px ' + sans;
-      var tw2 = ctx.measureText(bt).width + 14;
-      if (bx2 + tw2 > W - 38) break;
-      ctx.fillStyle = (bi === 0) ? '#1c1a16' : '#fbf6ea';
-      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.fill();
-      ctx.strokeStyle = (bi === 0) ? '#1c1a16' : '#b28a3c'; ctx.lineWidth = 1;
-      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.stroke();
-      ctx.fillStyle = (bi === 0) ? '#fdf3df' : '#4b4436'; ctx.font = '700 10px ' + sans; ctx.textAlign = 'left';
-      ctx.fillText(bt, bx2 + 7, byy + 13);
-      bx2 += tw2 + 5;
+    // best / caution months (month names only — no scores)
+    var mw = (W - 76 - 10) / 2;
+    var mdefs = [
+      { x: 38, lab: L.bestLabel || '', col: '#2c7652', soft: '#e9f1e6', arr: c.sewoon.bestOverall },
+      { x: 38 + mw + 10, lab: L.worstLabel || '', col: '#b3372a', soft: '#f6e4dc', arr: c.sewoon.worstOverall }
+    ];
+    for (var mi2 = 0; mi2 < mdefs.length; mi2++) {
+      var md2 = mdefs[mi2];
+      ctx.fillStyle = md2.soft; roundRect(ctx, md2.x, yMon, mw, MON_H, 6); ctx.fill();
+      ctx.strokeStyle = md2.col; ctx.lineWidth = 1.2; roundRect(ctx, md2.x, yMon, mw, MON_H, 6); ctx.stroke();
+      ctx.textAlign = 'left'; ctx.fillStyle = md2.col; ctx.font = '700 11.5px ' + sans;
+      ctx.fillText(fitText(ctx, md2.lab, mw - 28), md2.x + 14, yMon + 28);
+      var ms = (md2.arr || []).map(function (m) { return m.label; }).join(' · ');
+      ctx.fillStyle = '#1c1a16'; ctx.font = '800 22px ' + serif;
+      ctx.fillText(fitText(ctx, ms, mw - 28), md2.x + 14, yMon + 68);
     }
 
-    // 최고/주의 달
-    var bestS = c.sewoon.bestOverall.map(function (m) { return m.label; }).join(' · ');
-    var worstS = c.sewoon.worstOverall.map(function (m) { return m.label; }).join(' · ');
-    ctx.font = '700 10px ' + sans;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#2c7652';
-    ctx.fillText(fitText(ctx, (L.bestLabel || '') + ' ' + bestS, 232), 38, 552);
-    ctx.textAlign = 'right'; ctx.fillStyle = '#b3372a';
-    ctx.fillText(fitText(ctx, (L.worstLabel || '') + ' ' + worstS, 232), W - 38, 552);
-
-    // 오늘의 운세 박스
-    var ty = 562, th = 108;
-    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.fill();
-    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.stroke();
-    ctx.fillStyle = '#b3372a'; ctx.textAlign = 'left'; ctx.font = '800 50px ' + serif;
-    ctx.fillText(String(c.today.overall), 56, ty + 68);
-    var numW = ctx.measureText(String(c.today.overall)).width;
-    ctx.font = '700 13px ' + serif; ctx.fillText(L.pts || '', 56 + numW + 4, ty + 68);
-    ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + sans;
-    ctx.fillText(L.cTodayLabel || '', 56, ty + 22);
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 12px ' + serif;
-    ctx.fillText(fitText(ctx, c.today.tier.label, 150), 56, ty + 92);
-    var rxx = 232;
-    ctx.fillStyle = '#4b4436'; ctx.font = '600 12px ' + sans;
-    ctx.fillText((L.cWealth || '') + ' ' + c.today.wealth + ' · ' + (L.cLove || '') + ' ' + c.today.love + ' · ' + (L.cCareer || '') + ' ' + c.today.career, rxx, ty + 30);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 11px ' + sans;
-    ctx.fillText(fitText(ctx, (L.cColor || '') + ' ' + c.today.lucky.colorName + ' · ' + (L.cNum || '') + ' ' + c.today.lucky.num, W - 54 - rxx), rxx, ty + 53);
-    var lr = String(c.today.lucky.time).replace(/^[^(]*\(/, '').replace(/\)$/, '');
-    ctx.fillText(fitText(ctx, (L.cDir || '') + ' ' + c.today.lucky.dir + ' · ' + (L.cTime || '') + ' ' + lr, W - 54 - rxx), rxx, ty + 75);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans;
-    ctx.fillText(fitText(ctx, c.today.ganji + ' day · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 54 - rxx), rxx, ty + 96);
-
-    // 성향 키워드 + 일간 설명 + 푸터
-    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 13px ' + serif;
-    ctx.fillText(fitText(ctx, c.profile.stem.keys.join(' · '), W - 76), 38, 691);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 10.5px ' + sans;
-    wrapText(ctx, c.profile.stem.desc, 38, 708, W - 76, 14.5, 2);
-    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
-    ctx.fillText(L.cardFooter1 || '', W / 2, 741);
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 10.5px ' + sans;
-    ctx.fillText(L.cardFooter2 || '', W / 2, 756);
-    ctx.fillStyle = '#a3987e'; ctx.font = '500 9.5px ' + sans;
-    ctx.fillText(L.cardTagline || '', W / 2, 769);
+    // footer: CTA pill + brand line + tagline
+    line(ctx, 38, yFoot, W - 38, yFoot, '#cdbc95', 1);
+    ctx.fillStyle = '#1c1a16'; roundRect(ctx, 48, yCta, W - 96, CTA_H, 12); ctx.fill();
+    ctx.fillStyle = '#fdf3df'; ctx.font = '700 13px ' + sans; ctx.textAlign = 'center';
+    for (var cl = 0; cl < ctaLines.length; cl++) ctx.fillText(ctaLines[cl], W / 2, yCta + 22 + cl * 18);
+    ctx.fillStyle = '#766b58'; ctx.font = '600 11px ' + serif;
+    ctx.fillText(fitText(ctx, L.cardFooter1 || '', W - 76), W / 2, yF1);
+    ctx.fillStyle = '#a3987e'; ctx.font = '500 10px ' + sans;
+    ctx.fillText(L.cardTagline || '', W / 2, yTag);
+    ctx.textAlign = 'left';
     return cv;
   }
 

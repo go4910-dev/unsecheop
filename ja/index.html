@@ -224,7 +224,7 @@ a{ color:inherit; }
   background:linear-gradient(90deg, rgba(5,22,28,.90) 0%, rgba(6,28,32,.72) 30%, rgba(7,34,36,.18) 52%, rgba(7,34,36,0) 66%); }
 .sm-hero-caption{ position:absolute; z-index:1; left:clamp(14px, 3.4vw, 40px); top:50%; transform:translateY(-50%); width:min(46%, 470px); color:#f6f0dc; }
 .sm-hero-kicker{ display:block; font-size:clamp(9.5px, 1.05vw, 12.5px); letter-spacing:.2em; font-weight:700; color:var(--gold-2); margin-bottom:6px; }
-.sm-hero-title{ display:block; font-family:var(--font-serif); font-weight:800; font-size:clamp(17px, 2.7vw, 32px); line-height:1.25; letter-spacing:.01em; text-shadow:0 2px 14px rgba(0,0,0,.5); }
+.sm-hero-title{ display:block; margin:0; font-family:var(--font-serif); font-weight:800; font-size:clamp(17px, 2.7vw, 32px); line-height:1.25; letter-spacing:.01em; text-shadow:0 2px 14px rgba(0,0,0,.5); }
 .sm-hero-sub{ display:block; margin-top:7px; font-size:clamp(10.5px, 1.2vw, 14px); line-height:1.5; color:#c9e7db; }
 @media (max-width: 520px){
   .brand-mark{ width:42px; height:42px; border-radius:10px; }
@@ -1116,7 +1116,7 @@ body.modal-open{ overflow:hidden; }
       </picture>
       <figcaption class="sm-hero-caption">
         <span class="sm-hero-kicker">2027年 丁未（ていび）</span>
-        <span class="sm-hero-title">あなたの四柱推命で<br>読む 2027年</span>
+        <h1 class="sm-hero-title">あなたの四柱推命で<br>読む 2027年</h1>
         <span class="sm-hero-sub">無料 命式 · 今日の運勢 · 3枚タロット</span>
       </figcaption>
     </figure>
@@ -1355,7 +1355,7 @@ body.modal-open{ overflow:hidden; }
   var ELEM_SHORT = ["木", "火", "土", "金", "水"];
   var YEAR_KEYWORDS = {"비견": "主体・独立", "겁재": "競争・出費注意", "식신": "表現・実り", "상관": "挑戦・表現", "편재": "チャンス・拡大", "정재": "安定・貯蓄", "편관": "試練→成長", "정관": "名誉・責任", "편인": "集中・洞察", "정인": "学び・ご縁"};
       var GUIDE_SAMPLE = {"toc":[["はじめに","本書の使い方・日干の調べ方",3],["第1部","2027 丁未年（ていびねん）総論",4],["第2部","十干（日主）別 2027年の流れ",7],["第3部","2027年 月別コアカレンダー",28],["第4部","五行バランス実践法",31],["第5部","タロット22枚 深読みワークブック",38],["付録","2027 一枚まとめ・記録ノート・ご案内",61]],"part1":{"h":"丁未年、六十干支の四十四番目","p":"2027年は、天干の丁（陰の火）と地支の未（陰の土）が出会う丁未年（ていびねん）です。六十干支のうち四十四番目にあたり、前の丁未年は1967年、次は2087年です。四柱推命では、年の始まりは暦の1月1日ではなく、2027年2月4日の立春ごろから丁未年の気が始まり、2028年2月初めの立春まで続きます。","page":4},"part3page":28,"months":[{"pillar":"壬寅 · 2.4–3.5","title":"水と木の始まり","desc":"立春とともに一年が開きます。壬水が寅木を生み、考え・計画・学びの種がよく芽吹く時です。今年かなえたいことを三文で書いてみましょう。","do":"新しい目標・勉強・年間計画を立てる、新しい縁と対話、体を起こす朝の散歩","avoid":"性急な結論、過剰な出費、冬の間の無気力を引きずること"},{"pillar":"癸卯 · 3.6–4.4","title":"新芽と学び","desc":"霧雨が大地を潤し、新芽が伸びます。卯木は成長と学習の気です。繰り返しの力がつく月なので、小さな習慣を一つ植えておきましょう。","do":"地道なルーティンづくり、文章・コンテンツの下書き、資格や講座の開始、春の片づけ","avoid":"約束の詰め込み、散漫さ、結果を急かすこと"}],"dm":{"甲":{"s":"才能を世に出し、実りに変える年 — 傷官が正財を生み、言葉と企画が成果につながります。","p":"2027 丁未年は、甲木にとって「傷官生財」の年です。年運の丁は傷官、未の本気 己は正財にあたります。大木が花を咲かせて実を結ぶように、磨いてきた専門性・アイデア・企画を外に出すとき、収入と評判がついてきます。未の中には丁（傷官）と乙（劫財）も含まれているので、成果が同僚・後輩・競争相手と絡む場面も生まれます。","t":["春（3〜5月）に公開する成果物を一つ、前もって決めておく","契約・見積もり・金額はその日のうちに文書かメッセージで残す","腹が立ったら24時間後に返事をする"],"m":["考えと計画を整え、力を蓄える出発","学び・書類・人の助言が入ってくる","仲間と機会を広げつつ、分ける取り分を決める","競争の中で企画と才能が表に出る","表現が絶頂に達する月、言葉と発信に注意","成果と収入がつく月、契約書を確認","外回りが忙しく、お金と責任が一緒に来る","安定した収入・昇進・評価が来る月","圧力と出費が大きくなる月、無理な投資は禁物","書類・資格・公式の手続きが助けになる月","休息と学びで充電する月","来年の設計と締めくくりの月"]},"乙":{"s":"地道さが売上になる年 — 食神が偏財を生み、柔らかな実践がお金と機会に変わります。","p":"乙木にとって丁未年は「食神生財」の年です。丁は食神、未の本気 己は偏財。草花が季節に合わせてしなやかに伸びて実を結ぶように、乙木の繊細さ・親しみやすさ・現場感覚が直接の収入につながります。未の中の乙（比肩）は仲間や友人と分ける取り分があることを示し、偏財は給与以外の副収入・プロジェクト・新しい収入源を意味します。","t":["上半期（5〜7月）に副業かプロジェクト収入の実験を一つ始める","収入と支出を週1回自動で記録する","日常に温かい色の小物・花・陽射しを取り入れる"],"m":["貴人の助言と仲間の助けで出発","ひらめきと学び、一人の時間が育つ月","競争と協働の間で取り分を決める月","自分の声とアイデアが出てくる月","表現が活発で、成果物を発表しやすい月","実践が収入につながる月、出費に注意","安定した立ち位置と規則、給与・契約の月","機会と圧力が同時に来る月、計画的に","責任と評価、契約が結ばれる月","負担を学びと助言に変える月","休息と学びで内実を満たす月","来年の下書きと実益を押さえる月"]},"丙":{"s":"光を分けつつ過熱を冷ます年 — 劫財と傷官がともに来て、競争・表現・出費を調整します。","p":"丙火にとって丁未年は、丁の劫財と未の己の傷官がともに来る年です。太陽がもう一つの火に出会って情熱が倍になり、そのエネルギーが土（傷官）として出て成果として表れます。同僚・競争相手・協力者の動きが目立ち、自分のやり方で語り見せたい欲求が強まります。","t":["共同事業は役割と取り分を文書に残す","5〜7月は水分・睡眠・休息を予定表のように守る","夜遅い集まり・発表を減らし、朝の陽射しを活かす"],"m":["外部の圧力と学びが一緒に来る月","公式の場と評価、書類運が開く月","アイデアが成果物に変わる月","学びと仲間の応援があり、活力が巡る月","活力が最も高いが競争・出費に注意する月","言葉と表現が表に出て、過熱に注意する月","仕事がお金につながる月","専門性と収入、契約確認が必要な月","活動性と出費がともに大きくなる月","責任と規則、安定を求める月","休息と整理が必要な月、無理は禁物","締めくくりと来年の準備の月"]},"丁":{"s":"自分の光を磨いて名を残す年 — 比肩・食神で主体性と創作が育ちます。","p":"丁火にとって2027年は比肩の丁と食神の未（己）の年です。同じ火がそばに来るように、自分の考え・自尊心・仲間意識がはっきりし、食神がその光を落ち着いた成果物に鍛え上げます。ろうそくが自らの炎でまわりを照らし、溶けた蝋が器（土）を満たす形です。","t":["自分の名前や様式で残るシグネチャーを一つつくる","仲間と収益・役割を文書で合意する","夜ではなく朝に仕事をし、カフェインとアルコールを減らす"],"m":["公式の機会と書類、貴人が助ける月","圧力の中でひらめきを得る月、メンタル管理","学びと表現が出会う月","ひらめきと競争が一緒に来る月、ペース調整","炎が最も高い月、出費・過労に注意","自分の名前が出る月、成果物を公開","言葉と技術が収入に変わる月","実力と副収入が来る月、記録が大切","安定した収入と表現がそろう月","機会と責任、契約が来る月","公式な決断と体力管理の月","締めくくりと来年の準備の月"]},"戊":{"s":"基盤を固め、仲間と一緒に築く年 — 印綬・劫財で学びと人が財産になります。","p":"戊土にとって丁未年は、丁の印綬と未の己の劫財の年です。山に火が照らすように、学び・書類・資格・目上の助けが根を下ろし、その上に仲間・兄弟・人々が集まって一緒に築きます。土の気が厚くなる年なので信頼と安定は増しますが、土が多くなりすぎると頑固・停滞・意思疎通の不足が生まれます。","t":["今年の第一目標を「資格・学習を一つ完成させる」に決める","共同事業・融資・保証は書面で検討してから署名する","毎日水を十分に飲み、有酸素運動を30分する"],"m":["外部活動と出費、責任が大きくなる月","安定収入と公式の評価が来る月","圧力の中で仲間と協働する月","学びと評価、書類が助けになる月","学びと後援があり、過熱に注意する月","基盤を固め、仲間と取り分を分ける月","仲間と一緒に成果物をつくる月","競争と表現、感情調整が必要な月","活動と創作、出費管理をする月","柔軟な言葉と機会が来る月","財運が開き、契約・予算を見る月","決算と来年の準備の月"]},"己":{"s":"自分の畑を耕し実力を磨く年 — 偏印・比肩で独学と自分の分野が育ちます。","p":"己土にとって丁未年は、丁の偏印と未の己の比肩の年です。肥えた田畑に陽が降りて作物が実る形です。偏印は人が教えてくれないことを自ら掘り下げる力、比肩は「自分のもの」にする主体性です。転職・起業・専門性の強化・資格の勉強に良い年です。","t":["今年中に終える資格・講座を一つ決める","自分の仕事の価格表と基準をつくる","一人で30分考えたら、人に聞いてみる"],"m":["安定した仕事と収入、規則が整う月","機会と圧力が一緒に来る月、無理は禁物","責任と仲間、役割の整理が必要な月","圧力を学びに変える月","勉強・資格と後援が来る月","自分の分野に集中する月、孤立に注意","協働と表現、出費に注意する月","自分の成果物と専門性を発揮する月","競争と表現、感情を整える必要がある月","実力が所得につながる月","財と取引、記録が大切な月","決算と来年の計画の月"]},"庚":{"s":"原石が鍛えられ、居場所を得る年 — 正官・印綬の官印相生、公式な評価と昇進の気。","p":"庚金にとって丁未年は、丁の正官と未の己の印綬による官印相生（かんいんそうせい）の年です。鍛冶場の火が鉄を鍛え、土がその鉄を包みます。試験・昇進・資格・公務・組織内の評価に良く、責任ある立場を任されうる年です。未の中の乙の正財は、隠れた成果・報酬への期待を意味します。","t":["試験・資格・昇進への挑戦は上半期（2〜5月）に計画を立てる","規則を守りつつ、報告・協議の内容を文書化する","禁煙・呼吸運動・水分補給で肺と皮膚をいたわる"],"m":["アイデアと副収入が開く月","才能を発揮して収入を得る月","機会と書類が来る月、欲張りに注意","実績と責任、契約が来る月","公式の仕事が忙しい月、体力管理","昇進・資格・評価が来る月","外部の助言と仲間の力がある月","資格・書類と競争が一緒に来る月","自分の力量を発揮する月、独走に注意","仲間と成果物をつくり、出費に注意する月","表現と作品、発表に良い月","締めくくりと来年の設計の月"]},"辛":{"s":"精密さが磨かれて値打ちになる年 — 偏官・偏印の殺印相生、危機を実力に変えます。","p":"辛金にとって丁未年は、丁の偏官と未の己の偏印による殺印相生（さついんそうせい）の年です。宝石が火で焼き入れられ、土の中で輝きを整えます。外部の厳しい基準と圧力がかえって実力を伸ばし、資格・専門性・技術を高めてくれます。未の中の乙の偏財は、隠れた機会・副収入です。","t":["圧力が来たら目標を小さく分けて一つずつ片づける","資格・技術の講座に時間とお金を投資する","寝る1時間前に画面を消し、呼吸とストレッチをする"],"m":["才能と収入が来る月、言葉に注意","機会と副収入がある月、記録する","安定した収入と学びがそろう月","機会と責任、契約が来る月","公式の仕事と競争がある月、過労に注意","圧力を実力に変える月、神経質さの管理","支援と資格が来る月、競争の調整","自分の専門性を発揮する月","仲間・書類があり、出費に注意する月","表現と作品、協働に良い月","アイデアと発表、休息が必要な月","整理と来年の準備の月"]},"壬":{"s":"大河が陽と出会い実りを結ぶ年 — 正財・正官の財官双美、丁壬の合で機会が人を通して来ます。","p":"壬水にとって丁未年は、丁の正財と未の己の正官がそろった財官双美の年です。さらに壬水と丁は丁壬合 — 海が陽射しを抱いて水面にきらめきが生まれるように、人・縁・契約を通して財と立場が入ってきます。未の中の乙の傷官は、その過程で言葉・アイデア・表現が道具になるという意味です。","t":["機会が来たら契約条件を3日検討してから決める","配偶者・パートナーと今年の家計・目標を話し合う","睡眠・水分・温浴で水の気を保つ"],"m":["仲間とアイデア、一年の出発","競争と表現がある月、言葉に注意","企画と責任が一緒に来る月","才能と収入が来る月、欲張りは禁物","財運が大きく開く月、出費管理","契約・昇進・結婚の機会が来る月","責任と圧力を学びに変える月","公式の評価と資格が来る月","助言と計画が必要な月、急がない","支援と仲間、回復の月","意欲がみなぎる月、過労・競争に注意","決算と来年の設計の月"]},"癸":{"s":"露が土を潤し花を咲かせる年 — 偏財・偏官で機会と責任が一緒に来て、食神がそれを調整します。","p":"癸水にとって丁未年は、丁の偏財と未の己の偏官の年です。霧雨が乾いた土を潤し種を起こすように、予想外の機会・副収入・移動が生まれ、同時に責任と変化の圧力がついてきます。未の中の乙の食神は、その機会を表現・実力で扱う解決策です。","t":["新しい機会は三つまで選んで集中する","自動引き落とし・予算設定でお金の漏れを防ぐ","毎日10分の瞑想と白湯で体を温める"],"m":["仲間と表現がある月、出費に注意","自分の声と才能が育つ月","実力と責任が一緒に来る月","安定収入と実力発揮の月","財が活発な月、出費に注意","機会と責任が同時に来る月","公式の評価と資格が来る月","圧力を技術と専門性に変える月","後援と書類、昇進が来る月","助言と競争がある月、体調管理","意欲と競争がみなぎる月、過労に注意","締めくくりと来年の準備の月"]}}};
-  var L10N = {"brandName": "SajuMint", "cardSub": "四柱推命 · 今日の運勢", "heroTitle": "2027年 一目まとめ", "heroKicker": "日", "kwLabel": "2027 キーワード", "bestLabel": "追い風の月", "worstLabel": "守りたい月", "stat2027": "2027年 総運", "statToday": "今日の運勢", "statSupport": "日主を助ける気", "pts": "点", "radarTitle": "五行バランス", "cardRadar": "五行のバランス", "teaser": "無料の命式で「いつ」はわかります。<b>その月に何を動かし、何を守るか</b>は、62ページガイドの十二か月表と月別カレンダーが教えてくれます。", "ctaHero": "その月に何をするか見る →", "badgeBalance": "補う ", "pvBtn": "62ページガイドの実物3ページを試し読み", "pvBtnTag": "無料", "pvHint": "購入前に無料で — 第1部総論 p.4・あなたの日主の章 p.8・第3部月別カレンダー p.28、PDFの実物そのまま。", "pvKicker": "2027 四柱推命・タロット深層ガイド · 62ページPDF（日本語版）· 試し読み", "pvTitle": "買う前に、実物の本文3ページを読んでください", "pvClose": "プレビューを閉じる", "pvPart1": "第1部 · 2027年 丁未の総論", "pvPart1More": "…続く本文は第1部3ページに収録されています。", "pvPart2": "第2部 · あなたの日主の章", "pvMyDm": "日主の章を試し読み", "pvTips": "2027年の実践3つ", "pvMonthKeys": "十二か月の一行ガイド（立春から）", "pvPart3": "第3部 · 2027年 月別コアカレンダー", "pvCalTitle": "月別カレンダー実物見本 — 2か月分", "pvDo": "して良いこと", "pvAvoid": "避けたいこと", "pvCalMore": "残り10か月分の「して良いこと・避けたいこと」も第3部にすべて収録。", "pvTocTitle": "全体の目次とページ数", "pvPriceNote": "2027 四柱推命・タロット深層ガイド · 62ページPDF（日本語版）· 即時ダウンロード", "priceHtml": "¥780", "pvBuy": "62ページガイドを購入 — ¥780", "pvClose2": "閉じて無料鑑定に戻る", "pvNote": "以上は日本語版ガイド（62ページ）の実本文からの抜粋です。日主の総評・最初の段落・実践3つ・十二か月キーも本文そのままです。", "fpFree": "無料鑑定", "fpPaid": "62ページガイド", "fpRows": [["2027年の大きな流れ・月別スコア", "十二か月の通変星表＋毎月の「して良いこと・避けたいこと」"], ["日主の一行性質", "あなたの日主の章 — 総評・強弱別の助言・実践3つ"], ["五行の数・補う五行", "不足する五行の7日・30日実践プラン"], ["今日のタロット3枚", "22枚タロットワークブック・スプレッド3種"]], "fpCaption": "まず無料鑑定でよく見て、もっと深く知りたいときだけ。", "mLabels": ["2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月", "1月"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide-ja", "cardFooter1": "SajuMint — 二十四節気・四柱推命・今日の運勢", "cardFooter2": "あなたの日主は？ 無料で見る → go4910-dev.github.io/unsecheop/ja/", "cardTagline": "いつも手元に置く、あなたの四柱帖 · SajuMint", "cYou": "本人", "cHourUnknown": "時刻不明", "cTodayLabel": "今日の運勢", "cWealth": "財運", "cLove": "恋愛", "cCareer": "仕事", "cColor": "ラッキーカラー", "cNum": "数字", "cDir": "方位", "cTime": "時間", "cSupport": "補う五行", "upLabel": "正位置", "revLabel": "逆位置", "tarotSaveBtn": "タロットカード画像を保存", "tarotCardSub": "今日のタロット3枚", "tarotReading": "今日のタロット一言", "tarotHint": "心の中の問いをひとつ思い浮かべ、過去・現在・助言の三枚として読んでみてください。", "tarotFooter1": "SajuMint — 今日のタロット3枚", "tarotFooter2": "今日のタロットを引く → go4910-dev.github.io/unsecheop/ja/", "tarotDisclaimer": "参考・娯楽用のコンテンツです", "tarotSaved": "タロットカード画像を保存しました", "tarotSaveFail": "画像を作れませんでした。テキストコピーをご利用ください", "tarotSaveBlocked": "画像の保存がブロックされています。テキストコピーをご利用ください", "pihKicker": "無料鑑定にはまだ出てこない、62ページガイドの二行", "pihL1Label": "第2部・{dm} 日主の章（{p2}）", "pihL1Body": "2027年の総評、強弱別の助言、実践3つ、十二か月の通変星表。章の冒頭は「{s}」。", "pihL2Label": "第3部・月別カレンダー（{p3}）", "pihL2Body": "追い風の月（{best}）に「して良いこと」、守りたい月（{worst}）に「避けたいこと」を毎月一行ずつ。十二か月分すべて収録しています。", "paidSub": "購入後すぐダウンロード・買い切り・サブスクなし", "tarotShareBtn": "タロットをシェアして比べる"};
+  var L10N = {"brandName": "SajuMint", "cardTypeKicker": "2027 四柱タイプカード", "cardTypeHook": "2027年、あなたの四柱はどのタイプ？", "cardSub": "四柱推命 · 今日の運勢", "heroTitle": "2027年 一目まとめ", "heroKicker": "日", "kwLabel": "2027 キーワード", "bestLabel": "追い風の月", "worstLabel": "守りたい月", "stat2027": "2027年 総運", "statToday": "今日の運勢", "statSupport": "日主を助ける気", "pts": "点", "radarTitle": "五行バランス", "cardRadar": "五行のバランス", "teaser": "無料の命式で「いつ」はわかります。<b>その月に何を動かし、何を守るか</b>は、62ページガイドの十二か月表と月別カレンダーが教えてくれます。", "ctaHero": "その月に何をするか見る →", "badgeBalance": "補う ", "pvBtn": "62ページガイドの実物3ページを試し読み", "pvBtnTag": "無料", "pvHint": "購入前に無料で — 第1部総論 p.4・あなたの日主の章 p.8・第3部月別カレンダー p.28、PDFの実物そのまま。", "pvKicker": "2027 四柱推命・タロット深層ガイド · 62ページPDF（日本語版）· 試し読み", "pvTitle": "買う前に、実物の本文3ページを読んでください", "pvClose": "プレビューを閉じる", "pvPart1": "第1部 · 2027年 丁未の総論", "pvPart1More": "…続く本文は第1部3ページに収録されています。", "pvPart2": "第2部 · あなたの日主の章", "pvMyDm": "日主の章を試し読み", "pvTips": "2027年の実践3つ", "pvMonthKeys": "十二か月の一行ガイド（立春から）", "pvPart3": "第3部 · 2027年 月別コアカレンダー", "pvCalTitle": "月別カレンダー実物見本 — 2か月分", "pvDo": "して良いこと", "pvAvoid": "避けたいこと", "pvCalMore": "残り10か月分の「して良いこと・避けたいこと」も第3部にすべて収録。", "pvTocTitle": "全体の目次とページ数", "pvPriceNote": "2027 四柱推命・タロット深層ガイド · 62ページPDF（日本語版）· 即時ダウンロード", "priceHtml": "¥780", "pvBuy": "62ページガイドを購入 — ¥780", "pvClose2": "閉じて無料鑑定に戻る", "pvNote": "以上は日本語版ガイド（62ページ）の実本文からの抜粋です。日主の総評・最初の段落・実践3つ・十二か月キーも本文そのままです。", "fpFree": "無料鑑定", "fpPaid": "62ページガイド", "fpRows": [["2027年の大きな流れ・月別スコア", "十二か月の通変星表＋毎月の「して良いこと・避けたいこと」"], ["日主の一行性質", "あなたの日主の章 — 総評・強弱別の助言・実践3つ"], ["五行の数・補う五行", "不足する五行の7日・30日実践プラン"], ["今日のタロット3枚", "22枚タロットワークブック・スプレッド3種"]], "fpCaption": "まず無料鑑定でよく見て、もっと深く知りたいときだけ。", "mLabels": ["2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月", "1月"], "gumroad": "https://5041559626880.gumroad.com/l/2027-four-pillars-tarot-in-depth-guide-ja", "cardFooter1": "SajuMint — 二十四節気・四柱推命・今日の運勢", "cardFooter2": "あなたの日主は？ 無料で見る → go4910-dev.github.io/unsecheop/ja/", "cardTagline": "いつも手元に置く、あなたの四柱帖 · SajuMint", "cYou": "本人", "cHourUnknown": "時刻不明", "cTodayLabel": "今日の運勢", "cWealth": "財運", "cLove": "恋愛", "cCareer": "仕事", "cColor": "ラッキーカラー", "cNum": "数字", "cDir": "方位", "cTime": "時間", "cSupport": "補う五行", "upLabel": "正位置", "revLabel": "逆位置", "tarotSaveBtn": "タロットカード画像を保存", "tarotCardSub": "今日のタロット3枚", "tarotReading": "今日のタロット一言", "tarotHint": "心の中の問いをひとつ思い浮かべ、過去・現在・助言の三枚として読んでみてください。", "tarotFooter1": "SajuMint — 今日のタロット3枚", "tarotFooter2": "今日のタロットを引く → go4910-dev.github.io/unsecheop/ja/", "tarotDisclaimer": "参考・娯楽用のコンテンツです", "tarotSaved": "タロットカード画像を保存しました", "tarotSaveFail": "画像を作れませんでした。テキストコピーをご利用ください", "tarotSaveBlocked": "画像の保存がブロックされています。テキストコピーをご利用ください", "pihKicker": "無料鑑定にはまだ出てこない、62ページガイドの二行", "pihL1Label": "第2部・{dm} 日主の章（{p2}）", "pihL1Body": "2027年の総評、強弱別の助言、実践3つ、十二か月の通変星表。章の冒頭は「{s}」。", "pihL2Label": "第3部・月別カレンダー（{p3}）", "pihL2Body": "追い風の月（{best}）に「して良いこと」、守りたい月（{worst}）に「避けたいこと」を毎月一行ずつ。十二か月分すべて収録しています。", "paidSub": "購入後すぐダウンロード・買い切り・サブスクなし", "tarotShareBtn": "タロットをシェアして比べる"};
   /* ===== 2026-12-23 v2 data end ===== */
   /* 2026-12-27 day7: landing preview tag + paid-PDF language note (SetTalk #843/#848/#863) */
   L10N.pvLandingTag = '（見本 — 無料鑑定は十二か月まとめ・命式・大運、62ページPDFは強弱別の助言・実践プラン・22枚タロット）';
@@ -2841,11 +2841,11 @@ body.modal-open{ overflow:hidden; }
   function renderShareCard() {
     return '<article class="paper-card" id="card-share">' +
       '<div class="sec-head"><span class="sec-mark" aria-hidden="true">傳</span><h2>鑑定結果をシェア</h2><span class="sec-rule"></span></div>' +
-      '<p class="body">命式と今日の運勢をテキストでコピーするか、結果カード画像を保存できます。シェアすると、友だちの2027年の五行・守りたい月と見比べられます。</p>' +
+      '<p class="body">日主タイプ・2027年のキーワード・追い風の月と守りたい月をまとめた<b>タイプカード</b>で保存できます。生年月日・四柱・お名前はカードに載りません。シェアすると、友だちの2027年の五行・守りたい月と見比べられます。</p>' +
       '<div class="share-row">' +
       '<button class="btn-ghost" type="button" id="btn-copy-saju">結果テキストをコピー</button>' +
       '<button class="btn-ghost btn-share-cta" type="button" id="btn-share-saju">結果を送って友だちと比べる</button>' +
-      '<button class="btn-ghost" type="button" id="btn-save-card">カード画像を保存（PNG）</button>' +
+      '<button class="btn-ghost" type="button" id="btn-save-card">タイプカード画像を保存（PNG）</button>' +
       '</div>' +
       '<div class="manual-copy" id="manual-copy" hidden></div>' +
       '</article>';
@@ -3489,6 +3489,17 @@ body.modal-open{ overflow:hidden; }
   }
 
 
+  /* 2027-01-02 privacy-safe "type card" (share card v2).
+     Included : day-master archetype (type name), 3 trait keywords, one-line character
+                summary, 2027 keywords, best / caution months (month names only),
+                brand + CTA link.
+     Excluded : the four pillars, birth date & time, name, gender, raw scores, saju hash.
+     Do NOT draw c.chartList / c.dayGanji / c.today / c.counts in this card. */
+  function shareCardFirstSentence(s) {
+    var t = String(s || '').replace(/\s+/g, ' ').trim();
+    var m = t.match(/^[\s\S]*?[。！？]/) || t.match(/^[\s\S]*?[.!?](?=\s|$)/);
+    return (m ? m[0] : t);
+  }
   function drawShareCard(c) {
     var W = 540, H = 800, DPR = 2;
     var cv = document.createElement('canvas');
@@ -3499,188 +3510,141 @@ body.modal-open{ overflow:hidden; }
     var L = S.L10N || {};
     var serif = '"Hahmlet","Nanum Myeongjo","Noto Serif KR","Batang",serif';
     var sans = 'Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
-    var ES = S.ELEM_SHORT || S.ELEM_KO;
+    var stem = (c.profile && c.profile.stem) || { title: '', desc: '', keys: [] };
 
+    // paper + double frame (same look as v1)
     ctx.fillStyle = '#f4ecda'; ctx.fillRect(0, 0, W, H);
     ctx.strokeStyle = 'rgba(120,95,50,0.05)'; ctx.lineWidth = 1;
     for (var gy = 0; gy < H; gy += 5) { ctx.beginPath(); ctx.moveTo(0, gy + 0.5); ctx.lineTo(W, gy + 0.5); ctx.stroke(); }
     ctx.strokeStyle = '#1c1a16'; ctx.lineWidth = 2.5; ctx.strokeRect(16, 16, W - 32, H - 32);
     ctx.strokeStyle = '#b28a3c'; ctx.lineWidth = 1; ctx.strokeRect(24, 24, W - 48, H - 48);
 
-    // 인장 + 제목
+    // header: seal + brand + card kind + year
     ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, 34, 44, 44, 5); ctx.fill();
     ctx.fillStyle = '#fdf3df'; ctx.font = '700 25px ' + serif; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText('運', 60, 57);
     ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic';
     ctx.fillStyle = '#1c1a16'; ctx.font = '800 29px ' + serif; ctx.fillText(L.brandName || '', 94, 64);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.cardSub || '', 95, 82);
-    ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '700 13px ' + serif; ctx.fillText(c.today.dateStr, W - 38, 56);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(c.today.ganji + '日 · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 38, 75);
+    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans; ctx.fillText(L.cardTypeKicker || '', 95, 82);
+    ctx.textAlign = 'right'; ctx.fillStyle = '#b3372a'; ctx.font = '800 20px ' + serif; ctx.fillText('2027', W - 38, 62);
     line(ctx, 38, 94, W - 38, 94, '#b28a3c', 1);
 
-    // 히어로 헤드라인: 일간 아키타입 + 2027 한 줄 총평
+    /* ---- layout: measure first, then place the block centred between header and frame ---- */
     ctx.textAlign = 'left';
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 10px ' + sans;
-    ctx.fillText('2027 · ' + c.dayGanji + (L.heroKicker || ''), 38, 113);
-    ctx.fillStyle = '#1c1a16'; ctx.font = '800 20px ' + serif;
-    ctx.fillText(fitText(ctx, c.profile.stem.title, W - 76), 38, 137);
-    var gs = S.GUIDE_SAMPLE && S.GUIDE_SAMPLE.dm ? S.GUIDE_SAMPLE.dm[S.GAN[c.dayStem]] : null;
-    if (gs && gs.s) {
-      ctx.fillStyle = '#4b4436'; ctx.font = '500 11.5px ' + sans;
-      wrapText(ctx, gs.s, 38, 156, W - 76, 15.5, 2);
+    ctx.font = '800 25px ' + serif;
+    var titleLines = wrapLines(ctx, stem.title, W - 76, 2);
+    var keys = (stem.keys || []).slice(0, 3);
+    var badges = S.yearBadges ? S.yearBadges(c) : [];
+    ctx.font = '700 10.5px ' + sans;
+    var rows = [], curRow = [], curW = 0, maxW = W - 76;
+    for (var bi = 0; bi < badges.length && rows.length < 2; bi++) {
+      var btxt = String(badges[bi]);
+      var bw = ctx.measureText(btxt).width + 18;
+      if (bw > maxW) continue;
+      if (curRow.length && curW + bw > maxW) { rows.push(curRow); curRow = []; curW = 0; }
+      if (rows.length >= 2) break;
+      curRow.push({ t: btxt, w: bw }); curW += bw + 5;
     }
-    line(ctx, 38, 190, W - 38, 190, '#cdbc95', 1);
+    if (curRow.length && rows.length < 2) rows.push(curRow);
+    ctx.font = '700 13px ' + sans;
+    var ctaLines = wrapLines(ctx, L.cardFooter2 || '', W - 136, 2);
+    var CTA_H = 18 + ctaLines.length * 18;
 
-    // 명식표 네 기둥
-    var x0 = 38, gap = 9, bw = (W - 76 - gap * 3) / 4, by = 198, bh = 178;
-    for (var i = 0; i < 4; i++) {
-      var it = c.chartList[i];
-      var bx = x0 + i * (bw + gap);
-      var isDay = it.key === 'day';
-      ctx.fillStyle = isDay ? '#fffaf0' : '#f7f0e0';
-      roundRect(ctx, bx, by, bw, bh, 4); ctx.fill();
-      ctx.strokeStyle = isDay ? '#b3372a' : '#9c8a63';
-      ctx.lineWidth = isDay ? 2 : 1.2;
-      roundRect(ctx, bx, by, bw, bh, 4); ctx.stroke();
-      var cx = bx + bw / 2;
-      ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-      ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
-      ctx.fillText(it.label, cx, by + 18);
-      if (isDay) {
-        ctx.fillStyle = '#b3372a'; roundRect(ctx, bx + bw - 25, by + 5, 20, 13, 2); ctx.fill();
-        ctx.fillStyle = '#fdf3df'; ctx.font = '700 8.5px ' + sans; ctx.fillText(L.cYou || '', bx + bw - 15, by + 14.5);
+    var yHook = 122, yTitle = 160, TITLE_LH = 32;
+    var yChips = yTitle + (titleLines.length - 1) * TITLE_LH + 16;
+    var SUM_H = 92, ySum = yChips + 24 + 28;
+    var yKwLab = ySum + SUM_H + 32, yKwRow = yKwLab + 11, KW_LH = 25;
+    var yMon = yKwRow + rows.length * KW_LH + 22, MON_H = 108;
+    var yFoot = yMon + MON_H + 30, yCta = yFoot + 18;
+    var yF1 = yCta + CTA_H + 24, yTag = yF1 + 18;
+    var shift = Math.floor((H - 24 - (yTag + 6)) / 2);
+    if (shift > 0) {
+      yHook += shift; yTitle += shift; yChips += shift; ySum += shift; yKwLab += shift;
+      yKwRow += shift; yMon += shift; yFoot += shift; yCta += shift; yF1 += shift; yTag += shift;
+    }
+
+    // hook line (question / empathy)
+    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 13.5px ' + sans;
+    ctx.fillText(fitText(ctx, L.cardTypeHook || '', W - 76), 38, yHook);
+
+    // archetype (type) title — up to 2 lines
+    ctx.fillStyle = '#1c1a16'; ctx.font = '800 25px ' + serif;
+    for (var ti = 0; ti < titleLines.length; ti++) ctx.fillText(titleLines[ti], 38, yTitle + ti * TITLE_LH);
+
+    // trait keyword chips (3)
+    var kx = 38, ky = yChips;
+    for (var ki = 0; ki < keys.length; ki++) {
+      var kt = String(keys[ki]);
+      ctx.font = '700 13px ' + sans;
+      var kw = ctx.measureText(kt).width + 22;
+      if (kx + kw > W - 38) break;
+      ctx.fillStyle = '#fbf6ea'; roundRect(ctx, kx, ky, kw, 22, 11); ctx.fill();
+      ctx.strokeStyle = '#b3372a'; ctx.lineWidth = 1; roundRect(ctx, kx, ky, kw, 22, 11); ctx.stroke();
+      ctx.fillStyle = '#b3372a'; ctx.font = '700 13px ' + sans; ctx.textAlign = 'center';
+      ctx.fillText(kt, kx + kw / 2, ky + 16);
+      kx += kw + 6;
+    }
+    ctx.textAlign = 'left';
+
+    // one-line character summary
+    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, ySum, W - 76, SUM_H, 6); ctx.fill();
+    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, ySum, W - 76, SUM_H, 6); ctx.stroke();
+    ctx.fillStyle = '#b3372a'; roundRect(ctx, 38, ySum + 14, 4, SUM_H - 28, 2); ctx.fill();
+    ctx.fillStyle = '#4b4436'; ctx.font = '600 15px ' + serif;
+    var sumText = shareCardFirstSentence(stem.desc);
+    var sumLines = wrapLines(ctx, sumText, W - 112, 3);
+    var sumY = ySum + (SUM_H + 15) / 2 - (sumLines.length - 1) * 11;
+    for (var si2 = 0; si2 < sumLines.length; si2++) {
+      var sLine = sumLines[si2];
+      if (si2 === sumLines.length - 1 && sumLines.length === 3 && sumLines.join(' ').length < sumText.length - 2) sLine = fitText(ctx, sLine + '…', W - 112);
+      ctx.fillText(sLine, 56, sumY + si2 * 22);
+    }
+
+    // 2027 keywords
+    ctx.fillStyle = '#766b58'; ctx.font = '700 9.5px ' + sans; ctx.textAlign = 'left';
+    ctx.fillText(L.kwLabel || '', 38, yKwLab);
+    for (var ri = 0; ri < rows.length; ri++) {
+      var cxp = 38, ry2 = yKwRow + ri * KW_LH;
+      for (var ci2 = 0; ci2 < rows[ri].length; ci2++) {
+        var it = rows[ri][ci2];
+        var dark = (ri === 0 && ci2 === 0);
+        ctx.fillStyle = dark ? '#1c1a16' : '#fbf6ea';
+        roundRect(ctx, cxp, ry2, it.w, 20, 10); ctx.fill();
+        ctx.strokeStyle = dark ? '#1c1a16' : '#b28a3c'; ctx.lineWidth = 1;
+        roundRect(ctx, cxp, ry2, it.w, 20, 10); ctx.stroke();
+        ctx.fillStyle = dark ? '#fdf3df' : '#4b4436'; ctx.font = '700 10.5px ' + sans; ctx.textAlign = 'left';
+        ctx.fillText(it.t, cxp + 9, ry2 + 14);
+        cxp += it.w + 5;
       }
-      if (it.empty) {
-        ctx.fillStyle = '#a3987e'; ctx.font = '700 30px ' + serif;
-        ctx.fillText('時', cx, by + 92);
-        ctx.font = '500 9.5px ' + sans; ctx.fillText(L.cHourUnknown || '', cx, by + 112);
-        continue;
-      }
-      var se = S.GAN_ELEM[it.stem], be = S.ZHI_ELEM[it.branch];
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, S.godShort(it.stemGod), bw - 6), cx, by + 36);
-      ctx.fillStyle = EL_COLORS[se]; ctx.font = '700 40px ' + serif;
-      ctx.fillText(S.GAN[it.stem], cx, by + 78);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
-      ctx.fillText(S.GAN_ROM[it.stem] + ' ' + S.ELEM_KO[se], cx, by + 93);
-      line(ctx, bx + 10, by + 102, bx + bw - 10, by + 102, '#d6c8a5', 1);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 10px ' + sans;
-      ctx.fillText(fitText(ctx, S.godShort(it.branchGod), bw - 6), cx, by + 116);
-      ctx.fillStyle = EL_COLORS[be]; ctx.font = '700 40px ' + serif;
-      ctx.fillText(S.ZHI[it.branch], cx, by + 158);
-      ctx.fillStyle = '#766b58'; ctx.font = '500 9.5px ' + sans;
-      ctx.fillText(S.ZHI_ROM[it.branch] + ' ' + S.ELEM_KO[be], cx, by + 172);
     }
 
-    // 오행 레이더 + 가로 막대
-    var maxC = Math.max.apply(null, c.counts); if (maxC < 1) maxC = 1;
-    var cX = 92, cY = 448, R = 34;
-    var ang = [-90, -18, 54, 126, 198];
-    var rpt = function (i, r) { var a = ang[i] * Math.PI / 180; return [cX + r * Math.cos(a), cY + r * Math.sin(a)]; };
-    var ring = function (scale) {
-      ctx.beginPath();
-      for (var k = 0; k < 5; k++) { var p = rpt(k, R * scale); if (k === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]); }
-      ctx.closePath(); ctx.stroke();
-    };
-    ctx.strokeStyle = '#cdbc95'; ctx.lineWidth = 0.9; ring(1);
-    ctx.strokeStyle = '#ded0ae'; ctx.lineWidth = 0.7; ring(0.66); ring(0.33);
-    for (var ai = 0; ai < 5; ai++) { var pe = rpt(ai, R); line(ctx, cX, cY, pe[0], pe[1], '#d6c8a5', 0.8); }
-    ctx.beginPath();
-    for (var di = 0; di < 5; di++) {
-      var pr = rpt(di, R * Math.max(0.14, c.counts[di] / maxC));
-      if (di === 0) ctx.moveTo(pr[0], pr[1]); else ctx.lineTo(pr[0], pr[1]);
-    }
-    ctx.closePath();
-    ctx.fillStyle = 'rgba(179,55,42,0.20)'; ctx.fill();
-    ctx.strokeStyle = '#b3372a'; ctx.lineWidth = 1.8; ctx.stroke();
-    for (var ci = 0; ci < 5; ci++) {
-      var pc = rpt(ci, R * Math.max(0.14, c.counts[ci] / maxC));
-      ctx.fillStyle = '#b3372a'; roundRect(ctx, pc[0] - 2.3, pc[1] - 2.3, 4.6, 4.6, 2.3); ctx.fill();
-    }
-    var llab = [[cX, cY - R - 8], [cX + 47, cY - 12], [cX + 30, cY + R + 11], [cX - 30, cY + R + 11], [cX - 47, cY - 12]];
-    for (var li = 0; li < 5; li++) {
-      ctx.textAlign = 'center'; ctx.fillStyle = EL_COLORS[li]; ctx.font = '700 8.5px ' + sans;
-      ctx.fillText(ES[li] + ' ' + c.counts[li], llab[li][0], llab[li][1]);
-    }
-    var rx0 = 164, rx1 = W - 38;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#1c1a16'; ctx.font = '700 13px ' + serif;
-    ctx.fillText(L.cardRadar || L.radarTitle || '', rx0, 401);
-    for (var ei = 0; ei < 5; ei++) {
-      var ry = 416 + ei * 14;
-      ctx.textAlign = 'left'; ctx.fillStyle = EL_COLORS[ei]; ctx.font = '700 10.5px ' + sans;
-      ctx.fillText(ES[ei] + ' ' + c.counts[ei], rx0, ry + 3);
-      var tx = rx0 + 76, tw = rx1 - tx - 30;
-      ctx.fillStyle = '#e6dcc4'; roundRect(ctx, tx, ry - 3, tw, 6, 3); ctx.fill();
-      var fw = Math.round(tw * c.counts[ei] / maxC);
-      if (fw > 0) { ctx.fillStyle = EL_COLORS[ei]; roundRect(ctx, tx, ry - 3, fw, 6, 3); ctx.fill(); }
-      ctx.textAlign = 'right'; ctx.fillStyle = '#4b4436'; ctx.font = '600 9.5px ' + sans;
-      ctx.fillText(Math.round(c.counts[ei] / c.totalChars * 100) + '%', rx1, ry + 3);
-    }
-    var ui = S.ELEM_INFO[c.useful];
-    ctx.textAlign = 'left'; ctx.fillStyle = '#4b4436'; ctx.font = '600 10px ' + sans;
-    ctx.fillText(fitText(ctx, (L.cSupport || '') + ' ' + ES[c.useful] + ' · ' + ui.colorName + ' · ' + ui.dir, rx1 - rx0), rx0, 493);
-
-    // 2027 키워드 배지
-    ctx.fillStyle = '#766b58'; ctx.font = '700 9px ' + sans; ctx.textAlign = 'left';
-    ctx.fillText((L.kwLabel || ''), 38, 512);
-    var bList = S.yearBadges ? S.yearBadges(c) : [];
-    var bx2 = 38, byy = 517, bh2 = 19;
-    for (var bi = 0; bi < bList.length; bi++) {
-      var bt = bList[bi];
-      ctx.font = '700 10px ' + sans;
-      var tw2 = ctx.measureText(bt).width + 14;
-      if (bx2 + tw2 > W - 38) break;
-      ctx.fillStyle = (bi === 0) ? '#1c1a16' : '#fbf6ea';
-      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.fill();
-      ctx.strokeStyle = (bi === 0) ? '#1c1a16' : '#b28a3c'; ctx.lineWidth = 1;
-      roundRect(ctx, bx2, byy, tw2, bh2, 9.5); ctx.stroke();
-      ctx.fillStyle = (bi === 0) ? '#fdf3df' : '#4b4436'; ctx.font = '700 10px ' + sans; ctx.textAlign = 'left';
-      ctx.fillText(bt, bx2 + 7, byy + 13);
-      bx2 += tw2 + 5;
+    // best / caution months (month names only — no scores)
+    var mw = (W - 76 - 10) / 2;
+    var mdefs = [
+      { x: 38, lab: L.bestLabel || '', col: '#2c7652', soft: '#e9f1e6', arr: c.sewoon.bestOverall },
+      { x: 38 + mw + 10, lab: L.worstLabel || '', col: '#b3372a', soft: '#f6e4dc', arr: c.sewoon.worstOverall }
+    ];
+    for (var mi2 = 0; mi2 < mdefs.length; mi2++) {
+      var md2 = mdefs[mi2];
+      ctx.fillStyle = md2.soft; roundRect(ctx, md2.x, yMon, mw, MON_H, 6); ctx.fill();
+      ctx.strokeStyle = md2.col; ctx.lineWidth = 1.2; roundRect(ctx, md2.x, yMon, mw, MON_H, 6); ctx.stroke();
+      ctx.textAlign = 'left'; ctx.fillStyle = md2.col; ctx.font = '700 11.5px ' + sans;
+      ctx.fillText(fitText(ctx, md2.lab, mw - 28), md2.x + 14, yMon + 28);
+      var ms = (md2.arr || []).map(function (m) { return m.label; }).join(' · ');
+      ctx.fillStyle = '#1c1a16'; ctx.font = '800 22px ' + serif;
+      ctx.fillText(fitText(ctx, ms, mw - 28), md2.x + 14, yMon + 68);
     }
 
-    // 최고/주의 달
-    var bestS = c.sewoon.bestOverall.map(function (m) { return m.label; }).join(' · ');
-    var worstS = c.sewoon.worstOverall.map(function (m) { return m.label; }).join(' · ');
-    ctx.font = '700 10px ' + sans;
-    ctx.textAlign = 'left'; ctx.fillStyle = '#2c7652';
-    ctx.fillText(fitText(ctx, (L.bestLabel || '') + ' ' + bestS, 232), 38, 552);
-    ctx.textAlign = 'right'; ctx.fillStyle = '#b3372a';
-    ctx.fillText(fitText(ctx, (L.worstLabel || '') + ' ' + worstS, 232), W - 38, 552);
-
-    // 오늘의 운세 박스
-    var ty = 562, th = 108;
-    ctx.fillStyle = '#fbf6ea'; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.fill();
-    ctx.strokeStyle = '#9c8a63'; ctx.lineWidth = 1.2; roundRect(ctx, 38, ty, W - 76, th, 4); ctx.stroke();
-    ctx.fillStyle = '#b3372a'; ctx.textAlign = 'left'; ctx.font = '800 50px ' + serif;
-    ctx.fillText(String(c.today.overall), 56, ty + 68);
-    var numW = ctx.measureText(String(c.today.overall)).width;
-    ctx.font = '700 13px ' + serif; ctx.fillText(L.pts || '', 56 + numW + 4, ty + 68);
-    ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + sans;
-    ctx.fillText(L.cTodayLabel || '', 56, ty + 22);
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 12px ' + serif;
-    ctx.fillText(fitText(ctx, c.today.tier.label, 150), 56, ty + 92);
-    var rxx = 232;
-    ctx.fillStyle = '#4b4436'; ctx.font = '600 12px ' + sans;
-    ctx.fillText((L.cWealth || '') + ' ' + c.today.wealth + ' · ' + (L.cLove || '') + ' ' + c.today.love + ' · ' + (L.cCareer || '') + ' ' + c.today.career, rxx, ty + 30);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 11px ' + sans;
-    ctx.fillText(fitText(ctx, (L.cColor || '') + ' ' + c.today.lucky.colorName + ' · ' + (L.cNum || '') + ' ' + c.today.lucky.num, W - 54 - rxx), rxx, ty + 53);
-    var lr = String(c.today.lucky.time).replace(/^[^(]*\(/, '').replace(/\)$/, '');
-    ctx.fillText(fitText(ctx, (L.cDir || '') + ' ' + c.today.lucky.dir + ' · ' + (L.cTime || '') + ' ' + lr, W - 54 - rxx), rxx, ty + 75);
-    ctx.fillStyle = '#766b58'; ctx.font = '500 10.5px ' + sans;
-    ctx.fillText(fitText(ctx, c.today.ganji + '日 · ' + S.godShort(c.today.stemGod) + ' · ' + S.WONSUNG_EN[c.today.wonsung], W - 54 - rxx), rxx, ty + 96);
-
-    // 성향 키워드 + 일간 설명 + 푸터
-    ctx.textAlign = 'left'; ctx.fillStyle = '#b3372a'; ctx.font = '700 13px ' + serif;
-    ctx.fillText(fitText(ctx, c.profile.stem.keys.join(' · '), W - 76), 38, 691);
-    ctx.fillStyle = '#4b4436'; ctx.font = '500 10.5px ' + sans;
-    wrapText(ctx, c.profile.stem.desc, 38, 708, W - 76, 14.5, 2);
-    ctx.textAlign = 'center'; ctx.fillStyle = '#766b58'; ctx.font = '600 10.5px ' + serif;
-    ctx.fillText(L.cardFooter1 || '', W / 2, 741);
-    ctx.fillStyle = '#b3372a'; ctx.font = '700 10.5px ' + sans;
-    ctx.fillText(L.cardFooter2 || '', W / 2, 756);
-    ctx.fillStyle = '#a3987e'; ctx.font = '500 9.5px ' + sans;
-    ctx.fillText(L.cardTagline || '', W / 2, 769);
+    // footer: CTA pill + brand line + tagline
+    line(ctx, 38, yFoot, W - 38, yFoot, '#cdbc95', 1);
+    ctx.fillStyle = '#1c1a16'; roundRect(ctx, 48, yCta, W - 96, CTA_H, 12); ctx.fill();
+    ctx.fillStyle = '#fdf3df'; ctx.font = '700 13px ' + sans; ctx.textAlign = 'center';
+    for (var cl = 0; cl < ctaLines.length; cl++) ctx.fillText(ctaLines[cl], W / 2, yCta + 22 + cl * 18);
+    ctx.fillStyle = '#766b58'; ctx.font = '600 11px ' + serif;
+    ctx.fillText(fitText(ctx, L.cardFooter1 || '', W - 76), W / 2, yF1);
+    ctx.fillStyle = '#a3987e'; ctx.font = '500 10px ' + sans;
+    ctx.fillText(L.cardTagline || '', W / 2, yTag);
+    ctx.textAlign = 'left';
     return cv;
   }
 

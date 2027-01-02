@@ -70,10 +70,100 @@
   </url>
   <url>
     <loc>https://go4910-dev.github.io/unsecheop/gift/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/en/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/ja/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/zh-tw/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/zh-cn/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/ru/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+  </url>
+  <url>
+    <loc>https://go4910-dev.github.io/unsecheop/gift/hi/</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://go4910-dev.github.io/unsecheop/gift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://go4910-dev.github.io/unsecheop/gift/en/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://go4910-dev.github.io/unsecheop/gift/ja/"/>
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://go4910-dev.github.io/unsecheop/gift/zh-tw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://go4910-dev.github.io/unsecheop/gift/zh-cn/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://go4910-dev.github.io/unsecheop/gift/ru/"/>
+    <xhtml:link rel="alternate" hreflang="hi" href="https://go4910-dev.github.io/unsecheop/gift/hi/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://go4910-dev.github.io/unsecheop/gift/"/>
   </url>
 </urlset>
